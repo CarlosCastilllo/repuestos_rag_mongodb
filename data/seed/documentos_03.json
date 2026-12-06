@@ -1,0 +1,500 @@
+[
+  {
+    "clave": "guia_frenos_lluvia",
+    "titulo": "Cómo cuidar y usar los frenos de la moto en temporada de lluvias",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-08-11",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La temporada de lluvias cambia por completo el comportamiento de la moto. El agua reduce la adherencia de las llantas, arrastra barro hacia los frenos y acelera el desgaste de pastillas y bandas. En muchas ciudades colombianas llueve casi todos los días durante varios meses, así que vale la pena ajustar tanto el mantenimiento como la forma de frenar.\n\nEl primer efecto de la lluvia es una pérdida momentánea de potencia de frenado. Cuando el disco se moja, se forma una película de agua entre el disco y la pastilla, y durante la primera vuelta de la rueda el freno responde menos. En el freno de tambor el efecto es mayor, porque el agua que entra queda atrapada en el interior y puede tardar varios cientos de metros en secarse. Por eso, después de cruzar un charco profundo o de lavar la moto, conviene frenar suavemente varias veces para secar las superficies antes de necesitar una frenada fuerte.\n\nEl segundo efecto es el desgaste acelerado. El agua mezclada con arena y barro forma una pasta abrasiva que se mete entre la pastilla y el disco, o dentro del tambor. En temporada de lluvias, las pastillas pueden durar hasta un 30 por ciento menos. Recomendamos revisar el grosor de las pastillas cada dos semanas y limpiar la pinza y el disco con agua a baja presión y limpiador de frenos después de rodar en barro.\n\nEn cuanto a la técnica de frenado, en piso mojado la distancia de frenado puede duplicarse. La clave es frenar antes, con más suavidad y de forma progresiva. Se debe usar ambos frenos al mismo tiempo, aplicando el delantero de manera gradual para que el peso se transfiera hacia adelante antes de aplicar más fuerza. Las frenadas bruscas pueden bloquear la rueda delantera, lo que casi siempre termina en caída. También hay que evitar frenar sobre las líneas pintadas, las tapas de alcantarilla y las manchas de aceite, que son muy resbaladizas con agua.\n\nLas motos con freno combinado o con ABS ayudan a evitar el bloqueo, pero no eliminan la física: la adherencia sigue siendo menor y la distancia de frenado más larga. La velocidad debe adaptarse a las condiciones.\n\nEl líquido de frenos también se afecta con la humedad ambiental. Un líquido que ya tiene más de dos años habrá absorbido agua y tendrá un punto de ebullición más bajo. Antes de la temporada de lluvias es buen momento para cambiarlo.\n\nFinalmente, revise las llantas. Un labrado con poca profundidad no evacúa el agua y la moto puede deslizar incluso con frenos en perfecto estado. La presión debe estar en el valor recomendado por el fabricante, nunca más baja para buscar agarre, porque una llanta desinflada se deforma y pierde estabilidad.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "lluvia",
+        "seguridad",
+        "pastillas",
+        "bandas",
+        "piso mojado"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_fz150",
+      "banda_freno_trasera_125",
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "guia_sintomas_fallas_frenos",
+    "titulo": "Síntomas de fallas en los frenos de la moto y sus causas",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-09-05",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Los frenos casi siempre avisan antes de fallar. Un ruido nuevo, una manigueta diferente o un comportamiento extraño de la moto al detenerse son señales que el conductor debe aprender a reconocer. Esta guía recopila los síntomas más comunes que vemos en el taller, sus causas probables y la solución recomendada. Su propósito es ayudar a hacer un primer diagnóstico, no reemplazar la revisión de un técnico.\n\nEl síntoma más frecuente es el chillido al frenar. Es un sonido agudo, parecido a un pito, que aparece al aplicar el freno y desaparece al soltarlo. Sus causas principales son tres. La primera es el desgaste: cuando las pastillas o las bandas tienen poco material, la vibración aumenta y el ruido aparece. La segunda es el vidriado: el material de fricción se endurece por sobrecalentamiento y queda con una superficie brillante que chilla y frena menos. La tercera es la suciedad: polvo, barro, grasa o líquido de frenos sobre el disco o dentro del tambor. Cuando la moto frena mal y además chilla, lo más probable es una combinación de estas causas. La solución depende del caso: limpiar, lijar el vidriado superficial o cambiar las pastillas o bandas cuando están gastadas o contaminadas con aceite.\n\nUn ruido diferente es el raspado metálico, un sonido áspero de metal contra metal. Indica que el material de fricción se terminó y que la placa de la pastilla o el remache de la banda está tocando el disco o el tambor. Es una situación urgente, porque el disco o el tambor se dañan en pocos kilómetros y el frenado se reduce mucho. La moto no debe usarse hasta cambiar las pastillas o bandas y revisar el estado del disco o del tambor.\n\nOtro síntoma común es la vibración o pulsación en la manigueta o en el pedal. Se siente como un temblor rítmico que coincide con el giro de la rueda. En el freno de disco, la causa más común es un disco alabeado, es decir, deformado por el calor. También puede deberse a depósitos de material de pastilla pegados en el disco de forma irregular. En el freno de tambor, la causa suele ser un tambor ovalado. La solución es medir el alabeo del disco o la redondez del tambor, y rectificar o cambiar la pieza si supera el límite.\n\nLa manigueta esponjosa es un síntoma típico de los frenos hidráulicos. La manigueta se siente blanda, recorre más de lo normal y puede llegar hasta el puño. Las causas son aire en el sistema, líquido de frenos viejo con agua que se evapora al calentarse, o una fuga. Si el síntoma aparece después de una bajada larga y desaparece cuando el freno se enfría, el líquido está contaminado y debe cambiarse. Si la manigueta se siente esponjosa siempre, hay aire y el sistema debe purgarse. Si el nivel del depósito baja, hay una fuga que se debe localizar de inmediato.\n\nEn el freno de tambor, el síntoma equivalente es el pedal largo. El conductor tiene que pisar mucho para que el freno actúe. Las causas son bandas gastadas, un ajuste incorrecto de la varilla o una leva desgastada. Primero se ajusta la tuerca de la varilla para dejar 20 a 30 milímetros de juego. Si con el ajuste el indicador de desgaste queda fuera de la zona marcada, las bandas deben cambiarse.\n\nOtro síntoma importante es que la moto se vaya hacia un lado al frenar. Puede deberse a una pinza trabada que frena más de un lado, a un pistón pegado, a una rueda desalineada o a una llanta con presión muy baja. También puede indicar una dirección floja o rodamientos gastados. Es un síntoma que se debe revisar pronto, porque afecta la estabilidad.\n\nTambién hay casos en que el freno se pega o la rueda queda frenada. El conductor nota que la moto pierde fuerza, que la rueda se calienta mucho o que se oye un roce continuo. Las causas más comunes son pistones de pinza sucios u oxidados que no regresan, un pasador de pastillas oxidado, un depósito sobrellenado o, en el tambor, resortes de retorno vencidos o una leva sin lubricación. La solución es limpiar y lubricar los componentes móviles con grasa específica, o reemplazar los resortes.\n\nEl último síntoma frecuente es la pérdida de frenado después de lavar la moto o de cruzar charcos. Es normal que el freno pierda fuerza durante unos segundos cuando se moja. Sin embargo, si la pérdida persiste o si el freno chilla mucho después de lavar, puede haber quedado jabón, cera o abrillantador en el disco. En ese caso se limpia el disco con limpiador de frenos y, si las pastillas absorbieron el producto, se cambian.\n\nPara hacer un diagnóstico ordenado recomendamos seguir esta secuencia. Primero, observe el grosor de pastillas y bandas. Segundo, revise el nivel y el color del líquido de frenos. Tercero, observe la superficie del disco en busca de rayas, manchas azules o grietas. Cuarto, gire la rueda levantada y escuche si hay roce. Quinto, haga una prueba a baja velocidad y preste atención a ruidos, vibraciones y a la dirección de la moto. Con estos cinco pasos se identifica la mayoría de las fallas.\n\nPor último, recuerde que los frenos no admiten reparaciones improvisadas. Usar pastillas de una referencia parecida, poner líquido de un tipo diferente o rellenar el tambor con grasa para quitar un ruido son prácticas peligrosas. Ante cualquier duda, lo más seguro es acudir a un técnico de confianza.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "frenos",
+        "diagnostico",
+        "chillido",
+        "vibracion",
+        "fallas",
+        "bandas",
+        "pastillas"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_pulsar_ns200",
+      "banda_freno_trasera_125",
+      "disco_freno_del_pulsar_ns200",
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "faq_pastillas_cuanto_duran",
+    "titulo": "¿Cuántos kilómetros duran las pastillas de freno de la moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-12-02",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las pastillas de freno delanteras de una moto de 125 a 200 cc duran normalmente entre 8.000 y 15.000 kilómetros en uso urbano. Sin embargo, la duración real depende de varios factores, y en motos de trabajo puede bajar a 5.000 kilómetros.\n\nEl estilo de manejo es el factor más importante. Frenar tarde y fuerte desgasta mucho más que anticipar las detenciones y frenar de forma progresiva. El tipo de vía también influye: el tráfico con semáforos frecuentes y las zonas de montaña con bajadas largas desgastan más que la carretera plana.\n\nEl material de la pastilla también cambia la duración. Las pastillas orgánicas son suaves y silenciosas, pero se gastan más rápido. Las semimetálicas duran más y soportan mejor el calor. Las sinterizadas son las más duraderas y se usan en motos de mayor cilindrada.\n\nOtros factores son el peso transportado, el estado del disco y la limpieza de la pinza. Un disco rayado o una pinza con pistones pegados aceleran el desgaste.\n\nPor eso, más que esperar un kilometraje fijo, recomendamos revisar el grosor cada mes. Las pastillas se cambian cuando el material de fricción llega a 1,5 milímetros o cuando desaparece la ranura indicadora.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "pastillas",
+        "duracion",
+        "kilometraje"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_fz150",
+      "pastillas_freno_del_pulsar_ns200",
+      "pastillas_freno_del_apache_rtr160"
+    ]
+  },
+  {
+    "clave": "guia_cambio_aceite_paso_a_paso_filtro",
+    "titulo": "Cambio de aceite y filtro paso a paso para motos con filtro de cartucho",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-02-19",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Muchas motos de 150 a 200 cc, como las Bajaj Pulsar y las Suzuki Gixxer 150, tienen un filtro de aceite de cartucho de papel ubicado dentro de una cámara en el lateral del motor. A diferencia de las motos más sencillas, que solo tienen una malla, en estas motos el filtro debe cambiarse con regularidad para que el aceite nuevo no se contamine con las partículas retenidas en el filtro viejo. Esta guía describe el procedimiento completo de cambio de aceite y filtro.\n\nAntes de empezar, conviene revisar el manual para conocer la capacidad de aceite y la viscosidad recomendada. Como referencia, una Pulsar NS 200 necesita cerca de 1,25 litros con cambio de filtro, y una Suzuki Gixxer 150 alrededor de 1,1 litros. La viscosidad más común en estos modelos es 10W-40 o 20W-50 con norma JASO MA2. Para motores de 200 cc de uso exigente recomendamos un aceite sintético como el Motul 7100, y para uso urbano un semisintético como el Motul 5100.\n\nLa herramienta necesaria incluye una llave para el tapón de drenaje, que suele ser de 17 o 19 milímetros, una llave para los tornillos de la tapa del filtro, que suelen ser de 8 milímetros, un recipiente de al menos dos litros, un embudo, trapos, guantes, una arandela nueva para el tapón y un filtro nuevo con sus o-rings.\n\nEl intervalo depende del tipo de aceite. En motores de 150 a 200 cc, el aceite mineral se cambia cada 2.500 kilómetros, el semisintético cada 3.500 kilómetros y el sintético cada 5.000 kilómetros, salvo que el manual diga otra cosa. El filtro de cartucho se cambia en cada cambio de aceite o, como mínimo, cada dos cambios.\n\nSiga estos pasos.\n1. Encienda el motor y déjelo en mínimo tres minutos para calentar el aceite, luego apáguelo.\n2. Ubique la moto sobre el gato central o un soporte que la mantenga derecha.\n3. Coloque el recipiente debajo del tapón de drenaje y retire la tapa de llenado para que el aceite fluya mejor.\n4. Afloje y retire el tapón de drenaje, cuidando de no quemarse con el aceite caliente.\n5. Deje escurrir el aceite durante al menos diez minutos.\n6. Mientras escurre, afloje los tornillos de la tapa del filtro en secuencia cruzada y retire la tapa.\n7. Saque el filtro viejo y observe su posición; muchos filtros tienen un lado marcado que debe quedar hacia afuera.\n8. Limpie la cámara del filtro con un trapo limpio, sin dejar pelusa.\n9. Revise los o-rings de la tapa y cámbielos si están endurecidos, aplastados o si el filtro nuevo trae unos nuevos.\n10. Instale el filtro nuevo en la posición correcta y lubrique ligeramente los o-rings con aceite nuevo.\n11. Coloque la tapa y apriete sus tornillos a unos 10 N·m en secuencia cruzada.\n12. Limpie el tapón de drenaje, instale una arandela nueva y apriételo a un torque de 20 a 24 N·m.\n13. Vierta el aceite nuevo con el embudo, dejando unos 100 mililitros por fuera de la capacidad total.\n14. Encienda el motor un minuto para llenar el filtro, apáguelo y espere un minuto.\n15. Revise el nivel con la moto derecha y complete hasta la marca superior.\n16. Revise que no haya fugas en el tapón ni en la tapa del filtro.\n\nHay detalles que marcan la diferencia. En algunos modelos hay dos filtros: un cartucho de papel y una malla en el fondo del carter que se limpia cada dos o tres cambios. Ignorar la malla hace que se acumulen partículas grandes que pueden bloquear la bomba de aceite. También es importante no dejar caer el o-ring de la tapa dentro de la cámara, porque un o-ring mal puesto produce fugas.\n\nUn error común es apretar demasiado el tapón de drenaje. El carter es de aluminio y su rosca se daña con facilidad. Con la arandela nueva, el torque indicado es suficiente para sellar sin riesgo. Otro error común es llenar hasta el máximo antes de encender el motor; el filtro nuevo absorbe parte del aceite, así que el nivel final se ajusta después de encenderlo.\n\nEl aceite viejo dice mucho del motor. Si tiene partículas metálicas brillantes, puede haber desgaste en el embrague o en la caja. Si tiene aspecto lechoso, hay agua o condensación. Si huele a gasolina, puede haber un problema de carburación o de inyección. Cualquiera de estos hallazgos merece una revisión.\n\nPara terminar, entregue el aceite usado y el filtro viejo en un punto de recolección autorizado, y anote el kilometraje y la fecha del cambio. Este registro ayuda a no pasar el intervalo y aumenta el valor de la moto al momento de venderla.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Bajaj",
+        "Suzuki",
+        "Motul"
+      ],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "aceite",
+        "filtro de aceite",
+        "cambio de aceite",
+        "paso a paso",
+        "mantenimiento"
+      ]
+    },
+    "productos_relacionados": [
+      "filtro_aceite_bajaj_pulsar",
+      "filtro_aceite_kn_kn112",
+      "aceite_motul_5100_10w40",
+      "aceite_motul_7100_10w40"
+    ]
+  },
+  {
+    "clave": "faq_que_significa_10w40",
+    "titulo": "¿Qué significa 10W-40 en el aceite de la moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2023-04-11",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El código 10W-40 indica la viscosidad del aceite según la norma SAE J300. La viscosidad es la resistencia del aceite a fluir, es decir, qué tan espeso es.\n\nEl primer número, seguido de la letra W, describe el comportamiento del aceite en frío. La W viene de la palabra inglesa winter, que significa invierno. Entre más bajo es este número, más fluido es el aceite a baja temperatura y más rápido llega a todas las piezas al encender el motor. Un 10W fluye mejor en frío que un 20W.\n\nEl segundo número describe el espesor del aceite a la temperatura de trabajo del motor, cerca de 100 grados Celsius. Entre más alto es este número, más gruesa es la película de aceite que protege las piezas en caliente. Un 40 es más delgado en caliente que un 50.\n\nUn aceite 10W-40 se llama multigrado porque se comporta como un aceite delgado en frío y como uno más espeso en caliente. Es una de las viscosidades más usadas en motos de 4 tiempos en clima templado.\n\nEl código de viscosidad no indica si el aceite es mineral o sintético, ni si sirve para moto. Para eso hay que revisar las normas API y JASO de la etiqueta.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "viscosidad",
+        "10w-40",
+        "sae"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40",
+      "aceite_castrol_power1_racing_10w40"
+    ]
+  },
+  {
+    "clave": "tech_sheet_castrol_power1",
+    "titulo": "Technical sheet: Castrol Power1 4T motorcycle oils",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2025-03-27",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "The Castrol Power1 family includes 4-stroke motorcycle oils designed for commuter and sport bikes. The store stocks two of them: Power1 4T 20W-50, a mineral oil for small commuter motorcycles, and Power1 Racing 4T 10W-40, a fully synthetic oil for sport and performance bikes. This sheet summarizes their specifications and recommended uses.\n\nCastrol Power1 4T 20W-50 is a mineral oil formulated for air-cooled 4-stroke engines of 100 to 150 cc. Its 20W-50 viscosity keeps a thick oil film at high temperatures, which makes it a good choice for hot climates and heavy city traffic. It meets JASO MA2, so it is safe for wet clutches, and API SL. Typical applications include the Bajaj Boxer CT 100, the AKT NKD 125, the Suzuki GN 125 and the Honda Wave 110S. The recommended change interval for a mineral oil in these engines is about 2,000 kilometers, or every six months, whichever comes first.\n\nCastrol Power1 Racing 4T 10W-40 is a fully synthetic oil. It is designed for engines that run at high speeds and high temperatures, such as 150 to 200 cc sport commuters. It meets JASO MA2 and API SN. The synthetic base keeps its viscosity under heat for longer, resists oxidation and helps the gearbox shift smoothly. Typical applications include the Yamaha FZ 150, the Suzuki Gixxer 150, the TVS Apache RTR 160 and the Bajaj Pulsar NS 160. The change interval for a synthetic oil in these engines is usually 4,000 to 5,000 kilometers, according to the manual.\n\nHow should a rider choose between them? For a small air-cooled commuter that works every day in a hot city, the mineral 20W-50 offers adequate protection at a low price if it is changed on time. For a sport commuter that runs at high revs or is used on highways, the synthetic 10W-40 offers better protection and longer life. Both products are suitable for wet clutches, unlike most car oils.\n\nIn hot climates, where ambient temperatures often exceed 30 degrees Celsius, the 20W-50 grade is the traditional choice for air-cooled engines. The 10W-40 synthetic is also acceptable in hot weather for engines that specify it, because a synthetic base keeps its viscosity stable when the engine is hot.\n\nCapacity varies by model, but most bikes in this range need between 0.9 and 1.25 liters, so one or two one-liter bottles are required. Always check the level with the bike upright after running the engine for a minute.\n\nDo not mix these oils with other brands in the same fill. Store bottles closed, away from direct sunlight, and dispose of used oil at an authorized collection point.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Castrol"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "oil",
+        "castrol",
+        "technical sheet",
+        "20w-50",
+        "10w-40",
+        "jaso ma2"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_castrol_power1_20w50",
+      "aceite_castrol_power1_racing_10w40"
+    ]
+  },
+  {
+    "clave": "guide_oil_change_intervals_small_bikes",
+    "titulo": "Oil change intervals for small motorcycles: a practical guide",
+    "tipo": "guia",
+    "idioma": "en",
+    "fecha": "2024-06-24",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "How often should the oil be changed on a small motorcycle? It is one of the most common questions from riders, and the answer depends on the engine, the oil type and the way the bike is used. This guide gives practical intervals for motorcycles of 100 to 200 cc, which make up most of the Colombian market, and explains why motorcycle oil wears out faster than car oil.\n\nIn most motorcycles the same oil lubricates the engine, the gearbox and the wet clutch. The gears shear the oil molecules, the clutch adds friction material particles, and small air-cooled engines run hotter than liquid-cooled car engines. In addition, a typical 125 cc engine holds only about one liter of oil, so each drop works harder. All of this means that motorcycle oil degrades faster, and change intervals are shorter than for cars.\n\nThe basic intervals for a 125 cc motorcycle are as follows. Mineral oil should be changed every 2,000 kilometers. Semi-synthetic oil should be changed every 3,000 kilometers. Fully synthetic oil can last 4,000 kilometers in a small engine, but only if the manual allows it. For engines of 150 to 200 cc, intervals are slightly longer: about 2,500 kilometers for mineral oil, 3,500 for semi-synthetic and 5,000 for synthetic. In all cases, the oil should be changed at least every six months, even if the bike has covered few kilometers, because oil oxidizes and absorbs moisture over time.\n\nThese numbers assume normal use. Severe use calls for shorter intervals, about 20 to 25 percent shorter. Severe use includes delivery and taxi work, short trips where the engine never reaches full temperature, long periods idling in traffic, dusty roads, riding with a passenger and cargo, and riding in hot climates. Many riders in Colombian cities fall into this category without realizing it.\n\nClimate deserves special attention. In hot lowland regions, where temperatures regularly exceed 30 degrees Celsius, air-cooled 4-stroke engines run very hot. The recommended viscosity in these conditions is 20W-50 or 15W-50, because the higher hot viscosity keeps a thicker protective film. Riders in temperate cities can use 10W-40. Whatever the climate, the oil must carry the JASO MA or MA2 rating to protect the wet clutch.\n\nRiders often ask how to tell when the oil needs changing. Color alone is not a reliable indicator. Detergent oils turn dark quickly because they hold soot in suspension, which is their job. Better signs include harder gear shifts, a noisier engine, a slipping clutch, a milky appearance that indicates water, or a smell of gasoline. However, the safest method is to follow the kilometer interval and write down the mileage at each change.\n\nThe oil level must also be checked between changes. Small engines with some wear can consume 50 to 100 milliliters every 1,000 kilometers, which is considered normal. A low level means less oil to carry heat away and faster degradation of the remaining oil. Check the level weekly with the bike upright, after the engine has been stopped for a minute, and top up with the same oil.\n\nThe oil filter or strainer is part of the oil change. Many 100 to 125 cc engines use only a metal screen and a centrifugal filter, which should be cleaned every few changes. Engines with a paper cartridge or spin-on filter should have it replaced at every change or every second change, depending on the manual.\n\nA typical oil change on a small motorcycle follows these steps.\n1. Warm the engine for three minutes, then stop it.\n2. Place the bike upright on its center stand.\n3. Remove the drain plug and let the oil drain for about ten minutes.\n4. Clean the drain plug and fit a new sealing washer.\n5. Tighten the drain plug to 20 to 24 N·m, without exceeding the torque.\n6. Replace or clean the filter as required.\n7. Fill with fresh oil up to the upper mark.\n8. Run the engine for one minute, stop it and recheck the level.\n\nChoosing the right product matters as much as the interval. Brands such as Motul and Mobil offer mineral 20W-50 oils for commuter bikes and semi-synthetic or synthetic 10W-40 oils for higher performance. Manufacturer-branded oils from Honda and Yamaha also meet these standards. Any oil with the correct viscosity and JASO rating is suitable.\n\nFinally, keep a simple maintenance log. Write down the date, the odometer reading and the oil used at each change. For a commuter bike such as an AKT NKD 125 that covers 50 kilometers a day, a 2,000 kilometer interval means changing mineral oil roughly every six weeks. Knowing this in advance helps riders budget for maintenance and avoid expensive engine repairs caused by worn-out oil.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Honda",
+        "Yamaha",
+        "AKT"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "oil change",
+        "interval",
+        "125cc",
+        "maintenance",
+        "hot climate",
+        "viscosity"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "aceite_motul_5100_10w40",
+      "aceite_motul_7100_10w40",
+      "aceite_mobil_super_moto_20w50"
+    ]
+  },
+  {
+    "clave": "ficha_aceite_mobil_super_moto",
+    "titulo": "Ficha técnica: aceite Mobil Super Moto 4T 20W-50",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2023-06-30",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El Mobil Super Moto 4T 20W-50 es un aceite mineral para motores de motocicleta de 4 tiempos. Está pensado para motos de baja y mediana cilindrada de uso diario, especialmente en clima cálido y con tráfico pesado.\n\nSus especificaciones principales son viscosidad SAE 20W-50, norma JASO MA para embrague húmedo y categoría API SL. Se presenta en envase de un litro.\n\nSu viscosidad 20W-50 mantiene una película gruesa de aceite cuando el motor está caliente, lo que protege el pistón, el cilindro y los rodamientos en motores refrigerados por aire. Gracias a la norma JASO MA, no produce patinamiento del embrague.\n\nEs adecuado para motos de 100 a 150 cc como la AKT NKD 125, la Yamaha YBR 125, la Honda CB 125F o la Suzuki GN 125, siempre que el manual permita esta viscosidad.\n\nEl intervalo de cambio recomendado para este aceite mineral es de 2.000 kilómetros en una moto de 125 cc, o de seis meses si la moto anda poco. En uso de trabajo conviene reducirlo a 1.500 kilómetros.\n\nEs una opción económica y confiable cuando se cambia a tiempo. No se debe mezclar con aceites de otras marcas en el mismo llenado.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Mobil"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "mobil",
+        "20w-50",
+        "mineral",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_mobil_super_moto_20w50"
+    ]
+  },
+  {
+    "clave": "guia_montaje_llanta_tubeless",
+    "titulo": "Cómo montar y reparar una llanta tubeless de moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-04-10",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las llantas tubeless, o sin cámara, se han vuelto comunes en motos de 125 cc en adelante que tienen rines de aleación. A diferencia de las llantas con neumático, el aire queda sellado directamente entre la llanta y el rin, gracias a un talón reforzado que se ajusta contra el borde del rin. Esto tiene varias ventajas: cuando se pinchan pierden aire más despacio, se calientan menos y se pueden reparar sin desmontar la rueda. Sin embargo, su montaje exige más cuidado. Esta guía explica cómo montar una llanta tubeless y cómo hacer una reparación de emergencia.\n\nAntes de montar una llanta tubeless hay que verificar tres cosas. La primera es que el rin sea apto para tubeless; los rines de radios convencionales no lo son, porque el aire se escapa por los agujeros de los radios. Los rines aptos suelen tener la palabra tubeless grabada. La segunda es que la medida de la llanta corresponda a la recomendada por el fabricante, por ejemplo 100/80-17 adelante y 140/70-17 atrás en muchas motos de 150 a 200 cc, o 90/90-18 en algunas de 125 cc. La tercera es el sentido de giro, indicado con una flecha en el costado de la llanta.\n\nLa lectura de las medidas métricas es la siguiente. En una llanta 100/80-17, el primer número indica el ancho de la llanta en milímetros, el segundo indica la altura del costado como porcentaje del ancho, y el último indica el diámetro del rin en pulgadas. Así, una 100/80-17 tiene 100 milímetros de ancho y un costado de 80 milímetros de alto. Después de la medida aparecen el índice de carga y el índice de velocidad, por ejemplo 52S, que significa 200 kilogramos y 180 kilómetros por hora.\n\nPara el montaje se necesitan desmontadoras de llanta con protectores para no rayar el rin, lubricante para talones o agua con jabón, una válvula tubeless nueva, un compresor y un medidor de presión. Lo ideal es usar una máquina desmontadora, pero con paciencia se puede hacer a mano.\n\nSiga estos pasos para montar la llanta.\n1. Retire la rueda de la moto y quite la llanta vieja, rompiendo primero el talón de ambos lados.\n2. Cambie la válvula del rin, porque el caucho de la válvula se reseca con el tiempo.\n3. Limpie el borde del rin donde asienta el talón, retirando óxido, caucho viejo y suciedad.\n4. Revise que el rin no tenga golpes ni deformaciones en el borde, que impedirían el sellado.\n5. Lubrique los talones de la llanta nueva y el borde del rin.\n6. Ubique la llanta con la flecha en el sentido de giro y monte el primer talón empujándolo sobre el rin.\n7. Monte el segundo talón empezando frente a la válvula y terminando junto a ella, manteniendo el talón opuesto en la parte más honda del rin.\n8. Infle la llanta hasta que los talones se asienten con un chasquido, sin superar 50 PSI durante el asentamiento.\n9. Revise que la línea de referencia del costado quede a la misma distancia del borde del rin en toda la vuelta.\n10. Ajuste la presión al valor recomendado y verifique con agua jabonosa que no haya fugas en el talón ni en la válvula.\n11. Balancee la rueda con contrapesos si es posible, sobre todo en la rueda delantera.\n\nDespués del montaje, una llanta nueva tiene una capa de desmoldante en la superficie que la hace resbaladiza durante los primeros 100 a 150 kilómetros. Se recomienda rodar con suavidad, sin inclinar mucho en las curvas ni frenar de forma brusca, hasta que la superficie se desgaste un poco.\n\nAhora bien, cuando una llanta tubeless se pincha, la reparación de emergencia se hace con un kit de tarugos o mechas. Primero se localiza el objeto que causó el pinchazo y se retira. Luego se limpia y se agranda ligeramente el agujero con el escariador del kit, se introduce la mecha impregnada con cemento usando el insertador, y se corta el sobrante dejando unos milímetros por fuera. Por último se infla a la presión correcta y se verifica que no haya fuga.\n\nEsta reparación es temporal. La mecha permite llegar a casa o al taller, pero la reparación definitiva es un parche tipo hongo instalado por dentro de la llanta, que sella el agujero y lo rellena. Nunca se deben reparar pinchazos en el costado ni agujeros de más de 6 milímetros; en esos casos la llanta debe cambiarse.\n\nLas presiones de las llantas tubeless se revisan cada semana, con las llantas frías. Como pierden aire despacio, un pinchazo pequeño puede pasar desapercibido durante días. Una llanta que necesita aire con frecuencia probablemente tiene un clavo, una válvula defectuosa o un talón mal asentado.\n\nEn la tienda manejamos llantas tubeless de varias marcas para estas medidas. La Michelin Pilot Street 2, en 100/80-17 y 140/70-17, es una opción de compuesto deportivo para ciudad, con buen agarre en piso mojado. La IRC NR73 en 90/90-18 es una llanta trasera de uso diario para motos de 125 cc que prioriza la duración. Cualquiera que sea la marca, el procedimiento de montaje es el mismo y la presión debe ajustarse a lo que indique el manual de la moto, no a la presión máxima grabada en el costado de la llanta, que es solo un límite de seguridad.\n\nPara terminar, recuerde que una llanta tubeless también envejece. Revise que no tenga grietas, que el labrado esté por encima del testigo de desgaste y que su fecha de fabricación no supere los seis años. Una buena llanta, bien montada y con la presión correcta, es la base del agarre, del frenado y de la estabilidad de la moto.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [
+        "Michelin",
+        "IRC"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "llantas",
+        "tubeless",
+        "montaje",
+        "pinchazo",
+        "reparacion",
+        "presion"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_michelin_pilot_street_100_80_17",
+      "llanta_michelin_pilot_street_140_70_17",
+      "llanta_irc_nr73_90_90_18"
+    ]
+  },
+  {
+    "clave": "ficha_llanta_pirelli_diablo_rosso",
+    "titulo": "Ficha técnica: llanta Pirelli Diablo Rosso III 110/70-17",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2026-01-27",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La Pirelli Diablo Rosso III en medida 110/70-17 es una llanta delantera radial de tipo tubeless para motos deportivas y naked de mediana cilindrada. Está pensada para conductores que alternan la ciudad con la carretera de montaña y buscan un agarre alto en curva.\n\nLos datos técnicos son los siguientes. La medida es 110/70 R17, lo que significa 110 milímetros de ancho, un costado con 70 por ciento de altura y un rin de 17 pulgadas. La construcción es radial, con cinturones de acero en espiral. El índice de carga es 54, equivalente a 212 kilogramos, y el índice de velocidad es H, que corresponde a 210 kilómetros por hora. Es una llanta tubeless.\n\nSu característica principal es el compuesto doble. El centro de la banda de rodadura usa un compuesto más duro, que mejora la duración en línea recta, y los hombros usan un compuesto más blando, que mejora el agarre cuando la moto se inclina. El perfil de la llanta está diseñado para entrar en curva de forma rápida y estable.\n\nEsta medida se usa en motos como la KTM Duke 200, la KTM Duke 390 y la Kawasaki Z400. Siempre debe montarse junto con la llanta trasera de la medida correspondiente, idealmente del mismo modelo, para mantener el equilibrio de agarre entre ambas ruedas.\n\nLa presión recomendada para uso en calle con un solo ocupante es de 32 a 33 PSI en la delantera, medida en frío. No se recomienda bajar la presión para buscar más agarre en la calle, porque la llanta se deforma y se calienta en exceso.\n\nComo toda llanta deportiva, necesita alcanzar su temperatura de trabajo para ofrecer el máximo agarre. Durante los primeros kilómetros de cada recorrido, sobre todo en días fríos o con lluvia, el agarre es menor.\n\nLa duración de una llanta delantera de este tipo es de 8.000 a 12.000 kilómetros, según el estilo de manejo. Es menor que la de una llanta urbana porque el compuesto es más blando. Se cambia cuando llega al testigo de desgaste o cuando presenta grietas.\n\nDurante los primeros 150 kilómetros se recomienda un rodaje suave para retirar el desmoldante de fábrica. Al montarla, se debe respetar la flecha de sentido de giro marcada en el costado y cambiar la válvula del rin, y conviene balancear la rueda, porque a velocidades de carretera un pequeño desbalance se siente como vibración en el manubrio.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [
+        "Pirelli",
+        "KTM",
+        "Kawasaki"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "llantas",
+        "pirelli",
+        "diablo rosso",
+        "ficha tecnica",
+        "deportiva",
+        "110/70-17"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_pirelli_diablo_rosso_110_70_17"
+    ]
+  },
+  {
+    "clave": "guia_cambio_bombillo_farola",
+    "titulo": "Cómo cambiar el bombillo de la farola de la moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-08-22",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El bombillo de la farola es uno de los repuestos que más se cambian en las motos, sobre todo en las que trabajan de noche. Cambiarlo es sencillo, pero hay algunos detalles que conviene conocer para no dañar el bombillo nuevo ni la farola.\n\nLo primero es identificar la referencia del bombillo. En las motos pequeñas, como las de 100 y 125 cc, es común el bombillo halógeno HS1 de 12 voltios y 35/35 vatios, con base PX43t. En motos de mayor cilindrada se usa el H4 de 60/55 vatios, con base P43t. Ambos tienen dos filamentos: uno para la luz baja y otro para la luz alta. La referencia está grabada en la base del bombillo o en el manual. Marcas como Osram ofrecen versiones estándar y versiones de mayor rendimiento, como la línea Night Breaker.\n\nAntes de comprar, conviene revisar que el problema sea el bombillo. Si se fundió solo uno de los filamentos, la farola funcionará en una sola posición. Si no prende ni la baja ni la alta, puede ser el bombillo, pero también un fusible, el interruptor del manubrio o un conector suelto.\n\nSiga estos pasos para hacer el cambio.\n1. Apague la moto y retire la llave para evitar cortocircuitos.\n2. Retire la cubierta trasera de la farola o, en algunas motos, desatornille el aro frontal de la farola.\n3. Desconecte el conector de tres terminales del bombillo.\n4. Retire el capuchón de caucho que protege la parte trasera.\n5. Libere el resorte o gire el seguro que sostiene el bombillo.\n6. Saque el bombillo viejo y compare su base con la del nuevo.\n7. Instale el bombillo nuevo sosteniéndolo por la base, sin tocar el vidrio con los dedos.\n8. Coloque de nuevo el resorte o seguro, el capuchón de caucho y el conector.\n9. Encienda la moto y compruebe la luz baja y la luz alta.\n10. Verifique la altura del haz contra una pared antes de volver a montar todas las piezas.\n\nEl paso más importante es no tocar el vidrio del bombillo halógeno. La grasa de la piel crea un punto caliente en el cristal que puede hacer que el bombillo se funda en pocas horas. Si se toca por accidente, se limpia con un paño y alcohol.\n\nLa altura del haz también es importante. Un haz muy alto encandila a los demás conductores, y uno muy bajo reduce la visibilidad. Como referencia, con la moto a cinco metros de una pared, el borde superior de la luz baja debe quedar un poco por debajo de la altura del centro de la farola. Casi todas las farolas tienen un tornillo de ajuste vertical.\n\nSi el bombillo se funde con frecuencia, revise el voltaje del sistema de carga. Un regulador dañado puede enviar más de 15 voltios y quemar los bombillos. También influyen las vibraciones de una farola floja.",
+    "metadatos": {
+      "categoria": "iluminacion",
+      "marca": [
+        "Osram"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "iluminacion",
+        "bombillo",
+        "farola",
+        "halogeno",
+        "hs1",
+        "h4"
+      ]
+    },
+    "productos_relacionados": [
+      "bombillo_osram_hs1",
+      "bombillo_osram_h4_night_breaker"
+    ]
+  },
+  {
+    "clave": "faq_luz_no_prende",
+    "titulo": "¿Por qué no prende la luz de la farola de mi moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2025-05-14",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Cuando la luz de la farola no prende, las causas más comunes, en orden de probabilidad, son un bombillo fundido, un fusible quemado, un conector flojo o sulfatado, un interruptor del manubrio dañado o un problema en el regulador.\n\nEl bombillo es lo primero que se revisa. Se retira y se observan los filamentos; si alguno está roto o el vidrio está oscuro, se cambia. Si solo falla la luz alta o solo la baja, casi siempre es un filamento fundido.\n\nSi el bombillo está bien, se revisa el fusible de la caja de fusibles. Un fusible quemado tiene el puente metálico interno cortado. Si el fusible nuevo se quema de inmediato, hay un cortocircuito que debe localizarse.\n\nLos conectores también fallan con frecuencia, sobre todo en motos que se lavan con hidrolavadora. La humedad sulfata los terminales y corta la corriente. Se limpian con limpiador de contactos.\n\nEn muchas motos pequeñas la farola funciona con corriente alterna del estator, sin pasar por la batería. En ese caso la luz solo prende con el motor encendido y su intensidad varía con las revoluciones.\n\nSi después de revisar estos puntos la luz sigue sin prender, el problema puede estar en el interruptor o en el regulador, y conviene acudir al taller.",
+    "metadatos": {
+      "categoria": "iluminacion",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "iluminacion",
+        "farola",
+        "fallas",
+        "fusible",
+        "bombillo"
+      ]
+    },
+    "productos_relacionados": [
+      "bombillo_osram_hs1"
+    ]
+  },
+  {
+    "clave": "ficha_amortiguadores_nkd",
+    "titulo": "Ficha técnica: amortiguadores traseros AKT para NKD 125",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2024-07-31",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Los amortiguadores traseros originales AKT para la NKD 125 se venden en par y reemplazan directamente los de fábrica. La NKD 125 usa una suspensión trasera de doble amortiguador, uno a cada lado del basculante.\n\nLos datos técnicos son los siguientes. La longitud entre centros de los ojos de fijación es de 320 milímetros. Cada amortiguador tiene un resorte helicoidal y un cilindro hidráulico con aceite. La precarga del resorte se puede ajustar en cinco posiciones mediante una leva escalonada en la base del resorte. Los bujes de los ojos son de caucho y absorben las vibraciones.\n\nEl amortiguador cumple dos funciones. El resorte sostiene el peso de la moto y absorbe los golpes, y el cilindro hidráulico controla la velocidad con la que el resorte se comprime y se extiende. Sin el cilindro, la moto rebotaría varias veces después de cada hueco.\n\nLa precarga permite adaptar la suspensión a la carga. En la posición más suave se obtiene mayor comodidad para un conductor solo. En las posiciones más duras, la suspensión soporta mejor un pasajero o carga, y evita que la moto toque fondo. Ambos amortiguadores deben quedar siempre en la misma posición. El ajuste se hace con la llave de gancho que viene en la herramienta de la moto.\n\nLos síntomas de un amortiguador vencido son claros: la moto rebota varias veces después de pasar un policía acostado, la parte trasera se siente flotante en las curvas, la llanta trasera se desgasta con un patrón irregular o hay aceite en el cuerpo del amortiguador. En uso urbano con carga, los amortiguadores originales suelen durar entre 25.000 y 40.000 kilómetros.\n\nPara la instalación, la moto se apoya de forma segura de manera que la rueda trasera quede ligeramente descargada. Se cambia un amortiguador a la vez para no perder la alineación del basculante. Los tornillos y tuercas de fijación se aprietan al torque del manual, normalmente entre 30 y 40 N·m. Siempre se cambian los dos amortiguadores al mismo tiempo, porque uno nuevo y uno gastado producen un comportamiento desequilibrado.\n\nUna prueba sencilla para revisar el estado de los amortiguadores consiste en empujar con fuerza la parte trasera de la moto hacia abajo y soltarla. Un amortiguador sano regresa a su posición en un solo movimiento controlado; uno vencido rebota dos o tres veces antes de detenerse.\n\nPara alargar su vida útil, se recomienda ajustar la precarga según la carga, limpiar el vástago y evitar el uso de hidrolavadora a presión sobre los sellos.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [
+        "AKT"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "suspension",
+        "amortiguadores",
+        "akt",
+        "nkd 125",
+        "ficha tecnica",
+        "precarga"
+      ]
+    },
+    "productos_relacionados": [
+      "amortiguador_trasero_akt_nkd125"
+    ]
+  },
+  {
+    "clave": "guia_cambio_aceite_barras",
+    "titulo": "Cómo cambiar el aceite de las barras de suspensión delantera",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-12-09",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La suspensión delantera de la mayoría de motos de calle está formada por dos barras telescópicas. Cada barra contiene un resorte y un sistema hidráulico que usa aceite para controlar el movimiento. Con el tiempo, ese aceite se degrada, pierde viscosidad y se contamina con partículas metálicas y con humedad. El resultado es una suspensión que rebota, que se hunde demasiado al frenar y que transmite más golpes al manubrio. Muchos conductores nunca cambian el aceite de las barras, pero es un mantenimiento que mejora mucho la seguridad y la comodidad.\n\nEl intervalo recomendado para cambiar el aceite de las barras está entre 15.000 y 20.000 kilómetros, o cada dos años. En motos que ruedan por vías destapadas o que llevan carga, conviene hacerlo antes. También se cambia siempre que se reemplazan los retenedores.\n\nEl aceite de suspensión es un producto específico, diferente del aceite de motor. Se clasifica por viscosidad con números como 5W, 10W, 15W o 20W, aunque estas cifras no son equivalentes a las de los aceites de motor y pueden variar entre marcas. La mayoría de motos pequeñas usan 10W, que es un punto intermedio entre comodidad y control. Un aceite más delgado, como el 5W, hace la suspensión más blanda y rápida; uno más grueso, como el 15W, la hace más firme y lenta. Un producto como el Motul Fork Oil Expert 10W es adecuado para la mayoría de motos de calle.\n\nLa cantidad de aceite se indica en el manual de dos formas: por volumen, en mililitros por barra, y por nivel, en milímetros medidos desde el borde del tubo con el resorte retirado y la barra comprimida. El nivel es más preciso que el volumen, porque siempre queda algo de aceite viejo dentro de la barra. En una moto como la Yamaha FZ 150 el volumen es de unos 300 mililitros por barra, pero el valor exacto debe confirmarse en el manual del modelo.\n\nLa herramienta necesaria incluye llaves para las abrazaderas de la tijera, una llave para el tapón superior de la barra, un recipiente para el aceite usado, una probeta graduada, una regla o herramienta de nivel de aceite, y un soporte que permita levantar la parte delantera de la moto de forma segura.\n\nSiga estos pasos para cambiar el aceite de las barras.\n1. Levante la parte delantera de la moto con un soporte firme y retire la rueda delantera, el guardabarros y la pinza de freno, que se cuelga con un alambre sin dejarla colgando de la manguera.\n2. Afloje un poco el tapón superior de la barra mientras la barra sigue sujeta por la tijera, porque después será difícil sostenerla.\n3. Afloje las abrazaderas de la tijera superior e inferior y retire la barra.\n4. Desenrosque por completo el tapón superior con cuidado, porque el resorte está comprimido.\n5. Retire el espaciador, la arandela y el resorte, anotando el orden y la posición de cada pieza.\n6. Vierta el aceite viejo en el recipiente, bombeando la barra varias veces para sacar todo el aceite del cartucho interno.\n7. Deje escurrir la barra boca abajo durante unos diez minutos.\n8. Vierta aceite nuevo hasta aproximadamente el volumen indicado.\n9. Bombee la barra despacio varias veces para eliminar el aire del sistema hidráulico.\n10. Con la barra comprimida y vertical, mida el nivel de aceite desde el borde superior y ajústelo agregando o retirando aceite.\n11. Instale el resorte, la arandela, el espaciador y el tapón en el orden original, y apriete el tapón.\n12. Repita el proceso en la otra barra, usando exactamente la misma cantidad y el mismo nivel.\n13. Instale las barras en la tijera a la altura original y apriete las abrazaderas al torque del manual, que suele estar entre 20 y 30 N·m.\n14. Monte la rueda, la pinza y el guardabarros, y bombee el freno antes de mover la moto.\n\nEs fundamental que ambas barras queden con el mismo nivel de aceite. Una diferencia hace que la suspensión trabaje de forma desequilibrada y que la moto tienda a irse hacia un lado al frenar.\n\nAl abrir las barras es buen momento para revisar los retenedores y los guardapolvos. Si había rastros de aceite en las barras o si los retenedores tienen más de 20.000 kilómetros, conviene cambiarlos aprovechando el desarme. También se revisa la superficie cromada de la barra, que no debe tener rayas, picaduras ni óxido.\n\nDespués del cambio, la diferencia se nota de inmediato. La moto se hunde menos al frenar, rebota menos después de los huecos y la dirección se siente más precisa. Si la suspensión se siente demasiado dura o demasiado blanda, se puede ajustar la viscosidad en el siguiente cambio, aunque para uso urbano recomendamos mantener la indicada por el fabricante.\n\nHay algunas señales que indican que el cambio no quedó bien hecho. Si la suspensión golpea al final de su recorrido en los huecos grandes, el nivel de aceite probablemente quedó bajo. Si la suspensión se siente rígida y la moto rebota sobre los baches pequeños, el nivel quedó alto y el aire comprimido sobre el aceite actúa como un resorte adicional. Si una barra suena distinta de la otra al comprimir el manubrio, los niveles no quedaron iguales. En todos estos casos conviene volver a abrir las barras y medir de nuevo el nivel con la herramienta, porque unos pocos milímetros cambian mucho el comportamiento.\n\nPara terminar, entregue el aceite usado en un punto de acopio. El aceite de suspensión contaminado es tan dañino para el ambiente como el aceite de motor.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [
+        "Motul",
+        "Yamaha"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "suspension",
+        "barras",
+        "aceite de suspension",
+        "retenedores",
+        "mantenimiento",
+        "paso a paso"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_barras_motul_fork_10w",
+      "retenedores_barra_fz150"
+    ]
+  },
+  {
+    "clave": "faq_moto_recalienta",
+    "titulo": "¿Por qué se recalienta el motor de mi moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-02-24",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Un motor de moto se recalienta principalmente por falta de aceite, aceite degradado, mezcla de combustible pobre, refrigeración deficiente o uso prolongado a bajas velocidades con mucho calor.\n\nEl aceite es responsable de una gran parte de la refrigeración en los motores enfriados por aire. Si el nivel está bajo o si el aceite ya cumplió su vida útil, el motor se calienta más. Revise el nivel y respete el intervalo de cambio.\n\nUna mezcla pobre, con poco combustible, eleva la temperatura de la combustión. Puede deberse a un carburador sucio o mal ajustado, a una entrada de aire falso en la admisión o a un inyector sucio. Una bujía con la porcelana blanca es una señal de mezcla pobre.\n\nEn motos refrigeradas por aire, el barro sobre las aletas del cilindro reduce la disipación de calor. En motos refrigeradas por líquido, hay que revisar el nivel del refrigerante, el ventilador y que el radiador no esté tapado.\n\nEl tráfico pesado en clima cálido es exigente: el motor trabaja caliente sin aire que lo enfríe. Apagar el motor en las esperas largas ayuda.\n\nSi el motor huele a quemado, pierde fuerza o hace ruidos metálicos, deténgase y déjelo enfriar antes de seguir.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "motor",
+        "recalentamiento",
+        "aceite",
+        "refrigeracion",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "bujia_ngk_d8ea"
+    ]
+  },
+  {
+    "clave": "ficha_kit_piston_cb125f",
+    "titulo": "Ficha técnica: kit de pistón y anillos Honda para CB 125F",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2023-11-28",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El kit de pistón Honda original para la CB 125F incluye el pistón, el juego de tres anillos, el pasador y los dos seguros del pasador. Se usa en la reparación del motor cuando hay pérdida de compresión, consumo excesivo de aceite o daño en el pistón.\n\nLos datos técnicos son los siguientes. El diámetro del pistón en medida estándar es de 52,4 milímetros. El juego de anillos está formado por un anillo de compresión superior, un segundo anillo de compresión y un anillo de aceite de tres piezas. El pasador es de acero templado. Existen sobremedidas para cilindros rectificados, pero este kit es de medida estándar.\n\nAntes de instalar un pistón estándar se debe medir el cilindro. Con un alesómetro se mide el diámetro en tres alturas y en dos direcciones. Si el desgaste o la ovalización superan los límites del manual, el cilindro debe rectificarse y se debe usar un pistón de sobremedida. Instalar un pistón estándar en un cilindro gastado no resuelve el consumo de aceite.\n\nTambién se mide la luz entre puntas de los anillos introduciendo cada anillo en el cilindro. Para anillos de compresión nuevos en motores de este tamaño, la luz suele estar entre 0,10 y 0,25 milímetros. Si supera el límite, el cilindro está gastado.\n\nDurante el montaje, los anillos se instalan con la marca hacia arriba y con las puntas desfasadas unos 120 grados entre sí, sin alinearlas con el pasador. Los seguros del pasador siempre se cambian por nuevos y se verifica que queden bien asentados en su ranura. Al montar el cilindro se usa un empaque de base nuevo, y la culata se aprieta en secuencia cruzada al torque del manual.\n\nDespués de la reparación, el motor necesita un periodo de rodaje de unos 1.000 kilómetros. Durante ese periodo se evitan las revoluciones altas y las cargas pesadas, y se cambia el aceite a los primeros 500 kilómetros para retirar las partículas del asentamiento.\n\nJunto con el kit de pistón se recomienda cambiar el empaque de culata, el empaque de base del cilindro y los sellos de las válvulas si la culata se desmonta, porque reutilizar empaques es una causa frecuente de fugas de compresión y de aceite después de la reparación.\n\nLas causas más comunes del desgaste prematuro del pistón son un filtro de aire en mal estado que deja pasar polvo, el uso de aceite degradado y el recalentamiento por mezcla pobre.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [
+        "Honda"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "motor",
+        "piston",
+        "anillos",
+        "honda",
+        "cb 125f",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "kit_piston_honda_cb125f",
+      "empaque_culata_akt_nkd125"
+    ]
+  },
+  {
+    "clave": "guia_ajuste_embrague",
+    "titulo": "Cómo ajustar el juego libre del embrague de la moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-10-01",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El embrague permite conectar y desconectar el motor de la caja de cambios. En las motos con cambios manuales se acciona con la manigueta izquierda a través de una guaya. Para que funcione bien, la guaya debe tener un pequeño juego libre: un recorrido de la manigueta en el que todavía no empieza a desembragar. Un juego incorrecto es la causa de muchos problemas de cambios duros o de embrague que patina.\n\nEl juego libre se mide en la punta de la manigueta. En la mayoría de motos de 100 a 200 cc debe estar entre 10 y 20 milímetros. Se mide moviendo la manigueta con la mano hasta sentir resistencia, sin apretarla.\n\nSi el juego es muy pequeño o nulo, el embrague queda parcialmente accionado todo el tiempo. Los discos no se aprietan con fuerza y el embrague patina: el motor sube de revoluciones pero la moto no acelera en proporción. Además, los discos se calientan y se queman. Si el juego es muy grande, el embrague no desacopla por completo cuando se aprieta la manigueta. Los cambios entran duros, la moto tiende a avanzar en primera con la manigueta apretada y cuesta encontrar el neutro.\n\nEl ajuste se hace en dos puntos. El ajuste fino está en la manigueta: es una rosca con una contratuerca. El ajuste grueso está en el extremo inferior de la guaya, cerca del motor.\n\nSiga estos pasos.\n1. Afloje la contratuerca del ajustador de la manigueta.\n2. Gire el ajustador para aumentar o reducir el juego hasta lograr entre 10 y 20 milímetros.\n3. Si el ajustador de la manigueta llega al final de su rosca, regréselo a la mitad de su recorrido.\n4. Haga el ajuste grueso en el extremo inferior de la guaya, aflojando sus tuercas y moviendo la funda.\n5. Termine el ajuste fino en la manigueta y apriete las contratuercas.\n6. Encienda el motor, apriete la manigueta y meta primera para comprobar que la moto no se mueve.\n7. Haga una prueba de marcha y verifique que el embrague no patina al acelerar en cambios altos.\n\nLa guaya también requiere mantenimiento. Debe moverse con suavidad dentro de su funda. Si se siente dura o tiene hilos rotos cerca de los terminales, se cambia. Una guaya original, como la de la AKT NKD 125, se instala siguiendo el mismo recorrido de la anterior, sin dobleces cerrados.\n\nSi después de ajustar el juego libre el embrague sigue patinando, el problema no está en la guaya sino en los discos o en los resortes del embrague. En ese caso hay que medir el espesor de los discos de fricción, como los del kit Honda para la CB 125F, y reemplazarlos si están por debajo del límite. También se debe revisar que el aceite del motor tenga norma JASO MA o MA2, porque un aceite inadecuado hace patinar el embrague.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [
+        "AKT",
+        "Honda"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "embrague",
+        "guaya",
+        "ajuste",
+        "juego libre",
+        "transmision"
+      ]
+    },
+    "productos_relacionados": [
+      "guaya_embrague_akt_nkd125",
+      "discos_embrague_honda_cb125f"
+    ]
+  },
+  {
+    "clave": "tech_sheet_yuasa_agm",
+    "titulo": "Technical sheet: Yuasa AGM motorcycle batteries",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2025-07-08",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Yuasa AGM batteries are sealed, maintenance-free lead-acid batteries used as original equipment on many motorcycles. AGM stands for absorbed glass mat: the electrolyte is held in fiberglass separators between the plates, so the battery cannot spill and never needs water. The store keeps two common references, the YTX7L-BS and the YTZ5S.\n\nThe YTX7L-BS is a 12 volt battery with a capacity of 6 ampere-hours and a cold cranking current of 100 amperes. It measures 113 by 70 by 130 millimeters. It fits bikes such as the Bajaj Pulsar NS 200, the Yamaha FZ 150, the Honda CB 190R, the Suzuki Gixxer 150 and the TVS Apache RTR 160.\n\nThe YTZ5S is a compact 12 volt battery with a capacity of 3.5 ampere-hours and a cold cranking current of 65 amperes. It measures 113 by 70 by 85 millimeters. It fits small bikes with electric start, including the Honda Wave 110S, the Yamaha Crypton and the Honda CB 125F.\n\nThe \"BS\" suffix indicates that the battery ships with a separate acid pack that is added before first use; once filled, the battery is sealed permanently. Some versions are delivered factory-activated and ready to install.\n\nA healthy AGM battery reads 12.8 to 13.0 volts at rest when fully charged. A reading of 12.5 volts means about 75 percent charge, and 12.0 volts means the battery is deeply discharged and should be recharged immediately. With the engine running at around 3,000 rpm, the charging system should deliver 13.5 to 14.5 volts at the terminals. Higher voltage overcharges the battery and dries it out; lower voltage leaves it undercharged.\n\nCharge AGM batteries with a smart charger designed for motorcycle batteries, at a current of about one tenth of the capacity: roughly 0.6 amperes for the YTX7L-BS and 0.35 amperes for the YTZ5S. Avoid fast chargers for cars, which can overheat a small battery. A maintenance charger is recommended if the bike will be parked for more than three or four weeks.\n\nWhen installing a battery, connect the positive terminal first and the negative terminal last, and remove them in the opposite order. This prevents a short circuit if the wrench touches the frame. Apply a thin layer of dielectric grease or petroleum jelly to the terminals to slow corrosion.\n\nTypical service life is two to four years, depending on climate and use. Heat shortens battery life, so batteries in hot regions often need replacement sooner. Keep the terminals clean and tight, and check that no accessory drains current when the ignition is off.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [
+        "Yuasa"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "battery",
+        "yuasa",
+        "agm",
+        "technical sheet",
+        "charging"
+      ]
+    },
+    "productos_relacionados": [
+      "bateria_yuasa_ytx7l_bs",
+      "bateria_yuasa_ytz5s",
+      "cargador_bateria_osram_batterycharge"
+    ]
+  }
+]

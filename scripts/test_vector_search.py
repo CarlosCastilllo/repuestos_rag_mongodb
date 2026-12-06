@@ -2,6 +2,7 @@
 
 import sys
 import time
+from datetime import datetime, timezone
 from uuid import uuid4
 
 from bson import ObjectId
@@ -46,7 +47,10 @@ def main() -> int:
         )
         return 1
 
-    idioma_prueba = f"prueba-{uuid4().hex}"
+    # La categoría única identifica los chunks temporales para filtrarlos y
+    # limpiarlos sin tocar datos reales.
+    categoria_prueba = f"prueba-{uuid4().hex}"
+    fecha = datetime.now(timezone.utc)
     documentos = [
         {
             "doc_id": ObjectId(),
@@ -54,16 +58,18 @@ def main() -> int:
             "estrategia_chunking": "fixed-size",
             "chunk_texto": f"Chunk sintético de prueba {indice}.",
             "embedding": _crear_vector(vector),
-            "modelo": "prueba-temporal",
-            "idioma": idioma_prueba,
+            "modelo": "all-MiniLM-L6-v2",
+            "idioma": "es",
+            "categoria": categoria_prueba,
+            "tipo": "guia",
+            "marca": [],
+            "fecha": fecha,
+            "fecha_ingesta": fecha,
         }
         for indice, vector in enumerate(((1.0, 0.0), (0.8, 0.6), (0.6, 0.8)))
     ]
     ids_insertados = []
-    filtro_limpieza = {
-        "idioma": idioma_prueba,
-        "modelo": "prueba-temporal",
-    }
+    filtro_limpieza = {"categoria": categoria_prueba}
     error_prueba = None
     error_limpieza = None
 
@@ -82,12 +88,13 @@ def main() -> int:
                     "numCandidates": 10,
                     "limit": 3,
                     "filter": {
-                        "idioma": {"$eq": idioma_prueba},
+                        "categoria": {"$eq": categoria_prueba},
+                        "idioma": {"$eq": "es"},
                         "estrategia_chunking": {"$eq": "fixed-size"},
                     },
                 }
             },
-            {"$project": {"_id": 1, "score": {"$meta": "vectorSearchScore"}}},
+            {"$project": {"_id": 1, "puntaje": {"$meta": "vectorSearchScore"}}},
         ]
         ids_encontrados = {
             resultado["_id"] for resultado in []
@@ -110,7 +117,7 @@ def main() -> int:
             )
         print(
             f"[OK] $vectorSearch devolvió {len(ids_encontrados)} chunks de prueba "
-            "con el filtro de idioma y estrategia"
+            "con el filtro de categoría, idioma y estrategia"
         )
     except Exception as error:
         error_prueba = error

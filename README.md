@@ -33,6 +33,23 @@ python -m scripts.init_db
 
 `init_db` se puede ejecutar varias veces; las colecciones existentes no se duplican.
 
+## Cargar el dataset
+
+Con las colecciones creadas, carga los datos de `data/seed/` (categorías, marcas,
+motos, proveedores, productos, 110 documentos y 63 imágenes):
+
+```powershell
+python -m scripts.ingest_data
+```
+
+El script también descarga las imágenes a `data/imagenes/`. Esa carpeta no se sube
+al repositorio: cada integrante que necesite las imágenes en su equipo (por ejemplo,
+para calcular los embeddings con CLIP) debe ejecutar este mismo comando.
+
+Se puede ejecutar varias veces sin duplicar datos: cada registro se identifica por su
+campo `clave`, conserva su `_id` y no pierde campos agregados después, como los
+embeddings. Las imágenes ya descargadas no se vuelven a descargar.
+
 ## Alinear una base ya inicializada con la plantilla PDF
 
 Si inicializaste anteriormente la base con el esquema previo, verifica primero que

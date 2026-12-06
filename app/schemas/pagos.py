@@ -1,6 +1,6 @@
 """Colección: pagos
 
-Campos esperados (referencia, aún sin validar):
+Campos esperados (validados con $jsonSchema en init_db):
 - pedido_id, metodo, valor, estado, fecha
 """
 

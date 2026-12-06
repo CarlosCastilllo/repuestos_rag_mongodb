@@ -1,7 +1,7 @@
 """Colección: cupones
 
-Campos esperados (referencia, aún sin validar):
-- codigo, descuento_pct, vigente_hasta, usos_restantes
+Campos esperados (validados con $jsonSchema en init_db):
+- codigo, descuento_pct, vigencia {desde, hasta}, usos_restantes (entero)
 """
 
 NOMBRE = "cupones"
@@ -9,7 +9,7 @@ NOMBRE = "cupones"
 # RN-05
 REGLAS = {
     "bsonType": "object",
-    "required": ["codigo", "descuento_pct", "vigente_hasta", "usos_restantes"],
+    "required": ["codigo", "descuento_pct", "vigencia", "usos_restantes"],
     "properties": {
         "codigo": {
             "bsonType": "string",
@@ -22,8 +22,15 @@ REGLAS = {
             "minimum": 1,
             "maximum": 100,
         },
-        "vigente_hasta": {"bsonType": "date"},
-        "usos_restantes": {"bsonType": "number", "minimum": 0},
+        "vigencia": {
+            "bsonType": "object",
+            "required": ["desde", "hasta"],
+            "properties": {
+                "desde": {"bsonType": "date"},
+                "hasta": {"bsonType": "date"},
+            },
+        },
+        "usos_restantes": {"bsonType": ["int", "long"], "minimum": 0},
     },
 }
 

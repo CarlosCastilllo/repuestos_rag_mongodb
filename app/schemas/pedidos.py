@@ -1,9 +1,9 @@
 """Colección: pedidos
 
-Campos esperados (referencia, aún sin validar):
+Campos esperados (validados con $jsonSchema en init_db):
 - cliente_id, vendedor, canal (mostrador/whatsapp), fecha
 - items [{producto_id, nombre_snapshot, precio_pagado, cantidad}]
-- cupon_aplicado {codigo, descuento_pct}, envio {tipo, estado, guia}
+- cupon_aplicado {cupon_id, codigo, descuento_pct} (copia histórica, opcional), envio {tipo, estado, guia}
 - devoluciones [], total
 """
 
@@ -47,13 +47,14 @@ REGLAS = {
                         "minimum": 0,
                         "exclusiveMinimum": True,
                     },
-                    "cantidad": {"bsonType": "number", "minimum": 1},
+                    "cantidad": {"bsonType": ["int", "long"], "minimum": 1},
                 },
             },
         },
         "cupon_aplicado": {
             "bsonType": "object",
             "properties": {
+                "cupon_id": {"bsonType": "objectId"},
                 "codigo": {"bsonType": "string"},
                 "descuento_pct": {"bsonType": "number"},
             },
@@ -77,7 +78,21 @@ REGLAS = {
                 "properties": {
                     "fecha": {"bsonType": "date"},
                     "motivo": {"bsonType": "string"},
-                    "items": {"bsonType": "array", "minItems": 1},
+                    "items": {
+                        "bsonType": "array",
+                        "minItems": 1,
+                        "items": {
+                            "bsonType": "object",
+                            "required": ["producto_id", "cantidad"],
+                            "properties": {
+                                "producto_id": {"bsonType": "objectId"},
+                                "cantidad": {
+                                    "bsonType": ["int", "long"],
+                                    "minimum": 1,
+                                },
+                            },
+                        },
+                    },
                 },
             },
         },

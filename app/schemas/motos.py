@@ -1,6 +1,6 @@
 """Colección: motos
 
-Campos esperados (referencia, aún sin validar):
+Campos esperados (validados con $jsonSchema en init_db):
 - marca, modelo, cilindraje, anio_desde, anio_hasta
 """
 

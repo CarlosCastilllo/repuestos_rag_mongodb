@@ -1,6 +1,6 @@
 """Colección: proveedores
 
-Campos esperados (referencia, aún sin validar):
+Campos esperados (validados con $jsonSchema en init_db):
 - nombre, contacto, telefono
 """
 

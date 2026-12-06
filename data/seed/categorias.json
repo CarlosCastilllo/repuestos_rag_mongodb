@@ -1,0 +1,12 @@
+[
+  {"nombre": "frenos", "descripcion": "Pastillas, bandas, discos, líquido de frenos, cables y componentes del sistema de frenado."},
+  {"nombre": "lubricantes", "descripcion": "Aceites de motor de 2 y 4 tiempos, aceites de transmisión, grasas y lubricantes de cadena."},
+  {"nombre": "transmision", "descripcion": "Kits de arrastre, cadenas, piñones, coronas, guayas y discos de embrague."},
+  {"nombre": "motor", "descripcion": "Piezas internas y externas del motor: empaques, válvulas, pistones, anillos y tornillería."},
+  {"nombre": "electrico", "descripcion": "Baterías, bujías, reguladores, bobinas, arranques y componentes del sistema eléctrico."},
+  {"nombre": "suspension", "descripcion": "Amortiguadores, retenedores, aceite de barras, rodamientos de dirección y bujes."},
+  {"nombre": "llantas", "descripcion": "Llantas tubeless y con neumático, neumáticos de repuesto y válvulas para moto."},
+  {"nombre": "filtros", "descripcion": "Filtros de aceite, filtros de aire y filtros de combustible."},
+  {"nombre": "iluminacion", "descripcion": "Bombillos, farolas, direccionales, stops y luces LED."},
+  {"nombre": "accesorios", "descripcion": "Cascos, guantes, protectores, espejos, maletas y artículos de seguridad para el motociclista."}
+]

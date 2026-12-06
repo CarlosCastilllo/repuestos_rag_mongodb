@@ -1,18 +1,18 @@
 """Colección: resenas
 
-Campos esperados (referencia, aún sin validar):
-- producto_id, cliente_id, rating, texto, fecha
+Campos esperados (validados con $jsonSchema en init_db):
+- producto_id, cliente_id, calificacion (1 a 5), texto, fecha
 """
 
 NOMBRE = "resenas"
 
 REGLAS = {
     "bsonType": "object",
-    "required": ["producto_id", "cliente_id", "rating", "fecha"],
+    "required": ["producto_id", "cliente_id", "calificacion", "fecha"],
     "properties": {
         "producto_id": {"bsonType": "objectId"},
         "cliente_id": {"bsonType": "objectId"},
-        "rating": {
+        "calificacion": {
             "bsonType": "number",
             "minimum": 1,
             "maximum": 5,

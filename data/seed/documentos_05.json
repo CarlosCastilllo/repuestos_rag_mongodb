@@ -1,0 +1,502 @@
+[
+  {
+    "clave": "guia_mantenimiento_preventivo_10000km",
+    "titulo": "Revisión de los 10.000 kilómetros: motor, encendido, frenos y transmisión",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-06-25",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La revisión de los 10.000 kilómetros es una de las más completas en la vida de una moto de baja cilindrada. A diferencia de los cambios de aceite, que son frecuentes y sencillos, esta revisión incluye ajustes del motor, del sistema de encendido, de los frenos y de la transmisión. En motos como la Honda CB 125F, la Yamaha YBR 125 o la AKT NKD 125, hacerla a tiempo mantiene el rendimiento original y previene daños costosos. Esta guía recorre los puntos de la revisión en el orden en que se hacen en el taller.\n\nEl primer bloque es el motor. Se empieza con el cambio de aceite y la limpieza o cambio del filtro, igual que en cualquier mantenimiento, pero aprovechando que el aceite viejo está fuera se revisa con más atención. Se observa si tiene partículas metálicas, aspecto lechoso u olor a gasolina. Luego se calibra la holgura de válvulas con el motor frío. En los motores de 125 cc tipo OHC con balancines, la holgura típica está entre 0,05 y 0,12 milímetros según el modelo y la válvula, y se ajusta con galgas siguiendo el valor exacto del manual. Una holgura cerrada produce pérdida de compresión y dificultad para encender en caliente; una holgura abierta produce un tic tic metálico.\n\nDentro del mismo bloque se revisa la compresión del motor con un compresómetro. Se retira la bujía, se instala el medidor y se acciona el arranque con el acelerador abierto. Un motor de 125 cc en buen estado suele marcar entre 140 y 180 PSI, según el diseño. Una compresión baja indica desgaste de anillos o fugas en las válvulas. También se revisa el ajuste de la cadenilla de distribución en los motores que tienen tensor manual, y se verifica que no haya fugas de aceite en las tapas y en la base del cilindro.\n\nEl segundo bloque es el sistema de admisión y combustible, que se relaciona directamente con la combustión. Se limpia o cambia el filtro de aire; un filtro de espuma se lava y se aceita, y uno de papel se reemplaza. En motos con carburador se limpia la cuba, se revisan los surtidores y se ajusta el mínimo y la mezcla. En motos de inyección se revisa con escáner que no haya códigos de falla y se limpia el cuerpo de aceleración. Por último se revisan las mangueras de combustible, que con el calor se endurecen y pueden agrietarse.\n\nAhora pasamos a un sistema diferente: el encendido. La bujía se cambia en esta revisión, porque las bujías de níquel tienen una vida útil de 8.000 a 10.000 kilómetros. Antes de botar la vieja, se observa su color para confirmar que la mezcla esté bien. Una bujía café claro indica buena combustión; una negra con hollín indica mezcla rica, y una blanca indica mezcla pobre o recalentamiento. La bujía nueva se calibra y se aprieta al torque correcto: entre 10 y 12 N·m para rosca de 10 milímetros y entre 15 y 20 N·m para rosca de 12 milímetros. También se revisan el capuchón y el cable de alta, que no deben tener grietas.\n\nEn el sistema eléctrico se completa la revisión con la batería y el sistema de carga. Se mide el voltaje en reposo y con el motor a 3.000 revoluciones, que debe estar entre 13,5 y 14,5 voltios. Se limpian los bornes y se comprueba el funcionamiento de todas las luces, el pito y los direccionales.\n\nEl tercer bloque, totalmente distinto, es el sistema de frenos. En el freno delantero de disco se mide el espesor de las pastillas y del disco, y se limpia la pinza. Si las pastillas tienen menos de 2 milímetros, se cambian. Se revisa el líquido de frenos; si tiene dos años o está oscuro, se cambia y se purga. En el freno trasero de tambor se retira la rueda, se limpian el tambor y las bandas, y se mide el espesor del material. A los 10.000 kilómetros es frecuente que las bandas traseras de una moto urbana estén cerca del límite, sobre todo si el conductor usa mucho el pedal. La leva se engrasa con una capa delgada y se ajusta el juego libre del pedal entre 20 y 30 milímetros.\n\nEl cuarto bloque es la transmisión secundaria. Se limpia y lubrica la cadena, se mide su estiramiento y se observa el desgaste de los dientes del piñón y la corona. A los 10.000 kilómetros, un kit estándar bien mantenido suele estar a mitad de su vida útil, mientras que uno descuidado ya puede necesitar cambio. Se ajusta la tensión y se verifica la alineación de la rueda. También se revisa el juego libre del embrague en la manigueta, que debe estar entre 10 y 20 milímetros, y el estado de la guaya.\n\nEl quinto bloque abarca el chasis. Se revisan los rodamientos de las ruedas moviendo cada rueda de lado a lado con la moto levantada; no debe haber juego. Se revisan los rodamientos de la dirección girando el manubrio de tope a tope; el movimiento debe ser suave y sin puntos marcados. Se revisan las barras de la suspensión en busca de fugas de aceite y los amortiguadores traseros. Por último, se verifica el apriete de los tornillos principales: ejes, soportes del motor, tijeras y manubrio.\n\nPara terminar la revisión, se hace una prueba de ruta. El técnico verifica que el motor encienda con facilidad en frío y en caliente, que acelere sin fallas, que los cambios entren con suavidad, que los frenos detengan la moto en línea recta y que no haya ruidos ni vibraciones anormales.\n\nUn resumen útil de la revisión de los 10.000 kilómetros es el siguiente: aceite y filtro, holgura de válvulas, compresión, filtro de aire, carburación o inyección, bujía, sistema de carga, pastillas, bandas y líquido de frenos, kit de arrastre y embrague, rodamientos, dirección y suspensión. Programar esta revisión y hacerla completa es la mejor manera de que una moto de trabajo supere los 50.000 kilómetros en buenas condiciones.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [
+        "Honda",
+        "Yamaha",
+        "AKT"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "mantenimiento",
+        "revision",
+        "motor",
+        "valvulas",
+        "bujia",
+        "frenos",
+        "cadena"
+      ]
+    },
+    "productos_relacionados": [
+      "valvulas_yamaha_ybr125",
+      "bujia_ngk_cpr8ea9",
+      "bujia_ngk_d8ea",
+      "filtro_aire_akt_nkd125",
+      "banda_freno_trasera_125",
+      "kit_arrastre_riffel_nkd125",
+      "aceite_motul_5100_10w40"
+    ]
+  },
+  {
+    "clave": "guia_limpieza_pinza_freno",
+    "titulo": "Limpieza y mantenimiento de la pinza de freno de disco",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-01-12",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La pinza de freno es el componente que convierte la presión del líquido de frenos en fuerza sobre las pastillas. Está expuesta al agua, al polvo, al barro y al calor, y con el tiempo acumula suciedad que frena el movimiento de los pistones y de los pasadores. Una pinza sucia produce desgaste irregular de las pastillas, ruidos, frenos que se quedan pegados y pérdida de potencia de frenado. Por eso recomendamos limpiarla cada 6.000 kilómetros, o en cada cambio de pastillas, y con más frecuencia en temporada de lluvias.\n\nHay dos tipos principales de pinza en las motos. La pinza flotante tiene los pistones en un solo lado y un cuerpo que se desliza sobre pasadores para apretar la pastilla del lado opuesto. Es la más común en motos de baja y mediana cilindrada. La pinza fija tiene pistones en ambos lados y no se desliza; se usa en motos de mayor desempeño. En las pinzas flotantes, el estado de los pasadores de deslizamiento es tan importante como el de los pistones.\n\nLa herramienta necesaria incluye llaves para los tornillos de la pinza, un destornillador o punzón para el pasador de las pastillas, limpiador de frenos en aerosol, cepillo de cerdas suaves o un cepillo de dientes, trapos que no suelten pelusa, grasa de silicona o grasa específica para pinzas de freno, y guantes. Nunca se usa gasolina, ACPM ni limpiadores de motor, porque dañan los sellos de caucho de los pistones.\n\nSiga estos pasos para limpiar una pinza flotante sin abrir el sistema hidráulico.\n1. Ubique la moto en el gato central y proteja la llanta y el disco con un trapo.\n2. Retire el seguro y el pasador de las pastillas, y saque las pastillas observando su posición y la del resorte antirruido.\n3. Afloje los dos tornillos que fijan la pinza a la barra o al soporte, y retire la pinza del disco sin desconectar la manguera.\n4. Sujete la pinza con un alambre para que no quede colgando de la manguera.\n5. Rocíe limpiador de frenos sobre el cuerpo de la pinza, los pistones y la zona de las pastillas, y cepille con suavidad.\n6. Apriete la manigueta con mucho cuidado para que los pistones salgan unos milímetros, sin dejar que se salgan por completo.\n7. Limpie la superficie expuesta de los pistones con limpiador y un trapo, retirando la suciedad y el óxido superficial.\n8. Empuje los pistones de regreso hasta el fondo con los dedos o con una herramienta plana, vigilando que el nivel del depósito no rebose.\n9. Repita los pasos 6 a 8 dos o tres veces hasta que los pistones se muevan con suavidad.\n10. En las pinzas flotantes, retire el soporte deslizante, limpie los pasadores y sus guardapolvos, y aplique una capa delgada de grasa de silicona.\n11. Monte de nuevo el soporte comprobando que se deslice sin esfuerzo.\n12. Limpie el disco con limpiador de frenos para retirar cualquier rastro de grasa.\n13. Instale las pastillas con su resorte antirruido, el pasador y el seguro.\n14. Monte la pinza y apriete sus tornillos entre 25 y 30 N·m.\n15. Bombee la manigueta hasta que se sienta firme antes de mover la moto.\n\nDurante la limpieza es buen momento para revisar el estado de los componentes. Los pistones deben tener una superficie lisa; si presentan picaduras de óxido profundas, dañan los sellos y causan fugas o atascamientos. Los guardapolvos de los pistones y de los pasadores no deben estar rotos. El pasador de las pastillas debe estar recto y sin desgaste. Si algún componente está dañado, existen kits de reparación con sellos y guardapolvos nuevos.\n\nHay señales que indican que una pinza necesita más que una limpieza. Si después de limpiar la rueda sigue frenada o se calienta mucho después de un recorrido corto, un pistón puede estar pegado por corrosión detrás del sello. Si hay líquido de frenos alrededor de los pistones, un sello está dañado. En estos casos hay que desarmar la pinza, cambiar los sellos y purgar el sistema. Es un trabajo que requiere experiencia y que recomendamos hacer en el taller.\n\nLa grasa es un punto que genera muchas dudas. Solo los pasadores de deslizamiento y la parte trasera de las pastillas, en algunos diseños, llevan grasa específica para frenos, y siempre en capas muy delgadas. Nunca se aplica grasa en el material de fricción, en el disco ni en el cuerpo de los pistones en contacto con las pastillas. Una pastilla contaminada con grasa no se recupera.\n\nDespués de la limpieza, la moto debe frenar con más suavidad y precisión, sin ruidos ni roces. Las pastillas se desgastarán de forma pareja y durarán más. Este mantenimiento sencillo, que toma menos de una hora, evita reparaciones costosas y mantiene la seguridad del sistema de frenos.\n\nUn caso particular es el de las motos que trabajan en zonas costeras o que se lavan con mucha frecuencia. La sal y la humedad aceleran la corrosión de los pistones y de los pasadores, así que en ellas conviene limpiar la pinza cada 3.000 kilómetros. En las motos que pasan mucho tiempo paradas ocurre algo parecido: los pistones se pegan por falta de movimiento, y al volver a usarlas el freno puede quedar trabado. Bombear la manigueta varias veces antes de rodar ayuda a liberarlos.\n\nPor último, si la moto tiene más de dos años sin cambio de líquido de frenos, conviene hacerlo en la misma visita. Un líquido DOT 4 nuevo, como el Bosch DOT 4, protege los componentes internos de la pinza contra la corrosión y recupera el punto de ebullición.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Bosch"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "frenos",
+        "pinza",
+        "pistones",
+        "limpieza",
+        "pasadores",
+        "mantenimiento"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_pulsar_ns200",
+      "pastillas_freno_del_apache_rtr160",
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "ficha_liquido_frenos_bosch_dot4",
+    "titulo": "Ficha técnica: líquido de frenos Bosch DOT 4",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2023-12-18",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El líquido de frenos Bosch DOT 4 es un fluido sintético a base de glicoles y ésteres de borato para sistemas de freno hidráulico. Se presenta en envase de 250 mililitros, cantidad suficiente para cambiar el líquido y purgar el freno delantero de la mayoría de motos pequeñas.\n\nSus datos técnicos principales son un punto de ebullición seco de unos 260 grados Celsius y un punto de ebullición húmedo de unos 165 grados Celsius, ambos por encima de lo exigido por la norma DOT 4. Es compatible con los líquidos DOT 3 y DOT 5.1, pero no con el DOT 5 a base de silicona.\n\nEs apto para motos cuyo depósito indica DOT 4 o DOT 3, con o sin ABS.\n\nComo todos los líquidos a base de glicol, absorbe humedad del aire. Por eso se cambia cada dos años y el envase debe mantenerse bien cerrado. Una vez abierto, conviene usarlo en pocos meses.\n\nDaña la pintura y algunos plásticos: si cae, se lava de inmediato con abundante agua. Se debe guardar fuera del alcance de los niños.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Bosch"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "liquido de frenos",
+        "dot 4",
+        "bosch",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "ficha_lubricante_cadena_motul_c2",
+    "titulo": "Ficha técnica: lubricante de cadena Motul C2 Chain Lube Road",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2026-03-30",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El Motul C2 Chain Lube Road es un lubricante en aerosol para cadenas de motos de calle. Es apto para cadenas estándar y para cadenas selladas con o-ring, x-ring y z-ring, porque no ataca los sellos de caucho. Se presenta en envase de 400 mililitros.\n\nSu formulación tiene una característica importante: al aplicarlo es fluido, lo que le permite penetrar entre los rodillos y las placas de la cadena, y después de unos minutos se vuelve pegajoso y forma una película que se adhiere al metal. Gracias a esto no sale despedido con la fuerza centrífuga cuando la cadena gira a alta velocidad, lo que mantiene limpia la rueda trasera y el basculante.\n\nEl lubricante protege la cadena contra el desgaste, la corrosión y el agua. Su película resiste el lavado con agua de lluvia mejor que un aceite común. Para condiciones de mucho barro o competencia existen otras versiones, pero la versión Road está pensada para el uso urbano y de carretera.\n\nLa forma de aplicación es la siguiente. Primero se limpia la cadena con un limpiador específico, como el Motul C1, y se deja secar. Luego se agita bien el envase, se aplica el producto en la cara interna de la cadena mientras se gira la rueda trasera con la mano, apuntando a la zona entre las placas donde están los rodillos. Se deja actuar al menos diez minutos antes de rodar, y se retira el exceso de las placas externas con un trapo.\n\nLa frecuencia recomendada de aplicación es cada 500 kilómetros en uso normal, y siempre después de rodar bajo la lluvia o de lavar la moto. En motos de trabajo que recorren más de 150 kilómetros diarios, conviene lubricar cada dos o tres días.\n\nEs importante evitar que el producto caiga sobre la llanta, el disco o las pastillas de freno. Si cae en el disco, se limpia de inmediato con limpiador de frenos. Para proteger la llanta, se puede poner un cartón entre la cadena y la rueda durante la aplicación.\n\nComparado con el uso de aceite de motor quemado, que todavía es una práctica común, el lubricante específico penetra mejor, no atrae tanto polvo, no ensucia la moto y alarga de forma notable la vida del kit de arrastre. El aceite quemado además contiene partículas abrasivas que aceleran el desgaste.\n\nEl producto es inflamable y se debe usar en un lugar ventilado, lejos de fuentes de calor y con el motor apagado.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "lubricante de cadena",
+        "motul",
+        "c2",
+        "ficha tecnica",
+        "o-ring",
+        "aerosol"
+      ]
+    },
+    "productos_relacionados": [
+      "lubricante_cadena_motul_c2",
+      "kit_limpieza_cadena_motul"
+    ]
+  },
+  {
+    "clave": "tech_sheet_grease_lm2",
+    "titulo": "Technical sheet: Castrol LM Grease 2 multipurpose grease",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2024-12-11",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Castrol LM Grease 2 is a multipurpose lithium soap grease with mineral base oil. It is sold in a 500 gram container and is used in the workshop for many lubrication points on a motorcycle.\n\nIts NLGI consistency grade is 2, which is the most common grade for general use. It has a dropping point of about 180 degrees Celsius, good water resistance and good mechanical stability, so it does not soften excessively when worked.\n\nTypical applications on motorcycles include wheel bearings that are not sealed, steering head bearings, swingarm pivots, brake pedal and gear shifter pivots, the brake cam of drum brakes in very thin layers, and the side and center stand pivots.\n\nIt should not be used on brake pads, brake shoes, brake discs or the inside of brake drums, and it should not be used on caliper slide pins with rubber boots, which require a silicone-based brake grease. It is not a chain lubricant.\n\nApply it to clean surfaces after removing old grease and dirt. Keep the container closed to avoid contamination with dust.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Castrol"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "grease",
+        "castrol",
+        "lithium",
+        "technical sheet",
+        "bearings"
+      ]
+    },
+    "productos_relacionados": [
+      "grasa_castrol_lm2"
+    ]
+  },
+  {
+    "clave": "faq_consumo_aceite",
+    "titulo": "¿Es normal que mi moto consuma aceite?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2023-08-29",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Un consumo pequeño de aceite es normal en cualquier motor de 4 tiempos. Parte del aceite que lubrica las paredes del cilindro se quema en la combustión, y otra parte se evapora con el calor. En una moto de 125 cc en buen estado, un consumo de hasta 50 a 100 mililitros cada 1.000 kilómetros se considera normal, sobre todo en clima cálido o con uso exigente.\n\nEl consumo se vuelve preocupante cuando supera unos 250 mililitros cada 1.000 kilómetros, o cuando la moto necesita que le agreguen aceite con frecuencia entre cambios. A partir de medio litro cada 1.000 kilómetros, el motor necesita reparación.\n\nLas causas de un consumo alto pueden ser internas o externas. Las causas externas son las fugas: aceite que sale por la tapa de válvulas, por el tapón de drenaje, por los retenedores del cigüeñal o del eje de cambios, o por la base del cilindro. Se reconocen porque el motor se ve húmedo de aceite y aparecen gotas en el piso.\n\nLas causas internas hacen que el aceite se queme dentro del motor. Las más comunes son los anillos del pistón gastados o pegados, el cilindro desgastado y los sellos de las guías de válvula endurecidos. Un síntoma típico es el humo azul por el escape, sobre todo al acelerar después de una bajada o al encender en frío. La bujía también se ensucia con depósitos negros y húmedos.\n\nHay otras causas menos evidentes. Un nivel de aceite por encima del máximo hace que el exceso se expulse por el respiradero del carter hacia la caja de aire. Un aceite de viscosidad demasiado baja para el desgaste del motor también aumenta el consumo. Y un filtro de aire en mal estado deja entrar polvo que desgasta los anillos y el cilindro.\n\nPara medir el consumo de forma confiable, se llena el aceite hasta la marca de máximo, se anota el kilometraje, y después de 1.000 kilómetros se mide cuánto aceite hace falta para volver a la misma marca, siempre con la moto derecha y el motor reposado un minuto.\n\nSi el consumo es moderado y el motor no tiene otros síntomas, un aceite 20W-50 puede reducirlo mientras se planea la reparación. Si es alto, la solución es reparar: cambiar anillos, rectificar el cilindro o cambiar los sellos de válvula. Un kit de pistón y anillos nuevo, instalado en un cilindro en buen estado, devuelve la compresión y elimina el consumo excesivo.\n\nNunca deje que el nivel baje del mínimo. Un motor que consume aceite y además trabaja con nivel bajo se recalienta y puede fundirse.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "consumo de aceite",
+        "motor",
+        "anillos",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "kit_piston_honda_cb125f"
+    ]
+  },
+  {
+    "clave": "faq_pinchazo_que_hacer",
+    "titulo": "¿Qué hago si se me pincha la llanta de la moto en la vía?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-06-18",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Lo primero cuando se pincha una llanta en marcha es mantener la calma y no frenar de golpe. Una llanta que pierde aire hace que la moto se sienta inestable, pesada en la dirección o que se mueva de un lado a otro. Sostenga el manubrio con firmeza, suelte el acelerador de forma progresiva, frene con suavidad usando sobre todo el freno de la rueda que no está pinchada, y oríllese en un lugar seguro, lejos del flujo de vehículos.\n\nLo que se puede hacer después depende del tipo de llanta.\n\nSi la llanta es tubeless, es decir, sin cámara, normalmente pierde aire despacio y el objeto que la pinchó suele quedar incrustado. No retire el clavo si no tiene con qué reparar, porque taponea el agujero. Si lleva un kit de reparación de tarugos y un inflador, se puede hacer una reparación de emergencia: se retira el objeto, se prepara el agujero con el escariador, se introduce el tarugo con cemento y se infla. Esta reparación permite llegar al taller, donde se debe hacer una reparación definitiva con parche por dentro.\n\nSi la llanta es de neumático, es decir, con cámara, la pérdida de aire suele ser rápida y no se puede reparar sin desmontar la rueda. Rodar con la llanta desinflada puede cortar la cámara y dañar la llanta y el rin. Lo más recomendable es empujar la moto hasta un montallantas cercano o pedir asistencia. Si tiene que avanzar unos metros, hágalo a muy baja velocidad.\n\nEn ambos casos, no ruede largas distancias con la llanta desinflada. Una llanta que trabaja sin aire se calienta, se deforma y puede salirse del rin.\n\nPara estar preparado, recomendamos llevar en la moto un kit de reparación de tarugos si las llantas son tubeless, un inflador pequeño de 12 voltios o cartuchos de CO2, y el número de un servicio de asistencia. En motos con llantas de neumático, saber dónde quedan los montallantas en las rutas habituales es útil.\n\nUna precaución adicional es señalizar la presencia de la moto mientras se revisa la llanta. Encienda las luces de parqueo si la moto las tiene, use un chaleco reflectivo si es de noche y nunca trabaje sobre la vía del lado del tráfico.\n\nDespués del pinchazo, revise la llanta por dentro y por fuera. Si el agujero está en el costado o mide más de 6 milímetros, la llanta debe reemplazarse. Las cámaras con más de tres parches también deben cambiarse.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "llantas",
+        "pinchazo",
+        "tubeless",
+        "neumatico",
+        "emergencia"
+      ]
+    },
+    "productos_relacionados": [
+      "neumatico_irc_275_300_18",
+      "llanta_irc_nr73_90_90_18"
+    ]
+  },
+  {
+    "clave": "faq_tubeless_vs_neumatico",
+    "titulo": "¿Qué es mejor, llanta tubeless o llanta con neumático?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2023-09-14",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Ninguna es mejor en todos los casos. La elección depende sobre todo del tipo de rin de la moto, y cada sistema tiene ventajas y desventajas.\n\nLa llanta tubeless no usa cámara: el aire queda sellado entre la llanta y el rin. Su principal ventaja es la seguridad ante un pinchazo, porque el aire sale despacio y el conductor tiene tiempo de detenerse de forma controlada. Además, se calienta menos al no tener fricción entre cámara y llanta, pesa un poco menos y se puede reparar de emergencia sin desmontar la rueda, con un kit de tarugos. Su desventaja es que necesita un rin hermético, normalmente de aleación, y su montaje requiere más cuidado.\n\nLa llanta con neumático usa una cámara de caucho en su interior. Es el sistema de las motos con rines de radios, que no son herméticos porque el aire se escaparía por los agujeros de los radios. Sus ventajas son que la llanta y la cámara son más económicas, que se puede montar en rines de radios, que resisten mejor golpes fuertes en vías destapadas y que la cámara se repara con un parche en cualquier montallantas. Su desventaja principal es que, al pincharse, la cámara pierde aire en segundos, lo que puede causar pérdida de control a alta velocidad.\n\nEn resumen, si la moto tiene rines de aleación aptos para tubeless, lo recomendable es usar llantas tubeless por seguridad. Si tiene rines de radios, se debe usar llanta con neumático, salvo que el rin se adapte con un sistema de sellado especial.\n\nUn error común es montar una llanta tubeless en un rin de radios sin cámara. Esto no funciona: el aire se escapa por los radios. Sí se puede montar una llanta tubeless con una cámara dentro, pero entonces se pierden las ventajas del sistema tubeless.\n\nTampoco se debe montar una llanta diseñada solo para cámara, sin la marca tubeless en el costado, como si fuera tubeless, porque su talón no está diseñado para sellar.\n\nEn cuanto al costo, una cámara nueva es económica y su reparación también, mientras que una llanta tubeless suele costar algo más. Sin embargo, la diferencia de seguridad ante un pinchazo justifica la inversión en motos con rines de aleación que circulan a velocidades de carretera.\n\nCon cualquier sistema, mantener la presión correcta es la mejor manera de evitar pinchazos y desgaste prematuro. Revise la presión cada semana con las llantas frías.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "llantas",
+        "tubeless",
+        "neumatico",
+        "camara",
+        "comparacion"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_irc_nr73_90_90_18",
+      "llanta_michelin_city_pro_275_18",
+      "neumatico_irc_275_300_18"
+    ]
+  },
+  {
+    "clave": "tech_sheet_ngk_iridium",
+    "titulo": "Technical sheet: NGK Iridium IX spark plugs",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2024-06-12",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "NGK Iridium IX spark plugs are a premium line that uses a fine iridium center electrode instead of the conventional nickel alloy electrode. This technical sheet explains how they work, their advantages and limitations, and their installation data, using the CR8EIX reference stocked by the store as the main example.\n\nA spark plug produces the electric arc that ignites the air and fuel mixture in the combustion chamber. The voltage required to create that arc depends on several factors, including the shape and diameter of the center electrode. A thinner electrode concentrates the electric field at its tip, so the spark forms with less voltage. However, a thin nickel electrode would wear away quickly because of the heat and the electrical erosion of each spark. Iridium solves this problem. It is one of the hardest and most heat-resistant metals, with a melting point above 2,400 degrees Celsius, so an iridium electrode can be made very thin without wearing out quickly.\n\nThe Iridium IX center electrode has a diameter of only 0.6 millimeters, compared with about 2.5 millimeters for a standard nickel plug. The ground electrode has a tapered shape that reduces the quenching effect, which is the cooling of the flame kernel by the metal around it. Together, these features produce a stronger and more stable spark.\n\nThe CR8EIX reference has a 10 millimeter thread, a resistor, heat range 8 and a 19 millimeter thread reach. Its factory gap is 0.8 millimeters. It replaces the standard CR8E plug and is used in fuel-injected engines of 200 cc and more, such as the Bajaj Pulsar NS 200, the KTM Duke 200, the Kawasaki Z400 and the Honda CB 190R.\n\nThe practical benefits for the rider are several. Cold starts are easier, because the plug needs less voltage to fire. Idle is smoother and throttle response is crisper, especially at low engine speeds. Combustion is more complete, which can slightly reduce fuel consumption and emissions. The plug also lasts much longer: an iridium plug can typically run 20,000 to 30,000 kilometers in a motorcycle engine, while a nickel plug is usually replaced every 8,000 to 10,000 kilometers.\n\nThere are limitations as well. An iridium plug does not add power to a healthy engine in a way that the rider will clearly feel; the benefits are mostly in consistency and durability. It costs about four times as much as a nickel plug. And it cannot fix problems that come from elsewhere, such as a dirty air filter, a poorly adjusted carburetor or worn piston rings.\n\nThe heat range must match the engine. The number in the NGK code indicates how quickly the plug transfers heat from its tip to the cylinder head. Lower numbers are hotter plugs and higher numbers are colder plugs. Always use the heat range recommended by the motorcycle manufacturer unless a technician advises otherwise. Using a plug that is too hot can cause pre-ignition and engine damage, and a plug that is too cold can foul with carbon.\n\nInstallation requires care. Follow these steps.\n1. Let the engine cool completely before removing the old plug.\n2. Clean the area around the plug with compressed air to keep dirt out of the cylinder.\n3. Check the gap of the new plug with a wire gauge, but do not adjust it by pressing on the center electrode; if adjustment is required, bend only the ground electrode slightly.\n4. Thread the plug in by hand until it seats, to avoid cross-threading.\n5. Tighten a new 10 millimeter plug to 10 to 12 N·m, or about half a turn after it seats if no torque wrench is available.\n6. Refit the plug cap firmly until it clicks into place.\n\nA common mistake is using a gap tool with a wedge shape that slides between the electrodes and pushes against the fine iridium tip. This can bend or break the center electrode. NGK iridium plugs are pre-gapped at the factory and usually need no adjustment.\n\nThe store also recommends checking the plug at every major service even if it is within its life. Remove it, inspect the color of the insulator and the shape of the electrodes, and reinstall it at the correct torque.\n\nThe condition of a used iridium plug can be read like any other plug. A light tan or gray insulator indicates normal combustion. Black, dry carbon indicates a rich mixture or a lot of idling. Wet, oily deposits indicate oil burning. A white insulator with blistering indicates overheating.\n\nRiders sometimes ask whether they can use an iridium plug in a carbureted 125 cc engine. They can, as long as the thread, reach and heat range match the original plug. The engine will start and idle reliably, and the plug will last longer, but the improvement in performance will be modest. For riders who want fewer maintenance tasks, the longer interval may still justify the higher price. It is also worth remembering that a spark plug works as part of a system. A worn plug cap, a cracked high-tension lead or a weak ignition coil can make even a new iridium plug misfire, so these components should be inspected whenever the plug is replaced.\n\nFinally, compared with the CPR8EA-9, a nickel plug with a projected tip used in many 125 and 150 cc engines, the iridium plug offers longer life and a more stable spark. For small commuter bikes that receive frequent maintenance, a quality nickel plug is perfectly adequate. For fuel-injected engines with longer service intervals, the iridium plug is the better choice.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [
+        "NGK",
+        "Bajaj",
+        "KTM",
+        "Kawasaki",
+        "Honda"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "spark plug",
+        "iridium",
+        "ngk",
+        "technical sheet",
+        "ignition",
+        "performance"
+      ]
+    },
+    "productos_relacionados": [
+      "bujia_ngk_iridium_cr8eix",
+      "bujia_ngk_cpr8ea9"
+    ]
+  },
+  {
+    "clave": "guia_luces_led_conversion",
+    "titulo": "Cambiar a luces LED en la moto: ventajas, riesgos y cómo hacerlo",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-12-20",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las luces LED se han vuelto muy populares entre los motociclistas por su luz blanca, su bajo consumo y su larga vida útil. Muchas motos nuevas ya las traen de fábrica, y en las motos con bombillos halógenos es común querer cambiarlas. Sin embargo, una conversión mal hecha puede reducir la visibilidad, encandilar a otros conductores y causar fallas eléctricas. Esta guía explica cuándo vale la pena el cambio y cómo hacerlo de forma correcta.\n\nLas ventajas de las luces LED son reales. Consumen mucho menos energía que un halógeno: un bombillo LED de posición consume alrededor de 1 vatio frente a 5 vatios de un incandescente, y un LED de farola puede consumir la mitad que un halógeno de 35 vatios. Esto alivia el sistema de carga, que en las motos pequeñas tiene una capacidad limitada. Además, los LED duran decenas de miles de horas, resisten mejor las vibraciones y encienden de forma instantánea, lo que es importante en las luces de freno.\n\nEl primer punto que hay que entender es que no todos los cambios a LED son iguales. Las luces pequeñas, como las de posición, placa, tablero y direccionales, se pueden cambiar a LED con pocos riesgos. Existen bombillos LED con la misma base de los originales, como los T10 W5W para luz de posición y placa. El cambio es directo y mejora la visibilidad lateral.\n\nLa farola principal es otro asunto. Una farola halógena tiene un reflector o un lente diseñado para la posición exacta del filamento del bombillo halógeno. Un bombillo LED de reemplazo tiene sus chips en una posición distinta, por lo que la luz no se proyecta como debería. El resultado puede ser un haz disperso que ilumina menos la vía y encandila a los conductores que vienen en sentido contrario. Por eso, antes de cambiar el bombillo de la farola por un LED, conviene verificar que el producto esté diseñado para replicar la posición del filamento y revisar el corte del haz contra una pared.\n\nSi el objetivo es ver mejor de noche sin cambiar la tecnología, una alternativa segura es un bombillo halógeno de alto rendimiento, como el Osram Night Breaker H4, que ilumina más lejos que uno estándar y conserva el patrón de luz original. Para motos pequeñas que usan HS1, un halógeno nuevo de buena marca ya representa una mejora frente a un bombillo envejecido. Los bombillos halógenos pierden intensidad con las horas de uso, porque el tungsteno del filamento se evapora y oscurece el vidrio, así que un bombillo viejo puede iluminar mucho menos que uno nuevo aunque no esté fundido. Cambiarlo cada uno o dos años en motos que ruedan mucho de noche es una mejora económica y legalmente segura, que no altera el diseño de la farola ni el consumo eléctrico de la moto.\n\nOtro tema importante son los direccionales. Los direccionales LED consumen tan poca corriente que el relé intermitente original, que funciona por el calor de la corriente, no los detecta. El resultado es que los direccionales parpadean muy rápido o se quedan fijos. Hay dos soluciones: instalar un relé intermitente electrónico compatible con LED, que es la opción recomendada, o poner resistencias en paralelo, que se calientan y desperdician la energía que se quería ahorrar.\n\nTambién hay que considerar la corriente alterna. En muchas motos pequeñas, la farola funciona con corriente alterna que viene directamente del estator, sin pasar por la batería. Algunos LED solo funcionan con corriente continua y en estas motos parpadean o se dañan. Antes de comprar, se debe verificar que el bombillo LED sea compatible con corriente alterna o con el sistema de la moto.\n\nConviene además recordar que una luz más blanca no siempre significa ver mejor. Con lluvia o neblina, la luz muy fría, por encima de 6.000 kelvin, se refleja en las gotas y reduce la visibilidad, mientras que la luz cálida de un halógeno penetra mejor. Por eso, para quienes viajan con frecuencia por zonas de montaña con neblina, la luz halógena sigue siendo una opción muy razonable.\n\nSiga estos pasos para hacer una conversión segura de las luces pequeñas.\n1. Identifique la referencia y la base de cada bombillo que quiere cambiar.\n2. Compruebe si cada circuito funciona con corriente continua o alterna.\n3. Compre bombillos LED de la misma base, de una marca reconocida y compatibles con el tipo de corriente.\n4. Cambie los bombillos uno por uno y pruebe cada luz antes de cerrar los plásticos.\n5. Si cambia los direccionales, instale un relé intermitente electrónico para LED.\n6. Verifique que la luz de freno se encienda con ambos frenos y que sea claramente más intensa que la luz de posición.\n\nEl color de la luz también importa. Las luces de posición pueden ser blancas, pero las luces de freno deben ser rojas y los direccionales ámbar. Un bombillo LED blanco detrás de un lente rojo pierde intensidad; lo correcto es usar un LED rojo para el stop.\n\nPor último, las barras y farolas auxiliares LED pueden ser útiles en carretera, pero deben instalarse con un relé, un fusible y un interruptor independiente, y orientarse de forma que no encandilen. Su consumo debe estar dentro de la capacidad del sistema de carga. En una moto de 125 cc, agregar más de 20 a 30 vatios de iluminación puede descargar la batería en recorridos nocturnos a baja velocidad.\n\nUna conversión bien planeada mejora la visibilidad y reduce el consumo eléctrico. Una conversión improvisada puede hacer exactamente lo contrario. Ante la duda, consulte con el técnico de la tienda antes de comprar.",
+    "metadatos": {
+      "categoria": "iluminacion",
+      "marca": [
+        "Osram"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "iluminacion",
+        "led",
+        "farola",
+        "direccionales",
+        "sistema electrico"
+      ]
+    },
+    "productos_relacionados": [
+      "bombillo_osram_led_t10",
+      "bombillo_osram_hs1",
+      "bombillo_osram_h4_night_breaker"
+    ]
+  },
+  {
+    "clave": "ficha_bombillo_osram_hs1",
+    "titulo": "Ficha técnica: bombillo Osram HS1 12 V 35/35 W",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2026-04-27",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El Osram HS1 es un bombillo halógeno de doble filamento para farolas de motos de baja cilindrada. Uno de sus filamentos produce la luz baja y el otro la luz alta.\n\nSus datos técnicos son tensión de 12 voltios, potencia de 35 vatios en luz baja y 35 vatios en luz alta, y base PX43t. Su vida útil típica es de 200 a 300 horas, según las vibraciones y el voltaje del sistema.\n\nEs el bombillo de reemplazo en motos como la AKT NKD 125, la Bajaj Boxer CT 100, la Yamaha YBR 125, la Honda CB 125F y la Suzuki GN 125.\n\nAl instalarlo, no se debe tocar el vidrio con los dedos, porque la grasa de la piel crea puntos calientes que acortan su vida. Si se toca, se limpia con alcohol. Después del cambio se verifica la altura del haz.\n\nSi el bombillo se funde con frecuencia, conviene revisar el voltaje del sistema de carga, que no debe superar 14,5 voltios, y el ajuste de la farola.",
+    "metadatos": {
+      "categoria": "iluminacion",
+      "marca": [
+        "Osram"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "iluminacion",
+        "bombillo",
+        "hs1",
+        "osram",
+        "halogeno",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "bombillo_osram_hs1"
+    ]
+  },
+  {
+    "clave": "guia_cambio_retenedores_barra",
+    "titulo": "Cambio de retenedores de las barras de suspensión paso a paso",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-02-08",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Los retenedores de las barras de suspensión son sellos de caucho que impiden que el aceite de la suspensión salga por la parte superior de la botella, donde se desliza la barra cromada. Cuando un retenedor falla, la barra bota aceite, la suspensión pierde amortiguación y el aceite puede llegar al freno delantero. En esta guía explicamos cómo hacer el cambio en una suspensión telescópica convencional, como la de la Yamaha FZ 150, que usa barras de 31 milímetros.\n\nAntes de empezar, conviene confirmar el diagnóstico. Un retenedor dañado deja un anillo de aceite sobre la barra después de comprimir la suspensión varias veces. A veces la fuga no se debe a que el retenedor esté gastado, sino a que una partícula de tierra quedó atrapada en su labio. En esos casos, una herramienta plástica delgada que se introduce entre el retenedor y la barra puede retirar la suciedad. Si la fuga continúa, hay que cambiar el retenedor.\n\nLa herramienta necesaria incluye llaves para los ejes y las abrazaderas, una llave hexagonal larga para el tornillo del fondo de la botella, un instalador de retenedores del diámetro de la barra o un tubo de PVC que sirva para el mismo fin, alicates para el anillo de seguridad, aceite de suspensión nuevo y, por supuesto, retenedores y guardapolvos nuevos de la medida exacta. Para una barra de 31 milímetros, el retenedor típico mide 31 por 43 por 10,5 milímetros.\n\nSiga estos pasos para hacer el cambio.\n1. Levante la parte delantera de la moto con un soporte firme y retire la rueda delantera, el guardabarros y la pinza de freno.\n2. Afloje el tapón superior de la barra mientras la barra está todavía sujeta a la tijera.\n3. Afloje las abrazaderas de la tijera y retire la barra completa.\n4. Retire el tapón, el espaciador y el resorte, anotando el orden de las piezas.\n5. Vacíe el aceite viejo en un recipiente, bombeando la barra varias veces.\n6. Sujete la botella con cuidado en una prensa con mordazas blandas.\n7. Afloje el tornillo del fondo de la botella; si el cartucho interno gira, sosténgalo con una herramienta desde arriba.\n8. Retire el guardapolvo con un destornillador plano, con cuidado de no rayar la barra.\n9. Retire el anillo de seguridad que sostiene el retenedor.\n10. Separe la barra de la botella jalando con golpes firmes; el buje superior empujará el retenedor viejo hacia afuera.\n11. Limpie todas las piezas, revise los bujes de deslizamiento y cámbielos si su recubrimiento está gastado.\n12. Envuelva la punta de la barra con una bolsa plástica delgada para que los bordes no corten los labios del retenedor nuevo.\n13. Instale en la barra el guardapolvo nuevo, el anillo de seguridad, el retenedor nuevo con su cara marcada hacia arriba, la arandela y el buje.\n14. Introduzca la barra en la botella, coloque el buje en su alojamiento y empuje el retenedor con el instalador hasta que quede por debajo de la ranura del anillo de seguridad.\n15. Instale el anillo de seguridad y el guardapolvo.\n16. Apriete el tornillo del fondo con fijador de roscas al torque del manual.\n17. Llene con aceite de suspensión nuevo y ajuste el nivel según el manual.\n18. Instale el resorte, el espaciador y el tapón, y monte la barra en la tijera a la altura original.\n19. Repita el proceso en la otra barra.\n20. Monte la rueda, la pinza y el guardabarros, y bombee el freno antes de mover la moto.\n\nEl paso que más errores genera es la instalación del retenedor. Si se golpea de forma desigual, queda torcido y vuelve a botar aceite en pocos días. El instalador o el tubo deben empujar el retenedor de forma pareja en todo su borde. También es importante lubricar el labio del retenedor con aceite de suspensión antes de instalarlo.\n\nOtro punto crítico es el estado de la barra. Una barra con rayas, picaduras de óxido o una pequeña curvatura cortará el retenedor nuevo en poco tiempo. Antes de montar, se pasa la mano y la uña por toda la superficie cromada. Si se siente cualquier imperfección en la zona donde trabaja el retenedor, la barra debe repararse o cambiarse. Una barra doblada se puede verificar rodándola sobre una superficie plana o con un reloj comparador.\n\nEl aceite de suspensión debe ser de la viscosidad recomendada, normalmente 10W en motos pequeñas, como el Motul Fork Oil Expert 10W. Ambas barras deben quedar con el mismo nivel de aceite, medido con la barra comprimida y sin resorte.\n\nPara prevenir nuevas fugas, se recomienda limpiar las barras después de rodar en barro o en vías destapadas, revisar que los guardapolvos estén enteros y considerar el uso de protectores de barra en motos que trabajan en ambientes con mucho polvo. Un retenedor bien instalado sobre una barra en buen estado puede durar más de 30.000 kilómetros.\n\nSi la moto tiene barras invertidas o barras de cartucho, el procedimiento cambia en algunos detalles y suele requerir herramientas especiales para sostener el cartucho y comprimir el resorte. En esos casos recomendamos hacer el trabajo en un taller con experiencia en suspensiones.\n\nFinalmente, haga una prueba de marcha suave y, después de los primeros 50 kilómetros, revise de nuevo que no haya aceite sobre las barras. Una pequeña película durante los primeros kilómetros puede ser el exceso de lubricante de la instalación, pero no debe reaparecer después de limpiarla.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [
+        "Yamaha",
+        "Motul"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "suspension",
+        "retenedores",
+        "barras",
+        "paso a paso",
+        "fuga de aceite"
+      ]
+    },
+    "productos_relacionados": [
+      "retenedores_barra_fz150",
+      "aceite_barras_motul_fork_10w"
+    ]
+  },
+  {
+    "clave": "faq_direccion_dura",
+    "titulo": "¿Por qué la dirección de mi moto se siente dura o con golpes?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2025-03-03",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Cuando la dirección se siente dura, se queda en el centro o tiene puntos marcados al girar el manubrio, la causa más común son los rodamientos de la columna de dirección gastados o mal ajustados.\n\nLos rodamientos de dirección permiten que la tijera gire sobre el chasis. En muchas motos pequeñas, como la Honda CB 125F, son de bolas sueltas entre dos cazoletas. Con los golpes de los huecos, las bolas marcan las cazoletas y se forman pequeñas depresiones. El manubrio cae en esas marcas y la dirección se siente con escalones, sobre todo cerca del centro.\n\nPara revisarlos, se levanta la rueda delantera del piso y se gira el manubrio de tope a tope. Debe moverse con suavidad y sin puntos marcados. Luego, con la rueda en el piso, se aprieta el freno delantero y se empuja la moto hacia adelante y hacia atrás; si se siente un golpe en la columna, hay juego.\n\nOtras causas son un ajuste demasiado apretado de la tuerca de dirección, falta de grasa, presión baja en la llanta delantera o cables y guayas mal ubicados que frenan el giro.\n\nSi los rodamientos están marcados, se cambia el kit completo de cazoletas y bolas, y se engrasa con grasa de litio.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [
+        "Honda"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "suspension",
+        "direccion",
+        "rodamientos",
+        "manubrio"
+      ]
+    },
+    "productos_relacionados": [
+      "rodamientos_direccion_honda_cb125f"
+    ]
+  },
+  {
+    "clave": "guia_limpieza_filtro_aceite_malla",
+    "titulo": "Limpieza de la malla y el filtro centrífugo en motos de 100 a 125 cc",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-08-26",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Muchas motos de 100 a 125 cc, en especial las que usan motores de diseño clásico como el tipo CG o el de la Honda Wave, no tienen un filtro de aceite de papel. En su lugar usan dos sistemas: una malla metálica que retiene las partículas grandes en la succión de la bomba de aceite, y un filtro centrífugo que separa las partículas finas por la fuerza del giro. Ambos requieren limpieza periódica, aunque muchos propietarios no saben que existen.\n\nLa malla se encuentra normalmente en la parte inferior del carter, detrás de un tapón grande, o en algunos modelos junto al tapón de drenaje. Es un cilindro de malla fina por donde pasa el aceite antes de llegar a la bomba. Con el tiempo acumula partículas metálicas, restos de empaques y lodo de aceite. Una malla tapada reduce el flujo de aceite y puede causar desgaste del árbol de levas y de los balancines.\n\nLa limpieza de la malla se recomienda cada dos o tres cambios de aceite, es decir, cada 4.000 a 6.000 kilómetros. El procedimiento es sencillo y se aprovecha el cambio de aceite.\n1. Drene el aceite del motor como de costumbre.\n2. Retire el tapón de la malla, que suele tener un resorte detrás.\n3. Saque la malla con cuidado y observe lo que retuvo.\n4. Lave la malla con gasolina o limpiador de piezas y un cepillo suave, y séquela con aire.\n5. Revise que la malla no esté rota ni deformada.\n6. Instale la malla, el resorte y el tapón con su o-ring en buen estado.\n7. Apriete el tapón al torque del manual y llene con aceite nuevo.\n\nEl filtro centrífugo es un rotor ubicado en el extremo derecho del cigüeñal, detrás de la tapa del embrague. Al girar con el motor, las partículas más pesadas que el aceite se adhieren a su pared interna. Para limpiarlo hay que retirar la tapa lateral derecha del motor, lo que implica cambiar el empaque de la tapa. Por eso se hace en revisiones mayores, cada 10.000 a 12.000 kilómetros, o cuando se abre el motor por otra razón. El lodo acumulado se raspa con una herramienta plástica y se limpia con solvente.\n\nLo que se encuentra en la malla da información valiosa. Unas pocas partículas finas son normales. Las partículas metálicas brillantes en cantidad indican desgaste interno. Los trozos de fibra pueden indicar discos de embrague deteriorados. Los restos de silicona o empaque indican que en una reparación anterior se usó sellante en exceso.\n\nEste sistema de malla y filtro centrífugo es el que usan, por ejemplo, la Honda Wave 110S y varios motores de AKT de 125 cc derivados del diseño CG.\n\nMantener limpia la malla y el filtro centrífugo, junto con cambios de aceite a tiempo, alarga la vida de los motores pequeños. Un aceite mineral 20W-50 con norma JASO MA2, cambiado cada 2.000 kilómetros, es suficiente para la mayoría de estas motos cuando el sistema de filtrado está limpio.",
+    "metadatos": {
+      "categoria": "filtros",
+      "marca": [
+        "Honda",
+        "AKT"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "filtro de aceite",
+        "malla",
+        "filtro centrifugo",
+        "mantenimiento",
+        "125cc"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "empaque_culata_akt_nkd125"
+    ]
+  },
+  {
+    "clave": "tech_sheet_kn_filters",
+    "titulo": "Technical sheet: K&N oil and air filters for motorcycles",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2023-04-26",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "K&N is known for its washable cotton air filters, and it also produces oil filters for motorcycles. The store stocks two K&N products: the KN-112 oil filter cartridge and the washable air filter for the Yamaha FZ 150.\n\nThe KN-112 is a cartridge-type oil filter that fits inside the filter housing of several Suzuki engines, including the GN 125, the Best 125 and the Gixxer 150. It uses a synthetic and cellulose blend filtering media designed to trap fine particles while maintaining good oil flow. A metal end cap and a durable construction make it resistant to the pressure pulses of a motorcycle engine. It should be replaced at every oil change, or at most every second change, according to the motorcycle manual. When fitting it, check the orientation marked on the filter, replace the O-rings of the cover if they are hardened and tighten the cover bolts to about 10 N·m.\n\nThe air filter for the Yamaha FZ 150 is a direct replacement for the original paper element. It uses several layers of cotton gauze held between aluminum mesh and treated with a special oil. The oil traps dirt particles, while the cotton allows more air to pass than paper. Because it is washable, the same filter can be reused for the life of the motorcycle.\n\nCleaning intervals depend on the environment. In normal city use, the cotton air filter is cleaned every 15,000 to 20,000 kilometers. In dusty conditions, it should be inspected every 3,000 kilometers and cleaned when the surface is covered with dirt. Cleaning follows these steps.\n1. Remove the filter from the airbox.\n2. Spray the K&N cleaner on both sides and let it soak for about ten minutes.\n3. Rinse with low-pressure water from the clean side to the dirty side.\n4. Let it dry naturally, without compressed air or heat.\n5. Apply the filter oil evenly on the outer surface and let it wick for twenty minutes.\n6. Reinstall the filter, making sure the rubber seal fits correctly.\n\nDo not use gasoline, strong solvents or engine oil on the cotton filter, and never ride without the filter installed. Excess oil can contaminate sensors on fuel-injected bikes, so the oil must be applied in a thin, even coat.\n\nOn carbureted engines, a higher-flow air filter can lean the mixture slightly, and the carburetor may need adjustment. On the fuel-injected FZ 150, the engine control unit compensates automatically.",
+    "metadatos": {
+      "categoria": "filtros",
+      "marca": [
+        "K&N",
+        "Suzuki",
+        "Yamaha"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "filters",
+        "k&n",
+        "oil filter",
+        "air filter",
+        "technical sheet"
+      ]
+    },
+    "productos_relacionados": [
+      "filtro_aceite_kn_kn112",
+      "filtro_aire_kn_yamaha_fz150"
+    ]
+  },
+  {
+    "clave": "ficha_discos_embrague_cb125f",
+    "titulo": "Ficha técnica: discos de embrague Honda para CB 125F",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2026-02-20",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El juego de discos de embrague Honda original para la CB 125F contiene los discos de fricción del embrague multidisco en baño de aceite. También sirve para la Honda XR 150L, que comparte el mismo conjunto. Se cambian cuando el embrague patina o cuando su espesor está por debajo del límite de servicio.\n\nLos datos técnicos son los siguientes. El juego incluye cuatro discos de fricción. El espesor nuevo de cada disco es de 2,9 milímetros y el límite de servicio es de 2,6 milímetros. El material de fricción es un compuesto a base de celulosa y resinas, diseñado para trabajar sumergido en aceite de motor. Los discos de acero, que se intercalan con los de fricción, se revisan aparte: su alabeo no debe superar 0,2 milímetros.\n\nEl embrague funciona apretando los discos de fricción contra los discos de acero mediante resortes. Cuando el conductor aprieta la manigueta, la guaya acciona un mecanismo que separa el paquete y desconecta el motor de la caja. Con el uso, el material de fricción se desgasta y la fuerza de los resortes ya no es suficiente para evitar el deslizamiento.\n\nLos síntomas de discos gastados son claros. El motor sube de revoluciones al acelerar pero la moto no gana velocidad en proporción, sobre todo en cambios altos o en subidas. El embrague empieza a agarrar muy cerca del final del recorrido de la manigueta. En casos avanzados, se percibe olor a quemado.\n\nAntes de cambiar los discos, se debe descartar un ajuste incorrecto de la guaya. Si la manigueta no tiene juego libre, el embrague queda parcialmente accionado y patina aunque los discos estén en buen estado. El juego libre correcto es de 10 a 20 milímetros en la punta de la manigueta.\n\nTambién se debe revisar el aceite. Un aceite sin norma JASO MA o MA2, o un aceite de carro con modificadores de fricción, puede hacer patinar un embrague sano.\n\nPara la instalación, los discos nuevos se sumergen en aceite de motor limpio durante al menos diez minutos antes de montarlos. Se intercalan con los discos de acero en el orden original, se instalan los resortes y sus tornillos se aprietan en secuencia cruzada al torque del manual. Al cerrar la tapa se usa un empaque nuevo.\n\nSe recomienda cambiar los resortes del embrague al mismo tiempo si su longitud libre está por debajo del límite. La vida útil de los discos depende del estilo de manejo: en uso urbano normal superan los 30.000 kilómetros.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [
+        "Honda"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "embrague",
+        "discos de embrague",
+        "honda",
+        "cb 125f",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "discos_embrague_honda_cb125f",
+      "guaya_embrague_akt_nkd125"
+    ]
+  },
+  {
+    "clave": "faq_ruido_motor_cadenilla",
+    "titulo": "¿Por qué suena el motor de mi moto como si tuviera piedras?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-04-04",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Un ruido metálico parecido a piedras o a un traqueteo en la parte alta del motor suele venir de la cadenilla de distribución, de la holgura de válvulas o, en casos más graves, de componentes internos desgastados.\n\nLa cadenilla de distribución conecta el cigüeñal con el árbol de levas. Un tensor mantiene la cadenilla tensa. Cuando la cadenilla se estira o el tensor se desgasta, la cadenilla golpea contra sus guías y produce un traqueteo que suele ser más fuerte en frío o al soltar el acelerador. Si no se corrige, la cadenilla puede saltar un diente y desajustar la distribución, lo que en algunos motores causa daños en las válvulas. La solución es cambiar el tensor y, si está estirada, la cadenilla y sus guías.\n\nLa holgura de válvulas excesiva produce un tic tic rítmico y más agudo, que aumenta con las revoluciones. Se corrige calibrando las válvulas con el motor frío.\n\nEl aceite también influye. Un aceite degradado o un nivel bajo hacen que el motor suene más, porque la película lubricante es más delgada y los tensores hidráulicos, en los motores que los usan, no reciben suficiente presión. Antes de pensar en reparaciones, revise el nivel y el kilometraje del aceite.\n\nUn golpe sordo y profundo en la parte baja del motor, que aumenta con la carga, puede indicar desgaste de la biela o de los rodamientos del cigüeñal. Es un ruido grave que requiere revisión inmediata.\n\nPara identificar el origen, un técnico puede usar un estetoscopio mecánico apoyado en distintas partes del motor. Recomendamos no esperar a que el ruido aumente, porque una reparación a tiempo es mucho más económica.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "motor",
+        "ruido",
+        "cadenilla",
+        "tensor",
+        "valvulas",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "valvulas_yamaha_ybr125",
+      "aceite_motul_5100_10w40"
+    ]
+  },
+  {
+    "clave": "ficha_empaque_culata_nkd",
+    "titulo": "Ficha técnica: empaque de culata AKT para NKD 125 y guía de instalación",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2025-11-03",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El empaque de culata AKT original para la NKD 125 es el sello que se ubica entre la culata y el cilindro del motor. Su función es mantener la compresión dentro de la cámara de combustión, evitar fugas de gases y sellar los conductos de aceite que suben hacia la culata. Es un repuesto económico, pero su correcta instalación es crítica para el funcionamiento del motor. También sirve para la AKT TT 125, que usa un motor de la misma familia.\n\nLos datos técnicos son los siguientes. El material es una lámina de fibra reforzada con un alma metálica, con anillos de refuerzo de acero alrededor del orificio del cilindro. El espesor es de 0,8 milímetros. El diámetro del orificio corresponde a un cilindro de 56,5 milímetros. Tiene perforaciones para los cuatro espárragos de la culata y para el conducto de aceite, y está diseñado para un motor de 125 cc tipo CG refrigerado por aire, con dos válvulas y balancines.\n\nEl empaque de culata se cambia siempre que se desmonta la culata. Nunca se reutiliza, porque al apretarse se deforma de manera permanente y ya no vuelve a sellar. Las situaciones más comunes en las que se desmonta la culata son el cambio de anillos o pistón, el rectificado del cilindro, la reparación o el asentamiento de válvulas y la reparación de fugas de compresión.\n\nLos síntomas de un empaque de culata dañado son varios. El motor pierde compresión y potencia, cuesta encenderlo y el mínimo es inestable. Se escucha un silbido o un soplo en la unión entre la culata y el cilindro cuando el motor está encendido. Aparece aceite o carbón en la parte exterior de esa unión. En motores refrigerados por aire no hay mezcla con refrigerante, pero una fuga de gases calientes puede quemar el empaque y el borde del cilindro.\n\nAntes de instalar un empaque nuevo se deben preparar las superficies. La cara inferior de la culata y la cara superior del cilindro deben quedar limpias, sin restos del empaque viejo ni de carbón. Para limpiar se usa una espátula plástica o una herramienta que no raye el aluminio, y se termina con un solvente. Luego se verifica la planitud de la culata con una regla de precisión y una galga: la deformación máxima admisible en motores de este tipo suele ser de 0,05 milímetros. Si la culata está deformada, se debe rectificar su superficie antes de montar el empaque, o volverá a fallar.\n\nLos espárragos del cilindro también se revisan. Deben estar rectos, firmes en el carter y con la rosca limpia. Un espárrago flojo o con rosca dañada impide aplicar el torque correcto. Las tuercas de culata y sus arandelas se limpian y, si tienen la rosca deformada, se cambian.\n\nEl procedimiento de instalación es el siguiente.\n1. Ubique los pasadores guía en su posición sobre el cilindro.\n2. Coloque el empaque nuevo en seco, sin sellante, con la cara marcada hacia arriba si el empaque tiene marca.\n3. Verifique que la perforación del conducto de aceite del empaque coincida con la del cilindro.\n4. Coloque la culata con cuidado, sin desplazar el empaque.\n5. Instale las arandelas y las tuercas de culata y apriételas a mano.\n6. Apriete las tuercas en secuencia cruzada en tres pasos: primero a 10 N·m, luego a 18 N·m y por último al valor final de 22 a 25 N·m, o al valor exacto del manual.\n7. Instale los tornillos laterales de la culata, que suelen ser de 6 milímetros, y apriételos a 10 N·m.\n8. Instale el árbol de levas y la cadenilla verificando las marcas de sincronización.\n9. Calibre la holgura de válvulas con el motor frío.\n\nEl uso de sellante merece una advertencia especial. Este empaque está diseñado para instalarse en seco. Aplicar silicona o sellante altera su espesor, impide que se comprima de manera uniforme y puede tapar el conducto de aceite que lubrica el árbol de levas. El resultado puede ser una fuga o un daño en la culata por falta de lubricación.\n\nDespués de instalar el empaque, el motor necesita un periodo de asentamiento. Algunos fabricantes recomiendan revisar el torque de las tuercas de culata después de los primeros 500 kilómetros, con el motor frío, porque el empaque puede asentarse ligeramente. Esto se hace aflojando y apretando cada tuerca al valor final, una por una, en la misma secuencia cruzada.\n\nConviene aprovechar el desarme para revisar otras piezas relacionadas. Los sellos de los vástagos de válvula se cambian si la culata se desarma por completo, porque un sello endurecido deja pasar aceite a la cámara y produce humo azul. El empaque de la base del cilindro también se reemplaza si se retira el cilindro. Los o-rings de los conductos de aceite, cuando existen, se cambian siempre. Y si el motor tenía un consumo alto de aceite, se mide el desgaste del cilindro y de los anillos antes de cerrar, porque un empaque nuevo no corrige una pérdida de compresión causada por anillos gastados. Por último, se revisan las aletas de refrigeración del cilindro y de la culata, que no deben estar rotas ni tapadas con barro, porque de ellas depende que el motor no se recaliente.\n\nUn empaque bien instalado sobre superficies planas y limpias dura tanto como el resto del motor. Los fallos prematuros casi siempre se deben a una culata deformada no rectificada, a un torque incorrecto o desigual, a la reutilización del empaque o a un recalentamiento del motor por falta de aceite. Por eso, junto con la reparación, conviene revisar el sistema de lubricación y usar un aceite con la viscosidad adecuada para el clima.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [
+        "AKT"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "motor",
+        "empaque de culata",
+        "culata",
+        "torque",
+        "akt",
+        "nkd 125",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "empaque_culata_akt_nkd125",
+      "valvulas_yamaha_ybr125"
+    ]
+  }
+]

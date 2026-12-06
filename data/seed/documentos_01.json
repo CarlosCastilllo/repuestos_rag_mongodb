@@ -1,0 +1,538 @@
+[
+  {
+    "clave": "guia_mantenimiento_frenos_tambor_disco",
+    "titulo": "Guía completa de mantenimiento del sistema de frenos de la moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-02-12",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El sistema de frenos es el componente de seguridad más importante de una motocicleta. En las motos que circulan en Colombia conviven dos tecnologías: el freno de tambor, que usa bandas, y el freno de disco, que usa pastillas y una pinza hidráulica. Muchas motos de 100 y 125 cc llevan disco adelante y tambor atrás, mientras que las motos de 150 cc en adelante suelen tener disco en ambas ruedas. Cada sistema tiene sus propios puntos de revisión, y conocerlos permite detectar un problema antes de que se convierta en un accidente.\n\nEl freno de tambor funciona con dos bandas semicirculares que se abren dentro de un tambor metálico unido a la rueda. Cuando el conductor pisa el pedal o aprieta la manigueta, una leva gira y empuja las bandas contra la superficie interna del tambor. El material de fricción de las bandas se desgasta con el uso, y cuando su espesor baja de 1,5 a 2 milímetros es necesario reemplazarlas. La mayoría de motos tienen un indicador de desgaste en la leva del freno trasero: una flecha que se mueve sobre una escala marcada en la tapa del tambor. Cuando la flecha sale de la zona marcada, las bandas ya llegaron a su límite.\n\nEn el freno de tambor también hay que vigilar el juego libre del pedal. En la mayoría de motos de 125 cc el pedal trasero debe recorrer entre 20 y 30 milímetros antes de que el freno empiece a actuar. Si el juego es mayor, el freno se siente largo y el conductor tiene que pisar a fondo para detener la moto. Si es menor, las bandas pueden quedar rozando y se calientan. El ajuste se hace con la tuerca mariposa que está al final de la varilla del freno, y siempre debe revisarse después de tensionar la cadena, porque al mover la rueda trasera también cambia la posición de la leva.\n\nEl freno de disco funciona con pastillas que aprietan un disco de acero unido a la rueda. La presión la genera el líquido de frenos, que transmite la fuerza desde la bomba de la manigueta hasta los pistones de la pinza. Las pastillas tienen una ranura central o un borde marcado que sirve de indicador. Cuando el material de fricción llega a 1,5 milímetros, o cuando la ranura desaparece, las pastillas deben cambiarse. Esperar más tiempo es peligroso, porque la placa metálica de la pastilla empieza a rayar el disco y el costo de la reparación aumenta.\n\nEl disco también se desgasta. Cada disco tiene grabado su espesor mínimo, que en motos de baja y mediana cilindrada suele estar alrededor de 3,5 milímetros para un disco nuevo de 4 milímetros. Con un calibrador se mide el espesor en varios puntos. Además del espesor hay que revisar el alabeo, que es la deformación del disco. Un disco alabeado produce una vibración en la manigueta cada vez que se frena. El alabeo máximo tolerado en la mayoría de motos es de 0,3 milímetros, y se mide con un reloj comparador mientras se gira la rueda.\n\nEl líquido de frenos merece un capítulo aparte. Los líquidos DOT 3, DOT 4 y DOT 5.1 son higroscópicos, lo que significa que absorben humedad del ambiente con el paso del tiempo. A medida que el líquido acumula agua, su punto de ebullición baja. En un descenso largo, como los que hay en las vías de montaña del Eje Cafetero, el líquido contaminado puede hervir y formar burbujas de vapor. El resultado es una manigueta esponjosa que llega hasta el puño sin frenar. Por esta razón el líquido de frenos se cambia cada dos años, aunque se vea limpio. Un líquido sano es transparente o ligeramente ámbar; uno oscuro o turbio debe reemplazarse de inmediato.\n\nEl nivel del depósito de la bomba también da información útil. A medida que las pastillas se desgastan, los pistones de la pinza salen más y el nivel del líquido baja un poco. Por eso no se debe rellenar el depósito hasta el máximo cuando las pastillas están gastadas, ya que al instalar pastillas nuevas el líquido sobrante puede rebosar. Si el nivel baja de manera rápida, hay una fuga en la bomba, en la manguera o en la pinza, y la moto no debe usarse hasta repararla.\n\nPara el mantenimiento rutinario recomendamos el siguiente calendario. Cada semana, revise visualmente el grosor de las pastillas y el nivel del líquido. Cada 3.000 kilómetros, revise el juego libre del freno de tambor, limpie el polvo de las bandas y verifique el indicador de desgaste. Cada 6.000 kilómetros, desmonte las pastillas, limpie la pinza y lubrique los pasadores con grasa especial para frenos. Cada dos años, cambie el líquido de frenos y purgue el sistema. Cada vez que cambie las pastillas, mida el espesor del disco.\n\nLos síntomas más comunes de un freno en mal estado son fáciles de reconocer. Un chillido agudo al frenar suele indicar pastillas o bandas vidriadas, sucias o gastadas. Un ruido metálico de raspado indica que el material de fricción se terminó y que el metal está tocando el disco o el tambor. Una vibración en la manigueta indica un disco alabeado. Un pedal o una manigueta que se hunden más de lo normal indican aire en el sistema o líquido viejo. Si la moto se va hacia un lado al frenar, puede haber una pinza trabada o un pistón pegado.\n\nFinalmente, después de cambiar pastillas o bandas hay que hacer un periodo de asentamiento. Durante los primeros 100 a 200 kilómetros el material nuevo todavía no tiene contacto completo con el disco o el tambor, así que el frenado es menos potente. Conviene frenar de forma progresiva varias veces a velocidad moderada, sin bloquear la rueda, para que el material se asiente. También es buena práctica no frenar de forma brusca durante ese periodo y revisar que la pinza o el tambor no se calienten de más, porque eso indicaría que algo quedó mal ajustado.\n\nEn resumen, un sistema de frenos sano depende de tres elementos: material de fricción con espesor suficiente, superficies de frenado limpias y sin deformaciones, y un líquido de frenos en buen estado. Revisar estos tres elementos con regularidad cuesta poco y evita reparaciones costosas y riesgos innecesarios en la vía.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "mantenimiento",
+        "bandas",
+        "pastillas",
+        "liquido de frenos",
+        "disco",
+        "tambor"
+      ]
+    },
+    "productos_relacionados": [
+      "banda_freno_trasera_125",
+      "pastillas_freno_del_pulsar_ns200",
+      "liquido_frenos_bosch_dot4",
+      "disco_freno_del_fz150"
+    ]
+  },
+  {
+    "clave": "guia_cambio_banda_freno_trasera",
+    "titulo": "Cómo cambiar la banda de freno trasera de una moto paso a paso",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-01-20",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Cambiar las bandas del freno trasero es una de las reparaciones más comunes en motos de 100 y 125 cc con freno de tambor. Es un trabajo sencillo que se puede hacer en una hora con herramienta básica: llaves de 10, 12, 17 y 19 milímetros, alicates, un destornillador, lija de grano 120, limpiador de frenos y un poco de grasa de litio. Antes de empezar, compre bandas que coincidan con el diámetro del tambor de su moto. La mayoría de motos de 125 cc usan tambor trasero de 110 o 130 milímetros.\n\nSiga estos pasos para hacer el cambio de forma segura.\n1. Ubique la moto sobre el gato central en una superficie plana y con el motor frío.\n2. Desenrosque por completo la tuerca mariposa del extremo de la varilla del freno y retire la varilla de la leva.\n3. Afloje los tensores de la cadena y la tuerca del eje trasero.\n4. Empuje la rueda hacia adelante, saque la cadena de la corona y retire el eje.\n5. Saque la rueda y retire la tapa del tambor, que sale junto con las bandas.\n6. Antes de desmontar, observe con atención la posición de los resortes y tome una foto de referencia.\n7. Retire las bandas viejas abriéndolas en forma de V para liberar la tensión de los resortes.\n8. Limpie la tapa y el interior del tambor con limpiador de frenos y un trapo, sin soplar el polvo con la boca.\n9. Lije suavemente la superficie interna del tambor para retirar el brillo y revise que no tenga rayas profundas.\n10. Aplique una capa muy delgada de grasa de litio en la leva y en el pivote, sin tocar el material de fricción.\n11. Instale los resortes en las bandas nuevas, ábralas en V y móntelas sobre la leva y el pivote.\n12. Introduzca la tapa con las bandas en el tambor y vuelva a montar la rueda, la cadena y el eje.\n13. Ajuste la tensión de la cadena y apriete la tuerca del eje al torque del manual, que en motos de 125 cc suele estar entre 60 y 90 N·m.\n14. Coloque de nuevo la varilla del freno y ajuste la tuerca mariposa hasta dejar un juego libre de 20 a 30 milímetros en el pedal.\n15. Gire la rueda con la mano para comprobar que no roza y que frena de forma pareja.\n\nUna vez terminado el montaje, haga una prueba a baja velocidad en un lugar despejado. Frene varias veces de manera progresiva durante los primeros kilómetros para que las bandas se asienten. Es normal que el freno se sienta un poco menos potente durante los primeros 100 kilómetros.\n\nHay errores comunes que conviene evitar. El primero es engrasar demasiado la leva: la grasa sobrante puede llegar al material de fricción y hacer que el freno pierda fuerza o chille. El segundo es olvidar el ajuste del pedal después de tensar la cadena, porque al mover la rueda cambia la posición de la leva. El tercero es instalar bandas nuevas en un tambor ovalado o con rayas profundas; en ese caso el tambor debe rectificarse o cambiarse, porque las bandas nuevas no harán contacto completo.\n\nSi al terminar el freno sigue chillando, revise que no haya quedado grasa o polvo en el tambor y que el indicador de desgaste quede dentro de la zona marcada. Si tiene dudas, en la tienda revisamos el ajuste sin costo.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "bandas",
+        "tambor",
+        "paso a paso",
+        "cambio de banda",
+        "125cc"
+      ]
+    },
+    "productos_relacionados": [
+      "banda_freno_trasera_125",
+      "grasa_castrol_lm2"
+    ]
+  },
+  {
+    "clave": "faq_moto_frena_mal_chilla",
+    "titulo": "¿Por qué mi moto frena mal y chilla?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-06-03",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Cuando una moto frena mal y además chilla, casi siempre el problema está en el material de fricción de las bandas o las pastillas. Las causas más frecuentes son tres: desgaste, vidriado y suciedad.\n\nEl desgaste es la causa más común. Cuando las pastillas o las bandas llegan al final de su vida útil, queda poco material de fricción y la placa metálica se acerca al disco o al tambor. El chillido se vuelve un ruido metálico de raspado y la frenada pierde fuerza. En ese caso hay que cambiarlas de inmediato.\n\nEl vidriado ocurre cuando el material de fricción se recalienta, por ejemplo al bajar una montaña con el freno pisado de forma continua. La superficie de la pastilla o la banda se endurece y queda brillante como un vidrio. Una pastilla vidriada agarra menos y produce un chillido agudo. A veces se puede recuperar lijando la superficie, pero si el vidriado es profundo es mejor cambiarla.\n\nLa suciedad también produce ruido y pérdida de frenado. El polvo, el barro, el aceite de la cadena o el líquido de frenos que cae sobre el disco o dentro del tambor contaminan el material de fricción. Una pastilla contaminada con aceite no se recupera y debe reemplazarse. Si solo hay polvo, basta con limpiar con limpiador de frenos.\n\nRecomendamos revisar el sistema de frenos en cuanto aparezca el chillido, porque es una advertencia temprana.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "chillido",
+        "ruido",
+        "bandas",
+        "pastillas",
+        "vidriado",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "banda_freno_trasera_125",
+      "pastillas_freno_del_fz150"
+    ]
+  },
+  {
+    "clave": "guia_cambio_aceite_125cc",
+    "titulo": "Guía de cambio de aceite para motos de 125 cc",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-03-14",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las motos de 125 cc son las más usadas en Colombia para ir al trabajo, hacer domicilios y moverse por la ciudad. Modelos como la Yamaha YBR 125, la Honda CB 125F y la AKT NKD 125 tienen motores de 4 tiempos refrigerados por aire, con embrague húmedo y una capacidad de aceite cercana a un litro. Como el aceite lubrica al mismo tiempo el motor, la caja de cambios y el embrague, en estas motos se degrada más rápido que en un carro.\n\nEn una moto de 125 cc, el aceite se cambia cada 2.000 kilómetros si es mineral y cada 3.000 kilómetros si es semisintético. Si se usa un aceite sintético de buena calidad, el intervalo puede llegar a 4.000 kilómetros, siempre que la moto no trabaje en condiciones extremas. Cuando la moto se usa para mensajería, mototaxi o trayectos cortos con mucho tráfico, conviene acortar el intervalo en un 20 por ciento, porque el motor pasa mucho tiempo caliente y a bajas revoluciones. Además, aunque la moto recorra pocos kilómetros, el aceite debe cambiarse por lo menos cada seis meses, porque se oxida y absorbe humedad.\n\nPara escoger el aceite, revise el manual. La mayoría de motos de 125 cc piden viscosidad 10W-40 o 20W-50 y norma JASO MA o MA2. La norma JASO es importante porque garantiza que el aceite no tiene aditivos de fricción reducida que hagan patinar el embrague. En clima cálido, como en la costa o en los llanos, el 20W-50 es una buena opción. En clima templado o frío, el 10W-40 facilita el arranque y protege mejor en los primeros segundos.\n\nEl procedimiento de cambio es sencillo. Primero, encienda la moto y déjela en mínimo durante tres minutos para que el aceite se caliente y salga con más facilidad. Después, apague el motor y ubique la moto en el gato central. Retire el tapón de drenaje, que suele estar en la parte inferior del carter, y deje escurrir el aceite en un recipiente durante unos diez minutos. Limpie el tapón, revise el imán si lo tiene y cambie la arandela de cobre o aluminio. Instale el tapón y apriételo a un torque de entre 20 y 24 N·m. Apretarlo más puede dañar la rosca del carter, que es de aluminio.\n\nLuego, si la moto tiene filtro de papel, cámbielo cada dos cambios de aceite. Algunas motos de 125 cc solo tienen una malla metálica que se limpia con gasolina en cada cambio. Vierta el aceite nuevo por la boca de llenado, poco a poco, hasta la marca superior de la varilla o del visor. Encienda la moto un minuto, apáguela, espere otro minuto y vuelva a verificar el nivel con la moto derecha.\n\nFinalmente, lleve el aceite usado a un punto de acopio. Un litro de aceite usado puede contaminar miles de litros de agua, así que nunca debe botarse al alcantarillado. Anote la fecha y el kilometraje del cambio en una libreta o en el celular para no olvidar el siguiente.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Yamaha",
+        "Honda",
+        "AKT"
+      ],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "aceite",
+        "mantenimiento",
+        "125cc",
+        "cambio de aceite",
+        "intervalo"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40",
+      "aceite_motul_3000_20w50",
+      "aceite_mobil_super_moto_20w50"
+    ]
+  },
+  {
+    "clave": "guia_tipos_aceite_mineral_semisintetico_sintetico",
+    "titulo": "Aceite mineral, semisintético y sintético: diferencias y cuál elegir",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-05-08",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Una de las preguntas más frecuentes en el mostrador es qué diferencia hay entre un aceite mineral, uno semisintético y uno sintético. Los tres sirven para lubricar el motor, pero se fabrican de forma distinta, resisten de manera diferente el calor y tienen precios y duraciones distintas. Esta guía explica esas diferencias y ayuda a escoger el más adecuado según la moto y el uso.\n\nEl aceite mineral se obtiene directamente de la refinación del petróleo. Sus moléculas tienen tamaños y formas irregulares, lo que hace que se oxiden y se rompan más rápido cuando el motor trabaja caliente. A cambio, es el más económico y funciona bien en motores sencillos de baja cilindrada, como los de 100 y 125 cc, siempre que se cambie a tiempo. Un ejemplo típico es un aceite 20W-50 mineral como el Motul 3000, el Castrol Power1 4T o el Mobil Super Moto. Su intervalo de cambio recomendado es de unos 2.000 kilómetros.\n\nEl aceite sintético se fabrica en laboratorio a partir de bases químicas como las polialfaolefinas o los ésteres. Sus moléculas son uniformes, por lo que resiste mucho mejor la oxidación y mantiene su viscosidad a altas temperaturas. Fluye más rápido en el arranque en frío y deja menos depósitos de carbón. Es el aceite que recomiendan los fabricantes para motores de alto rendimiento, de inyección o de alta compresión, como los de las motos de 200 cc en adelante. Su precio es casi el doble del mineral, pero su intervalo de cambio es más largo, de 4.000 a 6.000 kilómetros según el manual. Un ejemplo es el Motul 7100 con base éster.\n\nEl aceite semisintético es una mezcla de bases minerales y sintéticas. Ofrece un punto intermedio en protección, duración y precio. Resiste mejor el calor que un mineral y cuesta menos que un sintético, por eso es una de las opciones más vendidas para motos de 125 a 200 cc de uso diario. El Motul 5100 es un ejemplo de este tipo. Su intervalo de cambio suele ser de unos 3.000 kilómetros.\n\nPara resumir la diferencia en una frase: el mineral es económico pero dura menos, el semisintético equilibra precio y protección, y el sintético protege más y dura más, pero cuesta más. Ningún tipo es malo por sí mismo; lo importante es que cumpla la norma y la viscosidad que pide el fabricante.\n\nLa viscosidad se indica con un código como 10W-40 o 20W-50. El primer número, seguido de la letra W, indica qué tan fluido es el aceite en frío; entre más bajo, más rápido llega a todas las piezas al arrancar. El segundo número indica el espesor del aceite a la temperatura normal de trabajo, cerca de 100 grados Celsius; entre más alto, más gruesa es la película protectora en caliente. Un 20W-50 es más espeso que un 10W-40 tanto en frío como en caliente.\n\nLa viscosidad no depende del tipo de base. Puede haber un 20W-50 mineral y un 20W-50 sintético. Lo que cambia es la capacidad del aceite de mantener esa viscosidad durante más tiempo sin degradarse. Por eso, al pasar de mineral a sintético no hace falta cambiar de viscosidad, salvo que el manual indique otra cosa.\n\nAdemás de la viscosidad, hay que mirar las normas. La norma API, del Instituto Americano del Petróleo, clasifica la calidad del aceite con letras: SL, SM, SN y SP, donde las letras más avanzadas indican mayor protección contra el desgaste y los depósitos. La norma JASO es específica para motos. JASO MA y MA2 indican que el aceite es apto para embrague húmedo, mientras que JASO MB indica aceites con aditivos de baja fricción, pensados para scooters automáticos que no tienen embrague en baño de aceite. Usar un aceite de carro o un JASO MB en una moto con embrague húmedo puede hacer que el embrague patine.\n\nAhora bien, cambiar de tipo de aceite es posible y no daña el motor. Un mito frecuente dice que, si una moto empezó con mineral, no puede pasarse a sintético porque se producen fugas. Lo que ocurre en realidad es que el sintético limpia depósitos, y en un motor muy viejo con retenedores endurecidos puede aparecer una pequeña fuga que ya existía. En un motor en buen estado, el cambio no genera problemas. Lo que sí se debe evitar es mezclar marcas y tipos en un mismo llenado, porque los paquetes de aditivos pueden no ser compatibles.\n\nEn cuanto al uso, damos estas recomendaciones generales. Para una moto de 100 a 125 cc de trabajo diario en ciudad con clima cálido, un mineral 20W-50 JASO MA2 cambiado cada 2.000 kilómetros es suficiente. Para una moto de 125 a 160 cc de uso mixto o con clima variable, un semisintético 10W-40 o 15W-50 cambiado cada 3.000 kilómetros da mejor protección. Para una moto de 200 cc en adelante, de inyección o de uso deportivo, un sintético 10W-40 con JASO MA2 es la mejor opción.\n\nPor otra parte, el tipo de aceite influye en el consumo. Un motor con desgaste en los anillos puede quemar más aceite si se usa una viscosidad muy baja. En ese caso, un aceite mineral o semisintético 20W-50 ayuda a reducir el consumo mientras se hace la reparación de fondo. Esto es un paliativo y no una solución: si el motor consume más de medio litro cada 1.000 kilómetros, hay que revisar anillos, guías de válvula y retenedores.\n\nPor último, recuerde revisar el nivel de aceite cada semana, sin importar el tipo. Un aceite sintético de excelente calidad no protege un motor al que le falta medio litro. Revise el nivel con la moto derecha, sobre terreno plano y después de esperar un minuto con el motor apagado. Si el nivel está entre las marcas de mínimo y máximo, el motor está protegido.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul",
+        "Castrol",
+        "Mobil"
+      ],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "aceite",
+        "mineral",
+        "semisintetico",
+        "sintetico",
+        "viscosidad",
+        "jaso",
+        "api"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "aceite_motul_5100_10w40",
+      "aceite_motul_7100_10w40",
+      "aceite_castrol_power1_20w50",
+      "aceite_castrol_power1_racing_10w40",
+      "aceite_mobil_super_moto_20w50"
+    ]
+  },
+  {
+    "clave": "guide_oil_viscosity_hot_climate",
+    "titulo": "Recommended oil viscosity for 4-stroke motorcycles in hot climates",
+    "tipo": "guia",
+    "idioma": "en",
+    "fecha": "2024-04-22",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Many of the motorcycles sold in Colombia are ridden in hot lowland cities such as Barranquilla, Cúcuta, Neiva or Villavicencio, where daytime temperatures often exceed 32 degrees Celsius. Air-cooled 4-stroke engines rely heavily on the oil to carry heat away from the piston and the cylinder head, so choosing the right viscosity is especially important in these conditions.\n\nFor a 4-stroke motorcycle ridden in a hot climate, the recommended viscosity is 20W-50, with 15W-50 and 10W-40 as acceptable alternatives when the owner's manual allows them. The second number in the grade, 50 or 40, describes how thick the oil stays at an operating temperature of about 100 degrees Celsius. A 50 grade keeps a thicker protective film between moving parts when the engine is very hot, for example when the bike is stuck in traffic at midday. The first number, followed by the letter W for winter, describes cold flow. In a hot climate the engine never starts truly cold, so a 20W rating does not cause wear at start-up.\n\nAs a practical rule, use 20W-50 when the ambient temperature regularly stays above 30 degrees Celsius and the bike is air-cooled. Use 15W-50 for mixed use between hot lowlands and cooler mountain roads. Use 10W-40 for liquid-cooled engines, for newer fuel-injected engines and for riders who live in temperate cities but occasionally travel to hot regions. Always check the manufacturer's chart first, because some modern engines are designed for thinner oils and may run poorly with a 50 grade.\n\nViscosity is not the only factor. The oil must carry the JASO MA or JASO MA2 rating if the motorcycle has a wet clutch, which is the case for almost all manual-shift bikes. Car oils labeled \"energy conserving\" contain friction modifiers that can make the clutch slip. Scooters with a dry centrifugal clutch can use JASO MB oils, but a JASO MA2 oil also works in them. The API service category should be SL or newer.\n\nHeat also shortens oil life. In hot climates, the oil change interval for a small air-cooled engine should be on the short side of the manual's range. For a 125 cc motorcycle, change mineral oil every 2,000 kilometers and semi-synthetic oil every 3,000 kilometers. A fully synthetic oil such as Motul 7100 keeps its viscosity longer under heat, but it still needs to be changed at the interval stated by the manufacturer.\n\nFinally, check the oil level every week. Engines in hot climates tend to consume a little more oil, and a low level raises the temperature even further. Keep the level between the minimum and maximum marks, and top up with the same brand and grade used at the last change, for example Motul 3000 20W-50 or Mobil Super Moto 20W-50 for small commuter bikes.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul",
+        "Mobil"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "oil",
+        "viscosity",
+        "hot climate",
+        "4-stroke",
+        "jaso",
+        "20w-50"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "aceite_mobil_super_moto_20w50",
+      "aceite_motul_5100_10w40"
+    ]
+  },
+  {
+    "clave": "ficha_aceite_motul_5100_10w40",
+    "titulo": "Ficha técnica: aceite Motul 5100 10W-40 semisintético",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2023-08-10",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El Motul 5100 10W-40 es un aceite semisintético para motores de motocicleta de 4 tiempos. Está formulado con una base mineral reforzada con componentes sintéticos de tecnología éster, lo que le da una mayor resistencia a la oxidación y una película lubricante más estable que la de un aceite mineral convencional. Se presenta en envase de un litro y es uno de los aceites más vendidos en la tienda para motos de 125 a 200 cc.\n\nSus características principales son las siguientes. La viscosidad es SAE 10W-40, adecuada para clima templado y para uso mixto entre ciudad y carretera. Cumple la norma JASO MA2, lo que garantiza un funcionamiento correcto del embrague húmedo sin patinamiento. Cumple la especificación API SP, la más reciente para motores de gasolina. Es compatible con convertidores catalíticos. Su índice de viscosidad es alto, por lo que se mantiene fluido en el arranque en frío y no se adelgaza en exceso cuando el motor está caliente.\n\nEn cuanto a la aplicación, este aceite es apto para motos de calle de 4 tiempos con carburador o con inyección, con caja de cambios integrada y embrague en baño de aceite. Es una opción adecuada para modelos de 125 cc como la Yamaha YBR 125, la Honda CB 125F o la AKT NKD 125, y para motos de 150 cc como la Yamaha FZ 150. No se recomienda para motores de 2 tiempos.\n\nEl intervalo de cambio recomendado para este tipo de aceite semisintético es de 3.000 kilómetros en uso normal. En uso severo, como mensajería, mototaxi o recorridos con mucho tráfico, conviene reducirlo a 2.500 kilómetros. En cualquier caso, debe cambiarse al menos cada seis meses.\n\nRespecto a la capacidad, la mayoría de motos de 125 cc necesitan entre 0,9 y 1,1 litros en un cambio sin filtro. Por eso, un envase de un litro suele ser suficiente, aunque en algunos modelos queda un pequeño faltante que se completa con el mismo producto. Revise siempre la varilla o el visor del motor para verificar el nivel final.\n\nComo recomendación de uso, el aceite debe almacenarse en un lugar fresco, lejos de la luz directa del sol y con la tapa bien cerrada. Una vez abierto, conviene usarlo en un plazo de un año. No se debe mezclar con aceites de otras marcas en el mismo llenado, para conservar el equilibrio de sus aditivos.\n\nEn comparación con el Motul 3000 20W-50, que es mineral, el 5100 ofrece mejor protección en el arranque y una vida útil más larga. En comparación con el Motul 7100, que es 100 por ciento sintético, el 5100 tiene un precio más bajo y es suficiente para motores de baja cilindrada que no trabajan a altas revoluciones de forma constante.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "ficha tecnica",
+        "10w-40",
+        "semisintetico",
+        "jaso ma2"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40"
+    ]
+  },
+  {
+    "clave": "ficha_pastillas_ferodo_ns200",
+    "titulo": "Ficha técnica: pastillas de freno delanteras Ferodo para Pulsar NS 200",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2023-05-17",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las pastillas delanteras Ferodo para la Bajaj Pulsar NS 200 son un repuesto de reemplazo directo para la pinza delantera de esta moto. También sirven para la Pulsar NS 160, que comparte el mismo diseño de pinza. Se venden en juego de dos pastillas, con sus placas metálicas y una lámina antirruido en la parte trasera.\n\nEl material de fricción es semimetálico. Este compuesto mezcla fibras de acero y cobre con resinas y cargas minerales. Su ventaja principal es que soporta bien el calor y mantiene un coeficiente de fricción estable cuando el disco se calienta, por ejemplo en bajadas largas o en frenadas repetidas en tráfico. Como desventaja, desgasta un poco más el disco que una pastilla orgánica y puede ser algo más ruidosa en frío.\n\nLos datos técnicos principales son los siguientes. La posición es delantera. El tipo de freno es de disco hidráulico. El espesor nuevo del material de fricción es de 8,5 milímetros contando la placa, y el límite de servicio del material de fricción es de 1,5 milímetros. El coeficiente de fricción es de clase media alta, adecuado para uso urbano y de carretera. La temperatura de operación recomendada va desde el arranque en frío hasta unos 450 grados Celsius de forma intermitente.\n\nPara la instalación, primero se retira la pinza aflojando sus dos tornillos de fijación. Luego se sacan el pasador y las pastillas viejas, se limpian la pinza y el pasador con limpiador de frenos y se empujan los pistones hacia adentro con cuidado, vigilando el nivel del depósito. Después se instalan las pastillas nuevas con la lámina antirruido hacia el pistón y se colocan el pasador y su seguro. Los tornillos de fijación de la pinza se aprietan a un torque de 25 a 30 N·m. Por último, se bombea la manigueta varias veces antes de mover la moto, hasta que se sienta firme.\n\nEn cuanto a la vida útil, en uso urbano normal estas pastillas duran entre 8.000 y 12.000 kilómetros. La duración depende mucho del estilo de manejo, del peso transportado y del estado del disco. Un disco con rayas profundas o con espesor por debajo de 3,5 milímetros acelera el desgaste de las pastillas nuevas.\n\nDurante los primeros 150 kilómetros es necesario hacer un asentamiento. Conviene frenar de manera progresiva y evitar frenadas bruscas para que el material se adapte a la superficie del disco. Si después del asentamiento aparece un chillido persistente, revise que la lámina antirruido esté bien puesta y que el pasador esté limpio.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Ferodo",
+        "Bajaj"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "pastillas",
+        "ficha tecnica",
+        "pulsar ns 200",
+        "semimetalica"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_pulsar_ns200",
+      "disco_freno_del_pulsar_ns200"
+    ]
+  },
+  {
+    "clave": "faq_cada_cuanto_cambiar_liquido_frenos",
+    "titulo": "¿Cada cuánto se cambia el líquido de frenos de la moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2025-09-02",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El líquido de frenos se cambia cada dos años, aunque la moto haya recorrido pocos kilómetros y aunque el líquido se vea limpio.\n\nLa razón es que los líquidos DOT 3, DOT 4 y DOT 5.1 son higroscópicos, es decir, absorben humedad del aire a través de las mangueras y del depósito. Con el tiempo, el agua acumulada baja el punto de ebullición del líquido. Un DOT 4 nuevo hierve por encima de 230 grados Celsius, pero con un tres por ciento de agua puede bajar a unos 155 grados. En una bajada larga, el calor de las pastillas puede hacer hervir ese líquido y formar burbujas de vapor, lo que deja la manigueta esponjosa y sin fuerza.\n\nHay señales que indican que el líquido debe cambiarse antes de los dos años. El color oscuro o turbio, la manigueta que se siente larga o esponjosa, y la presencia de sedimentos en el fondo del depósito son las más comunes. También conviene cambiarlo después de reparar una pinza o una bomba.\n\nAl hacer el cambio, use siempre el tipo de líquido indicado en la tapa del depósito. Nunca mezcle líquidos DOT 3, 4 o 5.1 con un líquido DOT 5, que es a base de silicona. Además, evite que el líquido toque la pintura, porque la daña.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "liquido de frenos",
+        "dot 4",
+        "mantenimiento"
+      ]
+    },
+    "productos_relacionados": [
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "guia_torque_tornillos_motor",
+    "titulo": "Torques de apriete para los tornillos del motor de la moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-08-19",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Apretar los tornillos del motor con el torque correcto es tan importante como usar los repuestos adecuados. Un tornillo flojo puede causar fugas de aceite, pérdida de compresión o vibraciones, mientras que un tornillo apretado de más puede romperse, dañar la rosca del aluminio o deformar una tapa. En esta guía presentamos los valores de torque típicos para motores de motocicleta de 100 a 200 cc, como los de la Honda CB 125F, la AKT NKD 125, la Yamaha YBR 125 o la Bajaj Pulsar NS 200. Los valores exactos de cada modelo están en su manual de servicio, que siempre debe tener prioridad.\n\nEl torque se mide en newton metro, que se escribe N·m. Un newton metro es la fuerza de un newton aplicada en el extremo de una palanca de un metro. Para aplicar el torque correcto se usa un torquímetro, una llave que indica o limita la fuerza aplicada. Los torquímetros de clic de 5 a 60 N·m cubren la mayoría de tornillos del motor de una moto pequeña; para los ejes de las ruedas se necesita uno de mayor rango.\n\nLos valores generales según el diámetro de la rosca, para tornillos de acero en piezas de aluminio, son estos. Los tornillos de 5 milímetros (M5) se aprietan a unos 5 N·m. Los tornillos de 6 milímetros (M6) se aprietan entre 10 y 12 N·m. Los tornillos de 8 milímetros (M8) se aprietan entre 20 y 25 N·m. Los tornillos de 10 milímetros (M10) se aprietan entre 35 y 40 N·m. Estos valores sirven como referencia cuando no se tiene el manual a mano, pero no reemplazan los datos del fabricante.\n\nEn la culata, las tuercas o tornillos que la fijan al cilindro son los más críticos. En motores de 125 cc tipo CG, como el de la AKT NKD 125, las tuercas de culata M8 se aprietan a un valor de 22 a 25 N·m. En motores de 150 a 200 cc con cuatro espárragos, el valor suele estar entre 25 y 30 N·m. Siempre se aprietan en secuencia cruzada y en dos o tres pasos: primero a mano, luego al 50 por ciento del torque y por último al valor final. Esta secuencia asegura que el empaque de culata quede comprimido de manera uniforme.\n\nEn cuanto a la tapa de válvulas y las tapas laterales del motor, los tornillos M6 de la tapa de válvulas, de las tapas del carter y de la tapa del embrague se aprietan a 10 N·m. Son tornillos pequeños sobre aluminio delgado, por lo que es muy fácil pasarse del torque. Un error común es apretarlos con una llave de tubo grande y sin torquímetro, lo que deforma la tapa y produce fugas en lugar de evitarlas. El kit de tornillos de carter de las Pulsar, por ejemplo, especifica 10 N·m en secuencia cruzada.\n\nEl tapón de drenaje del aceite suele ser M12 o M14. En la mayoría de motos de 125 a 200 cc se aprieta a un valor de 20 a 24 N·m, siempre con una arandela nueva de cobre o aluminio. Si el tapón tiene arandela de caucho, el torque puede ser menor. Pasarse de torque en el tapón de drenaje es una de las causas más comunes de roscas dañadas en el carter, y su reparación exige poner un inserto roscado.\n\nLa bujía también tiene su torque. Una bujía de rosca de 10 milímetros, como la NGK CR7HSA, se aprieta entre 10 y 12 N·m. Una bujía de rosca de 12 milímetros, como la NGK D8EA, se aprieta entre 15 y 20 N·m. Si no se tiene torquímetro, la bujía nueva se enrosca con la mano hasta que asiente y luego se da media vuelta adicional con la llave. Una bujía reutilizada solo necesita entre un octavo y un cuarto de vuelta después de asentar.\n\nEl tubo de escape se fija al motor con dos tuercas M6 o M8 en el múltiple. Las tuercas M6 se aprietan a 10 a 12 N·m y las M8 a unos 20 N·m. Siempre se instala un empaque nuevo de escape. Los soportes del silenciador al chasis suelen ir a 25 N·m.\n\nEn la zona de transmisión hay otros valores importantes. La tuerca del piñón de salida, en los motores que la tienen, se aprieta entre 50 y 60 N·m, y los tornillos de la placa retenedora del piñón a 10 N·m. Los tornillos de la corona en el porta corona se aprietan entre 30 y 40 N·m, de preferencia con fijador de roscas de resistencia media.\n\nAunque no son del motor, los tornillos del chasis también deben revisarse en cada mantenimiento. Los ejes de las ruedas, por ejemplo, tienen torques altos: el eje delantero de una moto de 125 cc suele ir entre 40 y 60 N·m y el eje trasero entre 60 y 90 N·m. Los tornillos de fijación de la pinza de freno se aprietan entre 25 y 30 N·m y los tornillos del disco de freno entre 20 y 25 N·m con fijador de roscas.\n\nHay varias buenas prácticas al apretar tornillos. La primera es limpiar las roscas antes de montar, porque la suciedad altera la lectura del torquímetro. La segunda es no lubricar roscas que el manual especifica en seco, ya que el aceite hace que el mismo torque genere más tensión en el tornillo. La tercera es cambiar los tornillos que muestren roscas estiradas o cabezas dañadas. La cuarta es guardar el torquímetro de clic en su posición más baja para que el resorte no pierda calibración.\n\nFinalmente, recuerde que estos valores son referencias para motores pequeños de uso común. Las motos de alta cilindrada, como las KTM Duke o las Kawasaki de 400 cc, tienen tornillería y torques específicos que deben consultarse en su manual. Ante la duda, siempre es mejor apretar un poco por debajo del valor y verificar después que apretar de más y dañar una rosca de aluminio.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [
+        "Honda",
+        "AKT",
+        "Bajaj",
+        "Yamaha"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "torque",
+        "tornillos",
+        "motor",
+        "culata",
+        "n·m",
+        "herramienta"
+      ]
+    },
+    "productos_relacionados": [
+      "kit_tornillos_carter_bajaj",
+      "empaque_culata_akt_nkd125",
+      "bujia_ngk_d8ea"
+    ]
+  },
+  {
+    "clave": "guia_mantenimiento_cadena_kit_arrastre",
+    "titulo": "Mantenimiento de la cadena y el kit de arrastre",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-11-07",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El kit de arrastre está formado por la cadena, el piñón de salida del motor y la corona de la rueda trasera. Su trabajo es transmitir la fuerza del motor a la rueda, y como está expuesto al polvo, al agua y al barro, es uno de los conjuntos que más mantenimiento necesita en una moto. Un kit bien cuidado puede durar entre 15.000 y 25.000 kilómetros, mientras que uno descuidado puede quedar inservible en menos de 8.000.\n\nLa primera tarea es la limpieza. La cadena acumula una pasta de polvo y lubricante viejo que actúa como una lija sobre los rodillos y los dientes. Recomendamos limpiarla cada 1.000 kilómetros, o antes si se ha rodado en lluvia o en destapado. Para hacerlo, se aplica un limpiador de cadena o un poco de queroseno con un cepillo, se gira la rueda con la mano y se seca con un trapo. No se debe usar gasolina ni hidrolavadora a presión, porque dañan los retenedores de las cadenas selladas.\n\nLa segunda tarea es la lubricación. Después de limpiar, y en general cada 500 kilómetros, se aplica lubricante de cadena en la parte interna, donde los rodillos tocan el piñón y la corona. Es mejor lubricar con la cadena tibia, después de rodar, y dejar que el producto repose diez minutos antes de usar la moto para que no salga despedido. El exceso se retira con un trapo, porque el lubricante sobrante atrae polvo.\n\nLa tercera tarea es la tensión. La cadena debe tener un juego vertical, medido en el punto medio del tramo inferior, de 20 a 30 milímetros en la mayoría de motos de calle de 100 a 200 cc. Las motos de doble propósito o de suspensión larga suelen pedir más juego, de 35 a 45 milímetros. Una cadena muy tensa sobrecarga los rodamientos de la rueda y del eje de salida, y una cadena muy floja puede saltar de la corona. Para ajustar, se afloja la tuerca del eje trasero, se mueven los tensores la misma cantidad en ambos lados para mantener la rueda alineada y se aprieta de nuevo el eje.\n\nHay que saber cuándo cambiar el kit. Se debe reemplazar cuando los tensores llegan al final de su recorrido, cuando la cadena tiene eslabones rígidos que no se enderezan, o cuando los dientes de la corona tienen forma de gancho o de ola. Una prueba sencilla consiste en jalar la cadena hacia atrás en la parte trasera de la corona: si se separa más de medio diente, está estirada. Siempre se cambian juntos la cadena, el piñón y la corona, porque una cadena nueva sobre piñones gastados se desgasta muy rápido.\n\nPor último, recuerde que después de tensar la cadena se debe revisar el juego del freno trasero de tambor, ya que al mover la rueda cambia la posición de la leva del freno.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "cadena",
+        "kit de arrastre",
+        "pinon",
+        "corona",
+        "lubricacion",
+        "tension"
+      ]
+    },
+    "productos_relacionados": [
+      "kit_arrastre_riffel_nkd125",
+      "cadena_did_428h_120",
+      "lubricante_cadena_motul_c2"
+    ]
+  },
+  {
+    "clave": "faq_presion_llantas_125",
+    "titulo": "¿Qué presión deben tener las llantas de una moto de 125 cc?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-03-15",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "En la mayoría de motos de 125 cc, la llanta delantera debe tener entre 25 y 29 PSI y la llanta trasera entre 29 y 33 PSI cuando el conductor va solo. Si se lleva pasajero o carga, la presión trasera se sube a entre 33 y 36 PSI. El valor exacto para cada modelo aparece en el manual y, en muchas motos, en una etiqueta pegada en el basculante o en la cadena.\n\nLa presión siempre se mide con las llantas frías, es decir, antes de rodar o después de que la moto haya estado parada al menos una hora. Si se mide después de un recorrido, el aire caliente da una lectura de 2 a 4 PSI más alta, y al ajustar con ese valor la llanta queda baja.\n\nUna presión baja hace que la moto se sienta pesada en las curvas, aumenta el consumo de gasolina, desgasta los bordes de la llanta y calienta la carcasa. En llantas con neumático, además, puede hacer que la cámara se pellizque contra el rin y se pinche. Una presión alta reduce el área de contacto con el piso, disminuye el agarre en piso mojado y desgasta el centro de la llanta.\n\nRecomendamos revisar la presión cada semana con un medidor propio, porque los manómetros de las estaciones de servicio no siempre están calibrados.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "llantas",
+        "presion",
+        "psi",
+        "125cc",
+        "seguridad"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_irc_nr73_90_90_18",
+      "llanta_michelin_city_pro_275_18"
+    ]
+  },
+  {
+    "clave": "tech_sheet_ngk_spark_plugs",
+    "titulo": "Technical sheet: NGK spark plugs for small motorcycles",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2023-09-25",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "NGK spark plugs are the most common original equipment plugs on the small and medium motorcycles sold in Colombia. This sheet explains how to read the NGK code and summarizes the four references the store keeps in stock: CR7HSA, D8EA, CPR8EA-9 and the iridium CR8EIX.\n\nThe NGK code describes the plug's dimensions and design. The first letter gives the thread diameter: C means a 10 millimeter thread and D means a 12 millimeter thread. The letter R indicates a built-in resistor that reduces radio interference, which is required on most modern bikes with electronic ignition. The letter P indicates a projected insulator tip that improves combustion at low speed. The number is the heat range: lower numbers are hotter plugs and higher numbers are colder plugs. The letters after the number describe the thread reach and the electrode design, and a number after a dash gives the electrode gap in tenths of a millimeter, so -9 means 0.9 millimeters. The letters IX indicate an iridium center electrode.\n\nThe CR7HSA has a 10 millimeter thread, a resistor, heat range 7 and a 12.7 millimeter reach. Its factory gap is 0.6 to 0.7 millimeters. It is used in underbone and semi-automatic bikes such as the Honda Wave 110S and the Yamaha Crypton, and in several 100 cc commuters.\n\nThe D8EA has a 12 millimeter thread, heat range 8 and a 19 millimeter reach. Its gap is 0.6 to 0.7 millimeters. It fits classic air-cooled 125 cc engines of the CG and GN type, such as the AKT NKD 125 and the Suzuki GN 125.\n\nThe CPR8EA-9 has a 10 millimeter thread, a resistor, a projected tip and heat range 8, with a 0.9 millimeter gap. It is common in modern 125 and 150 cc engines, including several Yamaha and Honda models.\n\nThe CR8EIX is the iridium version of the CR8E. Its fine 0.6 millimeter center electrode needs less voltage to spark, gives a more stable idle and lasts up to three times longer than a nickel plug. It is used in fuel-injected engines of 200 cc and more.\n\nInstallation torque depends on the thread size. A 10 millimeter plug is tightened to 10 to 12 N·m and a 12 millimeter plug to 15 to 20 N·m. Without a torque wrench, screw a new plug in by hand until it seats and then turn it about half a turn more with the wrench. Never adjust the gap of an iridium plug by bending the center electrode.\n\nNickel plugs should be replaced every 8,000 to 10,000 kilometers. Iridium plugs can last 20,000 kilometers or more. Replace any plug earlier if it shows a cracked insulator, heavy carbon deposits or a rounded electrode.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [
+        "NGK"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "spark plug",
+        "ngk",
+        "heat range",
+        "technical sheet",
+        "ignition"
+      ]
+    },
+    "productos_relacionados": [
+      "bujia_ngk_cr7hsa",
+      "bujia_ngk_d8ea",
+      "bujia_ngk_cpr8ea9",
+      "bujia_ngk_iridium_cr8eix"
+    ]
+  },
+  {
+    "clave": "guia_mantenimiento_general_aceite_frenos_cadena",
+    "titulo": "Mantenimiento básico de la moto: aceite, frenos y cadena en una sola revisión",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-07-21",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Muchos dueños de moto llevan su vehículo al taller solo cuando algo falla. Sin embargo, con una revisión mensual de media hora se pueden prevenir la mayoría de daños. Esta guía reúne en un solo recorrido los tres puntos que más influyen en la vida de una moto de uso diario: el aceite del motor, el sistema de frenos y la cadena de transmisión. La idea es que el propietario pueda hacer la revisión en su casa con herramienta básica.\n\nEmpezamos por el aceite, que es la sangre del motor. Con la moto derecha, sobre terreno plano y con el motor apagado desde hace un minuto, se revisa el nivel en la varilla o en el visor. El nivel debe estar entre las marcas de mínimo y máximo. Si está por debajo, se completa con el mismo aceite que se usó en el último cambio. También se observa el color: un aceite nuevo es ámbar y transparente, mientras que un aceite que ya cumplió su vida útil es negro y espeso. Un aceite con aspecto lechoso o espumoso indica que tiene agua, lo que suele ocurrir en motos que hacen recorridos muy cortos o que se lavan con hidrolavadora.\n\nEl intervalo de cambio depende del tipo de aceite. En una moto de 125 cc, el aceite mineral se cambia cada 2.000 kilómetros y el semisintético cada 3.000 kilómetros. En motos de más de 200 cc que usan aceite sintético, el intervalo suele estar entre 4.000 y 6.000 kilómetros según el manual. Para no olvidar el siguiente cambio, es útil anotar el kilometraje en un sticker pegado cerca del tablero. En cada cambio también se revisa el filtro de aceite o la malla, y se cambia la arandela del tapón de drenaje.\n\nHay que tener en cuenta que el aceite no solo se degrada por kilómetros. El calor, el polvo y los arranques en frío lo contaminan aunque la moto ande poco. Por eso, si la moto recorre menos de 2.000 kilómetros en seis meses, el aceite se cambia de todas formas al cumplir ese tiempo. Para clima cálido recomendamos viscosidad 20W-50, y para clima templado 10W-40, siempre con norma JASO MA2.\n\nPasamos ahora a un tema distinto, el sistema de frenos, que se revisa justo después del aceite porque comparte la misma rutina de inspección visual. En el freno delantero de disco, se mira el grosor de las pastillas a través de la pinza con una linterna. Si el material de fricción tiene menos de 2 milímetros, hay que comprar pastillas nuevas. Luego se revisa el nivel del líquido de frenos en el depósito de la manigueta: debe estar por encima de la marca de mínimo y tener un color claro. Si el líquido está oscuro o ya cumplió dos años, se debe cambiar.\n\nEn el freno trasero de tambor, se revisa el indicador de desgaste que está en la leva del freno. Si la flecha está fuera de la zona marcada, las bandas deben cambiarse. También se comprueba el juego libre del pedal, que en motos de 125 cc debe ser de 20 a 30 milímetros. Por último, se aprieta la manigueta y se pisa el pedal con la moto detenida para comprobar que ambos frenos se sienten firmes y que la luz de freno se enciende.\n\nDurante la revisión de frenos conviene prestar atención a los ruidos. Un chillido al frenar suele indicar pastillas o bandas vidriadas o sucias. Un raspado metálico indica que el material ya se terminó. Una vibración en la manigueta sugiere un disco alabeado. Cualquiera de estos síntomas justifica una revisión más detallada en el taller, porque el sistema de frenos no da segundas oportunidades.\n\nEl tercer punto de la revisión es la cadena, que trabaja en condiciones muy distintas a las del motor y los frenos. Está expuesta al agua, al barro y al polvo de la vía, y por eso necesita limpieza y lubricación frecuentes. Primero se revisa la tensión: en el punto medio del tramo inferior, la cadena debe tener un juego vertical de 20 a 30 milímetros en la mayoría de motos de calle. Si tiene más juego, se ajusta con los tensores del basculante, moviéndolos lo mismo en ambos lados.\n\nLuego se limpia la cadena con un cepillo y un limpiador específico, girando la rueda trasera con la mano. Una vez seca, se aplica lubricante de cadena en la cara interna, donde los rodillos tocan el piñón y la corona. Se deja reposar diez minutos y se retira el exceso con un trapo. Esta operación se repite cada 500 kilómetros, y siempre después de rodar bajo la lluvia.\n\nDurante la limpieza es buen momento para revisar el desgaste del kit de arrastre. Si los dientes de la corona tienen forma de gancho, si hay eslabones rígidos o si los tensores ya llegaron al final del recorrido, es hora de cambiar cadena, piñón y corona al mismo tiempo. Un kit nuevo cuesta menos que el daño que puede causar una cadena que se revienta en marcha.\n\nPara terminar la revisión, se recomienda dar una vuelta corta a baja velocidad y escuchar la moto. Un motor con aceite en buen estado suena parejo, unos frenos sanos detienen la moto en línea recta sin ruidos, y una cadena bien tensionada no golpea el basculante. Si algo suena distinto, es mejor detenerse y revisar antes de que el problema crezca.\n\nEn resumen, el aceite se revisa cada semana y se cambia según el tipo y el kilometraje, los frenos se inspeccionan cada mes y sus consumibles se cambian según el desgaste, y la cadena se lubrica cada 500 kilómetros y se ajusta cuando el juego sale del rango. Con estos tres hábitos, una moto de trabajo puede superar los 50.000 kilómetros sin reparaciones mayores.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "mantenimiento",
+        "aceite",
+        "frenos",
+        "cadena",
+        "revision",
+        "125cc"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40",
+      "aceite_motul_3000_20w50",
+      "banda_freno_trasera_125",
+      "pastillas_freno_del_fz150",
+      "lubricante_cadena_motul_c2",
+      "cadena_did_428h_120"
+    ]
+  },
+  {
+    "clave": "ficha_bateria_yuasa_ytx7l",
+    "titulo": "Ficha técnica: batería Yuasa YTX7L-BS",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2026-02-10",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La Yuasa YTX7L-BS es una batería de 12 voltios y 6 amperios hora con tecnología AGM, en la que el electrolito está absorbido en separadores de fibra de vidrio. Gracias a esto es sellada, no derrama líquido y no requiere agregar agua durante su vida útil. Entrega una corriente de arranque en frío de 100 amperios.\n\nSus medidas son 113 milímetros de largo, 70 de ancho y 130 de alto, con el borne positivo a la derecha visto desde el frente. Es el reemplazo directo en motos como la Bajaj Pulsar NS 200, la Yamaha FZ 150, la Honda CB 190R, la Suzuki Gixxer 150 y la TVS Apache RTR 160.\n\nUna batería en buen estado marca entre 12,6 y 12,8 voltios en reposo. Con el motor encendido a 3.000 revoluciones por minuto, el sistema de carga debe entregar entre 13,5 y 14,5 voltios. Si la tensión en reposo baja de 12,4 voltios, conviene cargarla con un cargador inteligente a 0,6 amperios, que es el diez por ciento de su capacidad.\n\nLa vida útil típica es de dos a tres años. Para alargarla, evite dejar la moto parada más de un mes sin desconectar el borne negativo y revise que los terminales estén limpios y bien apretados.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [
+        "Yuasa"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "bateria",
+        "yuasa",
+        "agm",
+        "12v",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "bateria_yuasa_ytx7l_bs"
+    ]
+  },
+  {
+    "clave": "faq_aceite_moto_125_ciudad",
+    "titulo": "¿Qué aceite le sirve a mi moto de 125 cc si la uso todos los días en la ciudad?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-01-18",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Para una moto de 125 cc que se usa todos los días en la ciudad, recomendamos un aceite para motor de 4 tiempos con norma JASO MA2 y viscosidad 20W-50 o 10W-40, según el clima y lo que indique el manual.\n\nSi vive en una ciudad cálida o pasa mucho tiempo en tráfico pesado, un mineral 20W-50 como el Motul 3000 o el Mobil Super Moto 20W-50 es una opción económica y suficiente, siempre que se cambie cada 2.000 kilómetros. Si la ciudad es templada o fría, o si quiere espaciar un poco más los cambios, un semisintético 10W-40 como el Motul 5100 ofrece mejor protección y se cambia cada 3.000 kilómetros.\n\nEl uso urbano diario se considera exigente para el aceite. El motor arranca muchas veces, trabaja caliente a bajas revoluciones y casi nunca alcanza un flujo de aire fresco constante. Por eso no conviene estirar el intervalo de cambio más allá de lo indicado.\n\nEvite los aceites para carro y los aceites JASO MB, porque pueden hacer patinar el embrague húmedo de la moto. Revise el nivel cada semana con la moto derecha y complete con el mismo aceite si hace falta.\n\nPara el resto del mantenimiento de una moto urbana, consulte también nuestra guía sobre la banda de freno para motos de 125 cc.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul",
+        "Mobil"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "125cc",
+        "ciudad",
+        "uso diario",
+        "20w-50",
+        "10w-40"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "aceite_mobil_super_moto_20w50",
+      "aceite_motul_5100_10w40"
+    ]
+  },
+  {
+    "clave": "guia_eleccion_banda_freno_125_ciudad",
+    "titulo": "Qué banda de freno necesita una moto de 125 cc de uso diario en ciudad",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-03-05",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las motos de 125 cc de uso urbano, como la AKT NKD 125, la Yamaha YBR 125, la Honda CB 125F o la Suzuki GN 125, tienen casi siempre freno de disco adelante y freno de tambor atrás. El freno trasero de tambor usa dos bandas que se desgastan con cada frenada, y en el tráfico de la ciudad se usan cientos de veces al día. Elegir bien la banda influye en la seguridad, en el ruido y en la frecuencia de mantenimiento.\n\nLo primero que hay que verificar es la medida. La gran mayoría de motos de 125 cc usan un tambor trasero de 110 milímetros de diámetro con bandas de 25 milímetros de ancho, aunque algunos modelos usan tambor de 130 milímetros. La forma de los extremos de la banda, donde se apoyan la leva y el pivote, también varía entre marcas. Por eso conviene llevar la banda vieja a la tienda o dar la referencia exacta de la moto.\n\nPara uso diario en ciudad recomendamos bandas de material orgánico sin asbesto. Este material ofrece un frenado suave y progresivo, hace poco ruido y no desgasta en exceso el tambor. Las bandas de la línea Ferodo para motos de 125 cc, por ejemplo, usan este tipo de compuesto. Las bandas con material más duro, pensadas para carga pesada, duran más, pero suelen chillar en frío y requieren más fuerza en el pedal.\n\nEn el uso urbano, una banda trasera de buena calidad dura entre 10.000 y 15.000 kilómetros. Sin embargo, el desgaste depende mucho del estilo de manejo. Quien usa principalmente el freno trasero para detenerse en los semáforos desgasta las bandas mucho más rápido que quien combina ambos frenos de manera equilibrada. Lo ideal es que el freno delantero haga cerca del 70 por ciento del trabajo y el trasero el 30 por ciento restante.\n\nHay señales que indican que las bandas deben cambiarse. La primera es el indicador de desgaste de la leva fuera de la zona marcada. La segunda es un pedal que baja mucho antes de frenar, incluso después de ajustar la tuerca de la varilla. La tercera es un chillido constante o un ruido de raspado metálico. Si el freno se siente débil después de lavar la moto, puede ser solo humedad en el tambor, y basta con frenar suavemente varias veces para secarlo.\n\nAl cambiar las bandas, conviene revisar el estado del tambor. Si tiene rayas profundas o un escalón en el borde, las bandas nuevas no asentarán bien. También se debe limpiar el polvo acumulado y engrasar ligeramente la leva. Después del cambio, el juego libre del pedal se ajusta a 20 o 30 milímetros.\n\nPor último, aunque la banda trasera es clave, una moto urbana segura necesita el conjunto completo en buen estado: pastillas delanteras con material suficiente, líquido de frenos cambiado cada dos años y llantas con la presión correcta. Para el aceite del motor de estas mismas motos, consulte la pregunta frecuente sobre qué aceite usar en una moto de 125 cc de uso diario en ciudad.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Ferodo",
+        "AKT",
+        "Yamaha",
+        "Honda",
+        "Suzuki"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "bandas",
+        "125cc",
+        "ciudad",
+        "uso diario",
+        "tambor"
+      ]
+    },
+    "productos_relacionados": [
+      "banda_freno_trasera_125",
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "faq_suspension_bota_aceite",
+    "titulo": "¿Qué hago si la barra de la suspensión delantera bota aceite?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2023-03-28",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Si una de las barras de la suspensión delantera bota aceite, el retenedor de esa barra está dañado y debe cambiarse. El retenedor es un sello de caucho que impide que el aceite salga por donde la barra entra en la botella. Con el tiempo se endurece, o se corta por el polvo y el barro que se pegan a la barra.\n\nUna fuga se reconoce por un anillo de aceite sobre la barra después de comprimir la suspensión, o por manchas de aceite en la botella y en el guardabarros. No conviene esperar, porque el aceite que cae puede llegar a la pinza y a las pastillas del freno delantero y contaminarlas, lo que reduce mucho la capacidad de frenado.\n\nLa reparación consiste en desmontar la barra, cambiar el retenedor y el guardapolvo, y llenar con aceite de suspensión nuevo de la viscosidad indicada, que en motos pequeñas suele ser 10W. Siempre se recomienda cambiar los retenedores de ambas barras al mismo tiempo y revisar que la barra no tenga rayas ni puntos de óxido, porque una barra dañada corta el retenedor nuevo en poco tiempo.\n\nPara prevenir la fuga, limpie las barras después de rodar en barro y revise que los guardapolvos estén en buen estado.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "suspension",
+        "retenedores",
+        "barras",
+        "fuga de aceite"
+      ]
+    },
+    "productos_relacionados": [
+      "retenedores_barra_fz150",
+      "aceite_barras_motul_fork_10w"
+    ]
+  },
+  {
+    "clave": "tech_sheet_brake_fluid_dot4_dot51",
+    "titulo": "Technical sheet: DOT 4 and DOT 5.1 brake fluids",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2024-10-14",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Hydraulic motorcycle brakes use a glycol-based brake fluid to transmit the force from the lever to the caliper pistons. This sheet compares the two fluids most often specified on motorcycles sold in Colombia, DOT 4 and DOT 5.1, and summarizes how to handle them.\n\nDOT 4 is the most common fluid on modern motorcycles. The DOT standard requires a minimum dry boiling point of 230 degrees Celsius and a minimum wet boiling point of 155 degrees Celsius. The wet value is measured after the fluid has absorbed about 3.7 percent water, which represents roughly two years of use. Good commercial products, such as Bosch DOT 4, exceed these minimums, with dry boiling points of around 260 degrees Celsius.\n\nDOT 5.1 is also glycol-based, but it has higher boiling points and a lower viscosity. The standard requires at least 260 degrees Celsius dry and 180 degrees Celsius wet. Products such as Motul DOT 5.1 are used on sport bikes and on ABS systems, because the thinner fluid moves faster through the ABS valves. DOT 5.1 can be used in any system that calls for DOT 3 or DOT 4.\n\nDOT 5 is a completely different product based on silicone. It does not absorb water and must never be mixed with DOT 3, DOT 4 or DOT 5.1. Very few motorcycles use it. Always check the cap of the master cylinder, which states the required fluid.\n\nAll glycol fluids are hygroscopic, which means they absorb moisture from the air over time. As water content rises, the boiling point drops. On a long downhill, a contaminated fluid can boil and form vapor bubbles, causing a soft lever that reaches the grip without stopping the bike. For this reason, the fluid must be replaced every two years regardless of mileage, and immediately if it looks dark or cloudy.\n\nHandling recommendations are simple. Keep containers tightly closed and use an opened bottle within a few months. Do not reuse fluid drained from the system. Protect painted surfaces and plastic parts, because brake fluid damages paint; if it spills, rinse with plenty of water. After any service, bleed the system until no air bubbles come out of the caliper bleed valve and the lever feels firm.\n\nA 250 milliliter bottle is enough to refill and bleed the front brake of most small motorcycles. Bleeding both front and rear hydraulic brakes usually requires about 500 milliliters, so buying a single larger bottle is often more economical.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Bosch",
+        "Motul"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "brake fluid",
+        "dot 4",
+        "dot 5.1",
+        "technical sheet",
+        "boiling point"
+      ]
+    },
+    "productos_relacionados": [
+      "liquido_frenos_bosch_dot4"
+    ]
+  }
+]

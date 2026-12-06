@@ -1,0 +1,506 @@
+[
+  {
+    "clave": "guia_frenos_abs_cbs",
+    "titulo": "Frenos ABS y CBS en motos: cómo funcionan y qué mantenimiento necesitan",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-03-19",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Cada vez más motos vendidas en Colombia incluyen sistemas de asistencia al frenado. Los dos más comunes son el ABS, sistema antibloqueo, y el CBS, sistema de frenado combinado. Ambos mejoran la seguridad, pero funcionan de manera diferente y tienen necesidades de mantenimiento propias.\n\nEl ABS evita que la rueda se bloquee durante una frenada fuerte. Cada rueda tiene un sensor de velocidad que lee un anillo dentado, llamado rueda fónica, montado junto al disco. Una unidad de control compara la velocidad de las ruedas y, si detecta que una rueda está a punto de bloquearse, abre y cierra válvulas hidráulicas muchas veces por segundo para reducir la presión en esa pinza. El conductor siente una pulsación en la manigueta o el pedal, que es normal. Motos como la Bajaj Pulsar NS 200 y la KTM Duke 390 se ofrecen con ABS en algunas versiones, ya sea solo en la rueda delantera o en ambas.\n\nEl CBS es más sencillo. Cuando el conductor acciona el freno trasero, un mecanismo reparte parte de la fuerza al freno delantero. Así, aunque el conductor frene solo con el pie, ambas ruedas participan. Honda usa este sistema en varios modelos de baja cilindrada. El CBS no evita el bloqueo, pero reduce la distancia de frenado de los conductores que usan casi solo el freno trasero.\n\nEn cuanto al mantenimiento, el ABS necesita los mismos cuidados de un freno convencional, más algunos adicionales. El líquido de frenos se cambia cada dos años, y con mayor razón en un sistema con ABS, porque la humedad puede corroer las válvulas internas de la unidad hidráulica. Los sensores y las ruedas fónicas deben mantenerse limpios: el barro o las virutas metálicas adheridas al sensor pueden generar lecturas falsas y encender el testigo de ABS en el tablero. La distancia entre el sensor y la rueda fónica es pequeña, y un golpe puede desajustarla.\n\nSi el testigo de ABS se queda encendido después de que la moto supera unos pocos kilómetros por hora, el sistema detectó una falla y está desactivado. La moto sigue frenando como una moto convencional, pero sin la protección antibloqueo. Las causas más comunes son un sensor sucio, un conector suelto, una rueda fónica dañada o una batería con voltaje bajo. El diagnóstico se hace con un escáner en el taller.\n\nEl ABS no reemplaza la buena técnica de frenado. En piso de tierra, gravilla o arena, el ABS puede alargar la distancia de frenado, y algunas motos permiten desactivarlo en la rueda trasera para uso fuera de carretera. Tampoco compensa unas pastillas gastadas o unas llantas lisas.\n\nPara cambiar las pastillas en una moto con ABS, el procedimiento es el mismo que en una moto convencional, con el cuidado adicional de no golpear el sensor al retirar la pinza.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Bajaj",
+        "Honda",
+        "KTM"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "abs",
+        "cbs",
+        "seguridad",
+        "mantenimiento"
+      ]
+    },
+    "productos_relacionados": [
+      "liquido_frenos_bosch_dot4",
+      "pastillas_freno_brembo_sinterizadas_duke"
+    ]
+  },
+  {
+    "clave": "ficha_bandas_freno_ferodo_125",
+    "titulo": "Ficha técnica: bandas de freno traseras Ferodo para motos de 125 cc",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2024-03-06",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Las bandas traseras Ferodo para motos de 125 cc son un juego de dos zapatas para freno de tambor de 110 milímetros. Son el repuesto de freno más vendido en la tienda para motos de uso urbano diario como la AKT NKD 125, la AKT TT 125, la Yamaha YBR 125, la Yamaha XTZ 125, la Honda CB 125F y la Suzuki GN 125.\n\nLos datos técnicos son los siguientes. El diámetro del tambor es de 110 milímetros. El ancho del material de fricción es de 25 milímetros. El espesor del material nuevo es de unos 4 milímetros y el límite de servicio es de 2 milímetros. El material es orgánico sin asbesto, compuesto por fibras aramídicas, resinas y cargas minerales. El soporte es de aluminio fundido y el juego incluye los dos resortes de retorno.\n\nEl compuesto orgánico es adecuado para uso urbano: frena de forma suave y progresiva, hace poco ruido y cuida la superficie del tambor. Mantiene un coeficiente de fricción estable entre el arranque en frío y las temperaturas que alcanza el tambor en el tráfico de la ciudad. Por su formulación sin asbesto, el polvo que se genera es menos dañino para la salud, aunque igual se recomienda no soplarlo ni respirarlo.\n\nLa duración esperada en uso urbano diario es de 10.000 a 15.000 kilómetros con un uso equilibrado de ambos frenos. En motos de trabajo o con conductores que frenan casi solo con el pedal, la duración puede bajar a 6.000 kilómetros.\n\nPara instalar las bandas se retira la rueda trasera, se saca la tapa del tambor y se reemplazan las bandas con sus resortes. Antes de montar, se limpia el tambor con limpiador de frenos y se lija suavemente su superficie si está vidriada. La leva y el pivote se lubrican con una capa delgada de grasa, sin que toque el material de fricción. El procedimiento completo, paso a paso, está en nuestra guía de cambio de banda de freno trasera.\n\nDespués de instalar, se ajusta el juego libre del pedal entre 20 y 30 milímetros y se hace un asentamiento de unos 100 kilómetros con frenadas progresivas.\n\nEstas bandas son la recomendación de la tienda para una moto de 125 cc de uso diario en ciudad. Se complementan con un aceite de motor 20W-50 o 10W-40 con norma JASO MA2, según el clima, para cubrir los dos mantenimientos más frecuentes de este tipo de moto.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Ferodo",
+        "AKT",
+        "Yamaha",
+        "Honda",
+        "Suzuki"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "bandas",
+        "ferodo",
+        "125cc",
+        "ficha tecnica",
+        "tambor"
+      ]
+    },
+    "productos_relacionados": [
+      "banda_freno_trasera_125"
+    ]
+  },
+  {
+    "clave": "faq_pastillas_nuevas_frenan_menos",
+    "titulo": "¿Por qué las pastillas o bandas nuevas frenan menos al principio?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2023-01-24",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Es normal que unas pastillas o bandas recién instaladas frenen un poco menos durante los primeros 100 a 200 kilómetros. Esto ocurre porque el material de fricción nuevo todavía no se ha adaptado a la superficie del disco o del tambor.\n\nEl disco y el tambor usados tienen pequeñas irregularidades y una forma ligeramente desgastada. Las pastillas nuevas son completamente planas, así que al principio solo hacen contacto en algunos puntos. A medida que se usan, el material se desgasta y se ajusta a la superficie, y el área de contacto aumenta. Además, en el disco se forma una capa delgada de material de la pastilla que mejora la fricción.\n\nPara hacer un buen asentamiento, frene de manera progresiva varias veces a velocidad moderada, sin llegar a bloquear la rueda y sin dejar el freno apretado con el disco caliente. Evite frenadas de emergencia mientras sea posible durante este periodo.\n\nSi después de 300 kilómetros el freno sigue débil, puede haber un problema: pastillas contaminadas con grasa, un disco muy rayado o vidriado, aire en el sistema hidráulico o pastillas mal instaladas. En ese caso conviene revisar el sistema en el taller.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "pastillas",
+        "bandas",
+        "asentamiento",
+        "rodaje"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_fz150",
+      "banda_freno_trasera_125"
+    ]
+  },
+  {
+    "clave": "faq_freno_esponjoso",
+    "titulo": "¿Por qué la manigueta del freno delantero se siente esponjosa?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2025-04-23",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Una manigueta esponjosa indica que hay algo compresible dentro del sistema hidráulico. El líquido de frenos no se comprime, pero el aire y el vapor sí. Las causas más comunes son aire en el sistema, líquido de frenos viejo, una fuga o una manguera deteriorada.\n\nEl aire entra al sistema cuando el nivel del depósito baja demasiado, cuando se desconecta una manguera o cuando se cambian piezas sin purgar correctamente. La solución es purgar el sistema hasta que no salgan burbujas por la válvula de la pinza.\n\nEl líquido viejo absorbe humedad. Cuando el freno se calienta en una bajada larga, esa agua se convierte en vapor y la manigueta llega hasta el puño. Si el problema aparece solo cuando el freno está caliente, el líquido debe cambiarse.\n\nUna fuga se reconoce porque el nivel del depósito baja y aparecen manchas de líquido en la pinza, en la bomba o en las conexiones. La moto no debe usarse hasta repararla.\n\nLas mangueras de caucho con muchos años pueden dilatarse con la presión, lo que da una sensación esponjosa aunque el sistema esté bien purgado. En ese caso se reemplazan.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "frenos",
+        "manigueta",
+        "liquido de frenos",
+        "purga",
+        "aire"
+      ]
+    },
+    "productos_relacionados": [
+      "liquido_frenos_bosch_dot4"
+    ]
+  },
+  {
+    "clave": "tech_sheet_ferodo_brake_pads",
+    "titulo": "Technical sheet: Ferodo motorcycle brake pad compounds",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2026-06-02",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Ferodo is one of the oldest brake friction brands, and its motorcycle range covers brake pads for disc brakes and brake shoes for drum brakes. This technical sheet describes the main compound families sold in the store, explains how to choose between them and lists the key installation and maintenance data. It complements the individual product sheets for the Pulsar NS 200 and Yamaha FZ 150 pads.\n\nBrake pads consist of a steel backing plate and a layer of friction material. The friction material is a mixture of fibers, binders, abrasives and lubricating agents. Changing the proportions of these ingredients changes how the pad behaves: how much friction it produces, how it reacts to heat and water, how quickly it wears and how much it wears the disc. For this reason, choosing the right compound matters as much as choosing the right shape.\n\nThe first family is organic, also called non-asbestos organic. These pads use aramid fibers, resins and mineral fillers. They are quiet, smooth and gentle on the disc, and they work well from the first application, even when cold. Their weaknesses are lower resistance to high temperatures and faster wear. They are a good choice for light commuter bikes in city use. The Ferodo pads for the Yamaha FZ 150 use this type of compound.\n\nThe second family is semi-metallic. These pads add steel and copper fibers to the mix. They resist heat better, keep a more stable friction coefficient when hot and last longer than organic pads. They can be slightly noisier when cold and wear the disc a little more. They suit 150 to 200 cc bikes used in city traffic and on mountain roads, such as the Bajaj Pulsar NS 200 and NS 160.\n\nThe third family is sintered. In sintered pads, metal particles are fused together under heat and pressure, creating a very hard and durable friction material. Sintered pads offer the highest friction at high temperatures, the best wet performance and the longest life. They are recommended for heavier and faster motorcycles and for discs designed for them. They should not be fitted to discs that the manufacturer specifies only for organic pads, because they can wear such discs quickly.\n\nDrum brake shoes follow similar principles. Ferodo brake shoes for 100 and 125 cc motorcycles use a non-asbestos organic compound bonded to an aluminum shoe. A typical rear shoe for a 125 cc commuter fits a 110 millimeter drum and has a lining width of 25 millimeters. Front shoes for underbone bikes such as the Honda Wave 110S fit a 130 millimeter drum.\n\nThe most important technical data for pads are the friction coefficient class and the wear limit. Ferodo, like most manufacturers, rates the friction coefficient using a two-letter code printed on the edge of the pad, defined by the SAE J866 standard. The first letter describes the cold coefficient and the second the hot coefficient. Letters closer to the end of the alphabet mean higher friction; for example, an \"FF\" pad has a friction coefficient between 0.35 and 0.45 both cold and hot, and a \"GG\" pad is above 0.45. Pads with the same letter for cold and hot behave consistently as temperature changes.\n\nThe wear limit for pads is usually 1.5 millimeters of friction material. Many pads include a central groove: when the groove disappears, the pad must be replaced. For drum shoes, the lining limit is about 2 millimeters, and many bikes have an external wear indicator on the brake cam.\n\nInstallation follows these steps.\n1. Remove the caliper or the pad pin according to the bike's design.\n2. Remove the old pads and note the position of any anti-rattle springs and shims.\n3. Clean the caliper, pistons and pins with brake cleaner, never with gasoline.\n4. Push the pistons back into the caliper carefully, watching the fluid level in the master cylinder.\n5. Install the new pads with the shim or anti-noise plate facing the pistons.\n6. Refit the pin, its clip and the caliper, tightening the caliper bolts to 25 to 30 N·m on most small motorcycles.\n7. Pump the lever several times until it feels firm before moving the bike.\n\nNew pads require a bedding-in period. During the first 150 to 200 kilometers, apply the brakes progressively and repeatedly from moderate speeds, avoiding hard stops and avoiding holding the brake on a hot disc. This transfers an even layer of friction material to the disc and maximizes braking performance.\n\nTypical pad life in urban use ranges from 8,000 to 15,000 kilometers depending on the compound and riding style. Sintered pads usually last the longest and organic pads the shortest. Contaminated pads, for example with chain lube or brake fluid, cannot be cleaned effectively and must be replaced.\n\nNoise deserves a short note. A light squeal during the first kilometers after installation is common and usually disappears once the pads are bedded in. Persistent squealing usually comes from a missing or damaged anti-noise shim, dirty caliper pins, glazed pads or a disc with deposits. A grinding metallic noise always means that the friction material is gone and must be treated as an emergency. Vibration in the lever usually points to a warped disc rather than to the pads themselves.\n\nFinally, always replace pads in pairs on the same caliper, and on bikes with twin front discs, replace both calipers' pads at the same time. Mixing compounds on the same axle produces uneven braking and can make the bike pull to one side.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [
+        "Ferodo",
+        "Bajaj",
+        "Yamaha"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "brake pads",
+        "ferodo",
+        "compounds",
+        "technical sheet",
+        "organic",
+        "sintered"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_pulsar_ns200",
+      "pastillas_freno_del_fz150",
+      "banda_freno_trasera_125",
+      "banda_freno_delantera_wave_110"
+    ]
+  },
+  {
+    "clave": "guia_almacenamiento_moto_parada_aceite",
+    "titulo": "Cómo guardar la moto varias semanas: aceite, batería, combustible y llantas",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2025-09-29",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Hay momentos en que la moto pasa varias semanas o meses sin usarse: un viaje largo, una incapacidad, la temporada de lluvias o simplemente porque se tiene otro medio de transporte. Una moto parada sin preparación puede sufrir daños que no aparecen en una moto en uso: aceite contaminado que corroe el motor, batería descargada, combustible degradado que tapa el carburador y llantas deformadas. Esta guía explica cómo preparar la moto antes de guardarla, empezando por el aceite.\n\nEl aceite usado contiene ácidos y humedad producto de la combustión. Mientras la moto funciona, estos contaminantes se mantienen en suspensión y se eliminan en cada cambio. Pero si la moto queda parada con aceite viejo, los ácidos atacan las superficies metálicas, sobre todo los rodamientos y el cigüeñal. Por eso, la regla más importante es cambiar el aceite antes de guardar la moto, no después. Para un periodo de uno a seis meses, basta con un aceite nuevo de la misma especificación de siempre, por ejemplo un semisintético 10W-40 con norma JASO MA2. Después del cambio, se enciende el motor unos minutos para que el aceite nuevo cubra todas las piezas.\n\nEl aceite también se degrada con el tiempo, aunque no se use. Por eso, al sacar la moto después de más de seis meses guardada, es buena práctica volver a cambiar el aceite antes de rodar, porque habrá absorbido humedad del ambiente. En las ciudades con alta humedad relativa, este punto es especialmente importante.\n\nEl segundo punto es la batería, un tema distinto pero igual de crítico. Una batería de moto pierde carga por autodescarga y por los pequeños consumos de equipos como relojes y alarmas. Si la carga baja de 12 voltios, la batería se sulfata y pierde capacidad de forma permanente. Para un periodo de varias semanas hay dos opciones. La primera es desconectar el borne negativo y cargar la batería cada cuatro semanas. La segunda, más recomendable, es conectar un cargador inteligente de mantenimiento, como el Osram BATTERYcharge, que vigila el voltaje y aplica carga solo cuando hace falta. Una batería AGM como la Yuasa YTX7L-BS soporta bien este tipo de cargadores.\n\nEl tercer punto es el combustible. La gasolina corriente se degrada en pocas semanas: pierde sus componentes más volátiles, forma gomas y absorbe humedad, sobre todo si contiene etanol. En motos con carburador, la gasolina que queda en la cuba se evapora y deja residuos que tapan los surtidores. Para periodos de uno a tres meses, se recomienda llenar el tanque por completo para reducir el aire en su interior y la condensación, y agregar un estabilizador de combustible. Además, en motos con carburador se cierra el grifo de gasolina y se deja el motor encendido hasta que se apague solo, para vaciar la cuba. En motos de inyección, basta con el tanque lleno y el estabilizador.\n\nEl cuarto punto son las llantas. Si la moto queda apoyada en las llantas durante meses, la parte que toca el piso se aplana y puede quedar deformada. Lo ideal es ubicar la moto en el gato central y, si es posible, levantar también la rueda delantera con un soporte. Si no se puede, las llantas se inflan a la presión máxima recomendada y se gira la moto de posición cada dos semanas. También se evita guardarla sobre superficies con aceite, combustible o productos químicos que dañen el caucho.\n\nLa cadena merece atención antes de guardar la moto. Se limpia y se lubrica de manera generosa para protegerla del óxido. Al sacarla, se limpia el exceso y se vuelve a lubricar.\n\nOtros detalles completan la preparación. La moto se lava y se seca por completo antes de guardarla, porque la suciedad retiene humedad y favorece la corrosión. Las superficies cromadas y las partes metálicas sin pintura se protegen con una capa delgada de producto anticorrosivo. El tubo de escape se tapa con una bolsa plástica para evitar que entren insectos o humedad, y se pone una nota visible en el manubrio para recordar retirarla. La moto se cubre con una funda transpirable, no con un plástico que atrape humedad.\n\nAl momento de volver a usar la moto se sigue el orden inverso. Se retira la bolsa del escape, se conecta y se revisa la batería, se verifica la presión de las llantas, se revisa el nivel de aceite y su aspecto, se comprueba el funcionamiento de los frenos y de las luces, y se enciende el motor dejándolo calentar en mínimo unos minutos. Los primeros kilómetros se recorren con suavidad, comprobando que los frenos responden bien, porque los discos pueden tener una capa leve de óxido.\n\nAlgunos errores frecuentes conviene evitarlos. El primero es encender la moto cada semana solo durante uno o dos minutos para que no se descargue la batería. Ese encendido corto no alcanza a cargarla, produce condensación de agua en el motor y en el escape, y gasta la carga del arranque. Es mejor no encenderla o, si se enciende, hacerlo durante al menos quince minutos de recorrido. El segundo error es guardar la moto con el freno de mano o la manigueta amarrada, lo que puede pegar las pastillas al disco. El tercero es dejarla sin cubrir en un lugar con sol directo, que reseca las llantas, los plásticos y el asiento.\n\nSeguir estos pasos evita reparaciones costosas. La preparación toma una tarde, mientras que la limpieza de un carburador tapado, el cambio de una batería sulfatada o la reparación de un motor con corrosión cuestan mucho más tiempo y dinero.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Yuasa",
+        "Osram"
+      ],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "aceite",
+        "almacenamiento",
+        "moto parada",
+        "bateria",
+        "combustible",
+        "llantas"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40",
+      "bateria_yuasa_ytx7l_bs",
+      "cargador_bateria_osram_batterycharge",
+      "lubricante_cadena_motul_c2"
+    ]
+  },
+  {
+    "clave": "guia_aceite_2t",
+    "titulo": "Guía de aceite para motos de 2 tiempos",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-03-09",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Aunque hoy la mayoría de motos nuevas son de 4 tiempos, en Colombia todavía circulan muchas motos de 2 tiempos, sobre todo modelos antiguos de trabajo, motos de enduro y algunos scooters. Su lubricación es muy diferente a la de un motor de 4 tiempos, y usar el aceite equivocado puede causar daños graves.\n\nEn un motor de 2 tiempos el carter no tiene un depósito de aceite que lubrique el cigüeñal y el pistón. En su lugar, el aceite se mezcla con la gasolina y entra al motor junto con la mezcla de aire y combustible. Las gotas de aceite lubrican los rodamientos, el pistón y el cilindro, y después se queman en la cámara de combustión. Por eso el aceite de 2 tiempos tiene que cumplir dos funciones a la vez: lubricar muy bien y quemarse dejando la menor cantidad posible de residuos.\n\nHay dos sistemas para mezclar el aceite con la gasolina. En el sistema de premezcla, el conductor mezcla el aceite y la gasolina en un recipiente antes de llenar el tanque, en la proporción que indica el fabricante, que suele estar entre 25 y 50 partes de gasolina por una de aceite. En el sistema de inyección automática, la moto tiene un depósito de aceite separado y una bomba dosifica el aceite según las revoluciones y la posición del acelerador.\n\nEl aceite de 2 tiempos se clasifica con la norma JASO FB, FC o FD, o con la norma ISO-L-EGB, EGC o EGD. La norma FD es la de mayor nivel: ofrece mejor lubricación, deja menos depósitos en el pistón y en el escape y produce menos humo. Un producto como el Motul 710, que es sintético y cumple JASO FD, sirve tanto para premezcla como para inyección automática.\n\nNunca se debe usar aceite de 4 tiempos en un motor de 2 tiempos. El aceite de 4 tiempos no está diseñado para quemarse y deja depósitos que tapan los puertos de escape, ensucian la bujía y pueden pegar los anillos. Tampoco se debe usar aceite para motores fuera de borda, que tiene otra formulación.\n\nAl preparar la premezcla, primero se vierte una parte de la gasolina en el recipiente, luego el aceite medido con precisión, se agita y se completa con el resto de la gasolina. La mezcla se prepara en cantidades que se consuman en pocas semanas, porque la gasolina se degrada.\n\nUn exceso de aceite produce humo azul, bujía ensuciada y depósitos de carbón. Una falta de aceite es mucho más grave: el pistón se recalienta y puede pegarse al cilindro. Si hay dudas, es mejor seguir con exactitud la proporción del manual.\n\nEn motos con inyección automática, se revisa el nivel del depósito de aceite cada vez que se llena el tanque de gasolina, y se purga la bomba si el depósito se quedó vacío.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "2 tiempos",
+        "2t",
+        "mezcla",
+        "jaso fd"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_710_2t"
+    ]
+  },
+  {
+    "clave": "faq_puedo_mezclar_aceites",
+    "titulo": "¿Puedo mezclar aceites de diferentes marcas o tipos en mi moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-09-18",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "En una emergencia se puede completar el nivel con un aceite de otra marca, siempre que sea aceite para moto de 4 tiempos con norma JASO MA o MA2 y de una viscosidad parecida. Sin embargo, no se recomienda hacer un llenado completo mezclando marcas o tipos de forma habitual.\n\nTodos los aceites para motor modernos son compatibles en su base, por lo que una mezcla no produce una reacción química dañina. El problema está en los paquetes de aditivos. Cada fabricante equilibra sus detergentes, dispersantes, antidesgaste y modificadores de viscosidad de una manera particular. Al mezclar dos productos, ese equilibrio se altera y el aceite resultante puede proteger menos que cualquiera de los dos por separado.\n\nMezclar un mineral con un sintético tampoco es peligroso, pero el resultado se comporta como un semisintético de calidad desconocida. Lo más práctico es tratar la mezcla como si fuera el aceite de menor calidad y cambiarla en el intervalo más corto.\n\nLo que nunca se debe hacer es rellenar con aceite de carro, aceite de 2 tiempos o aceite de transmisión.\n\nRecomendamos llevar siempre en la moto o en la casa una botella pequeña del mismo aceite que se usó en el último cambio.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite",
+        "mezcla",
+        "marcas",
+        "relleno"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40",
+      "aceite_motul_3000_20w50"
+    ]
+  },
+  {
+    "clave": "guide_synthetic_vs_mineral",
+    "titulo": "Synthetic, semi-synthetic and mineral motorcycle oils compared",
+    "tipo": "guia",
+    "idioma": "en",
+    "fecha": "2026-04-15",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Motorcycle oils are sold in three broad families: mineral, semi-synthetic and fully synthetic. Riders often hear that synthetic is always better, or that mineral oil is good enough for any small bike. The truth depends on the engine, the climate and how often the oil is changed. This guide compares the three families and offers practical recommendations for the motorcycles most common in Colombia.\n\nMineral oil is refined directly from crude oil. Its molecules vary widely in size and shape, and it contains small amounts of impurities that cannot be removed completely during refining. As a result, mineral oil oxidizes faster, thins out more at high temperatures and forms more deposits. It is also the least expensive option. In simple air-cooled engines of 100 to 150 cc, a quality mineral oil with the JASO MA2 rating works well, provided it is changed every 2,000 kilometers or so. Typical examples are Motul 3000 20W-50 and Mobil Super Moto 20W-50.\n\nSynthetic oil is built from chemically engineered base stocks, mainly polyalphaolefins, called PAO, and esters. Its molecules are uniform, so the oil resists oxidation, keeps its viscosity at high temperatures and flows quickly at start-up. Ester-based synthetics, such as Motul 7100, also cling to metal surfaces, which improves protection during cold starts. Synthetic oils are recommended for high-revving engines, liquid-cooled engines, fuel-injected engines and bikes of 200 cc and more. They usually allow longer change intervals, typically 4,000 to 6,000 kilometers, depending on the manual.\n\nSemi-synthetic oil, sometimes called synthetic blend or synthetic technology, mixes mineral and synthetic base stocks. There is no standard minimum percentage of synthetic content, so quality varies between products. A good semi-synthetic, such as Motul 5100, offers better heat resistance and longer life than a mineral oil at a moderate price. Semi-synthetic oils are a popular compromise for 125 to 200 cc commuters, with change intervals of around 3,000 kilometers.\n\nTo summarize the differences in one paragraph: mineral oil is the cheapest and needs the most frequent changes; semi-synthetic oil balances cost and protection; synthetic oil gives the best protection and the longest intervals at the highest price. All three can carry the same viscosity grade and the same API and JASO ratings. What changes is how long the oil keeps those properties under heat and stress.\n\nViscosity is a separate choice. The SAE grade, such as 10W-40 or 20W-50, describes the oil's thickness when cold and when hot. For 4-stroke motorcycles in hot climates, where ambient temperatures regularly exceed 30 degrees Celsius, the usual recommendation is 20W-50 for air-cooled engines, with 15W-50 or 10W-40 as alternatives if the manual allows them. A synthetic 10W-40 keeps its viscosity better under heat than a mineral 10W-40, which is why some riders in hot regions choose a synthetic rather than a thicker grade. For temperate and cool climates, 10W-40 is the most common choice.\n\nCost per kilometer is a useful way to compare. Suppose a liter of mineral oil costs about 30,000 pesos and lasts 2,000 kilometers, while a liter of synthetic oil costs about 64,000 pesos and lasts 4,000 kilometers in the same engine. The cost per kilometer is similar, but the synthetic oil requires half as many changes and offers better protection between them. For riders who cover long distances, this can make synthetic oil the more convenient choice.\n\nSome myths deserve to be addressed. The first myth says that switching from mineral to synthetic causes leaks. In reality, synthetic oil does not damage seals; it can reveal an existing leak in an old engine because it cleans away deposits that were blocking it. The second myth says that synthetic oil causes clutch slip. This is only true for car oils with friction modifiers; any motorcycle synthetic oil with JASO MA2 is safe for wet clutches. The third myth says that a new engine must be run in with mineral oil. Most manufacturers now fill engines with their standard recommended oil from the factory.\n\nThere are also cases where mineral oil makes sense. Older engines with worn seals may consume less oil with a thicker mineral 20W-50. Engines that are changed very frequently, such as delivery bikes that need an oil change every one or two weeks, may not benefit from the extended life of a synthetic. Budget also matters: a mineral oil changed on time protects better than an expensive synthetic left in the engine for too long.\n\nPractical recommendations follow from these points. For a 100 to 125 cc commuter in a hot city, use a mineral or semi-synthetic 20W-50 JASO MA2 and change it every 2,000 to 3,000 kilometers. For a 150 to 200 cc sport commuter, use a semi-synthetic or synthetic 10W-40 JASO MA2 and change it every 3,000 to 5,000 kilometers. For a 200 to 400 cc liquid-cooled bike such as a KTM Duke or a Kawasaki Z400, use a synthetic 10W-40 or the grade in the manual and follow the manufacturer's interval.\n\nBrand choice is less important than the specifications. Motul, Castrol and Mobil all offer products in each of the three families, and the store stocks examples of each, such as Castrol Power1 Racing 10W-40 as a synthetic option and Castrol Power1 20W-50 as a mineral option. Compare products by their base type, viscosity grade, JASO rating and API category rather than by marketing names.\n\nWhatever oil you choose, check the level weekly and change the oil on time. These two habits matter more than the label on the bottle.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul",
+        "Castrol",
+        "Mobil"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "oil",
+        "synthetic",
+        "mineral",
+        "semi-synthetic",
+        "comparison",
+        "viscosity"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "aceite_motul_5100_10w40",
+      "aceite_motul_7100_10w40",
+      "aceite_castrol_power1_racing_10w40",
+      "aceite_mobil_super_moto_20w50"
+    ]
+  },
+  {
+    "clave": "tech_sheet_motul_3000_20w50",
+    "titulo": "Technical sheet: Motul 3000 20W-50 mineral oil",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2023-07-12",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Motul 3000 20W-50 is a mineral 4-stroke motorcycle engine oil designed for small and medium displacement motorcycles used daily. It is one of the most popular choices for commuter bikes in hot climates because of its thick hot viscosity and affordable price. It is sold in one liter bottles.\n\nThe main specifications are as follows. The viscosity grade is SAE 20W-50. The oil meets JASO MA2, which guarantees correct wet clutch operation and compatibility with catalytic converters. It meets API SL. The base oil is mineral, reinforced with an additive package that includes detergents, dispersants and anti-wear agents.\n\nThe 20W-50 grade means that the oil is relatively thick at operating temperature. This makes it particularly suitable for air-cooled 4-stroke engines working in hot climates, where ambient temperatures often exceed 30 degrees Celsius and the engine spends long periods in slow traffic. The thicker oil film helps protect the piston, cylinder and crankshaft bearings when engine temperatures rise. For this reason, it is the recommended viscosity for 4-stroke motorcycles in hot weather when the manual allows it.\n\nTypical applications include 100 to 150 cc commuter motorcycles such as the AKT NKD 125, the Yamaha YBR 125, the Honda CB 125F, the Bajaj Boxer CT 100, the TVS Sport 100 and the Hero Eco Deluxe 100. It is also suitable for older engines with some wear, where a thicker oil can help reduce oil consumption.\n\nAs a mineral oil, it should be changed every 2,000 kilometers in a 125 cc engine, or every six months if the bike is used little. Under severe conditions, such as delivery work, taxi use or very hot weather, the interval should be reduced to about 1,500 kilometers. Check the oil level weekly and top up with the same product.\n\nTo change the oil, warm the engine for three minutes, drain the old oil completely, replace the drain plug washer and tighten the plug to 20 to 24 N·m. Refill with about one liter, run the engine for one minute and check the level with the bike upright. Many 125 cc engines take between 0.9 and 1.1 liters, so a single bottle is often enough.\n\nIt is not recommended for high-performance liquid-cooled engines whose manuals specify a lower viscosity, nor for 2-stroke engines.\n\nStore the bottle closed, away from sunlight and heat. Dispose of used oil at an authorized collection point. Never pour it into drains or onto the ground.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "oil",
+        "mineral",
+        "20w-50",
+        "technical sheet",
+        "hot climate",
+        "jaso ma2"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50"
+    ]
+  },
+  {
+    "clave": "ficha_aceite_caja_scooter",
+    "titulo": "Ficha técnica: aceite de transmisión Motul Scooter Gear 80W-90",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2025-10-21",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El Motul Scooter Gear 80W-90 es un aceite para la caja reductora final de los scooters automáticos. En estos vehículos, como la Yamaha NMAX 155, el motor y la transmisión final tienen lubricaciones separadas: el motor usa aceite de 4 tiempos y la caja reductora, que está junto a la rueda trasera, usa un aceite de engranajes.\n\nSus especificaciones son viscosidad SAE 80W-90, norma API GL-4 y base mineral. Se presenta en envase de 150 mililitros, que es la cantidad aproximada que necesita la caja de la mayoría de scooters de 125 a 155 cc.\n\nEl cambio se recomienda cada 10.000 kilómetros o cada dos cambios de correa, según el manual. Se retira el tornillo de drenaje de la caja, se deja escurrir, se instala con una arandela nueva y se llena por el orificio de llenado hasta la cantidad indicada.\n\nNo se debe usar aceite de motor en la caja reductora ni este aceite en el motor. Ambos están formulados para trabajos diferentes.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul",
+        "Yamaha"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "aceite de transmision",
+        "scooter",
+        "80w-90",
+        "ficha tecnica",
+        "caja reductora"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_transmision_motul_scooter_gear"
+    ]
+  },
+  {
+    "clave": "guia_cambio_kit_arrastre",
+    "titulo": "Cómo cambiar el kit de arrastre de la moto paso a paso",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-01-29",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El kit de arrastre está compuesto por la cadena, el piñón de salida del motor y la corona de la rueda trasera. Cuando llega al final de su vida útil, se reemplaza completo, porque los tres elementos se desgastan juntos y una pieza nueva sobre otras gastadas dura muy poco. Esta guía explica cómo hacer el cambio en una moto de calle de 100 a 200 cc, con ejemplos de motos como la AKT NKD 125 y la Bajaj Pulsar NS 200.\n\nHay tres señales que indican que el kit debe cambiarse. La primera es que los tensores llegaron al final de su recorrido y ya no se puede dar más tensión a la cadena. La segunda es el estado de los dientes: cuando los dientes de la corona o del piñón tienen forma de gancho, de ola o están afilados, el kit está gastado. La tercera es la cadena: si tiene eslabones rígidos que no se enderezan con lubricación, o si al jalarla hacia atrás en la corona se separa más de medio diente, está estirada.\n\nAntes de comprar el kit hay que conocer cuatro datos: el paso de la cadena, el número de eslabones, el número de dientes del piñón y el número de dientes de la corona. Por ejemplo, la AKT NKD 125 usa cadena de paso 428 con 118 eslabones, piñón de 14 dientes y corona de 41 dientes, mientras que la Pulsar NS 200 usa paso 520 con 112 eslabones, piñón de 14 y corona de 43. Kits como el Riffel para la NKD 125 o el DID para la NS 200 vienen con la relación de fábrica.\n\nLa herramienta necesaria incluye las llaves para el eje trasero, la tapa del piñón y los tornillos de la corona, una llave para la tuerca o los tornillos del piñón, alicates para el clip de la cadena, un cortacadenas y remachadora si la cadena es de unión remachada, fijador de roscas, grasa y lubricante de cadena.\n\nSiga estos pasos para hacer el cambio.\n1. Ubique la moto sobre el gato central con el motor frío.\n2. Retire la tapa del piñón en el lado izquierdo del motor.\n3. Con la moto en un cambio y el freno trasero aplicado, afloje la tuerca o los tornillos del piñón.\n4. Afloje la tuerca del eje trasero y los tensores, y empuje la rueda hacia adelante.\n5. Abra la cadena retirando el clip del eslabón de unión o cortando un eslabón con el cortacadenas si es remachada.\n6. Retire la cadena vieja.\n7. Retire el piñón viejo y limpie el eje de salida y el área alrededor, que suele acumular grasa y tierra.\n8. Retire la rueda trasera y suelte los tornillos de la corona en el porta corona.\n9. Limpie la superficie del porta corona y monte la corona nueva, con la cara marcada hacia afuera.\n10. Aplique fijador de roscas de resistencia media en los tornillos de la corona y apriételos en secuencia cruzada, normalmente entre 30 y 40 N·m.\n11. Monte el piñón nuevo en el eje de salida con su placa retenedora o arandela de seguridad.\n12. Vuelva a montar la rueda trasera.\n13. Pase la cadena nueva sobre el piñón y la corona, y únala con el eslabón de unión.\n14. Si la unión es de clip, instale el clip con la parte cerrada en el sentido de avance de la cadena.\n15. Si la unión es remachada, remache los pasadores con la herramienta y verifique el diámetro del remache.\n16. Apriete el piñón al torque del manual, que en muchos motores pequeños está entre 50 y 60 N·m para la tuerca central o 10 N·m para los tornillos de la placa retenedora.\n17. Ajuste la tensión de la cadena moviendo los tensores la misma distancia en ambos lados, hasta obtener el juego indicado, que suele ser de 20 a 30 milímetros.\n18. Apriete la tuerca del eje trasero al torque del manual, entre 60 y 90 N·m en motos de 125 cc.\n19. Instale la tapa del piñón.\n20. Ajuste el juego libre del freno trasero si es de tambor, porque al mover la rueda cambió la posición de la leva.\n21. Lubrique la cadena nueva y haga una prueba de marcha.\n\nAlgunos detalles marcan la diferencia en la duración del kit. La alineación de la rueda es fundamental: si los tensores no están en la misma posición en ambos lados, la cadena trabaja torcida y se desgasta en pocos miles de kilómetros. La mayoría de basculantes tienen una escala de referencia, pero es útil verificar con una regla o una herramienta láser.\n\nLa tensión se revisa en el punto más tenso de la cadena. Como el desgaste no es perfectamente uniforme, se gira la rueda y se mide el juego en varias posiciones, ajustando según el punto más tenso. Una cadena demasiado tensa daña los rodamientos de la rueda y del eje de salida del motor.\n\nDurante los primeros 500 kilómetros, una cadena nueva se asienta y se estira un poco. Por eso conviene revisar y ajustar la tensión a los 200 y a los 500 kilómetros después del cambio.\n\nUna última recomendación es guardar la información del kit instalado: marca, paso, número de eslabones y dientes de piñón y corona. Con ese registro, el siguiente cambio se hace sin desmontar nada para averiguar las medidas.\n\nPara terminar, recuerde que la vida del kit depende en gran medida del mantenimiento. Con limpieza cada 1.000 kilómetros y lubricación cada 500, un kit estándar puede superar los 18.000 kilómetros, y uno con cadena sellada puede llegar a 30.000 kilómetros.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [
+        "Riffel",
+        "DID",
+        "AKT"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "kit de arrastre",
+        "cadena",
+        "pinon",
+        "corona",
+        "paso a paso",
+        "transmision"
+      ]
+    },
+    "productos_relacionados": [
+      "kit_arrastre_riffel_nkd125",
+      "kit_arrastre_did_pulsar_ns200",
+      "cadena_did_428h_120",
+      "lubricante_cadena_motul_c2"
+    ]
+  },
+  {
+    "clave": "faq_cadena_floja",
+    "titulo": "¿Qué pasa si ando con la cadena floja?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-05-20",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Andar con la cadena floja es peligroso y acelera el desgaste de todo el kit de arrastre.\n\nUna cadena con más juego del indicado golpea el basculante y la guía de cadena, produce tirones al acelerar y soltar el acelerador, y desgasta los dientes del piñón y la corona de forma irregular. En el peor caso, la cadena puede saltar de la corona. Si eso ocurre en marcha, la cadena puede trabarse entre la corona y el basculante y bloquear la rueda trasera, lo que causa una caída. También puede golpear y romper la tapa del piñón o el carter del motor.\n\nEn la mayoría de motos de calle, el juego vertical correcto es de 20 a 30 milímetros, medido en el punto medio del tramo inferior. Las motos de doble propósito suelen pedir más juego, entre 35 y 45 milímetros, por el mayor recorrido de la suspensión.\n\nPara ajustar la tensión, se afloja la tuerca del eje trasero, se mueven los tensores la misma distancia en ambos lados y se aprieta de nuevo el eje. Si los tensores ya no tienen recorrido, el kit está gastado y debe cambiarse.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "cadena",
+        "tension",
+        "seguridad",
+        "kit de arrastre"
+      ]
+    },
+    "productos_relacionados": [
+      "cadena_did_428h_120",
+      "kit_arrastre_riffel_nkd125"
+    ]
+  },
+  {
+    "clave": "guia_lectura_desgaste_llantas",
+    "titulo": "Cómo leer el desgaste de las llantas de la moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-10-12",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La forma en que se desgasta una llanta cuenta la historia de cómo se usa la moto y del estado de varios de sus sistemas. Aprender a leer ese desgaste permite corregir problemas de presión, suspensión o alineación antes de que arruinen una llanta nueva.\n\nEl desgaste normal es parejo en todo el ancho de la banda de rodadura, con algo más de desgaste en el centro en la llanta trasera, porque es la zona que más trabaja en línea recta y al acelerar. Si la llanta se desgasta así y llega al testigo de desgaste después de un kilometraje razonable, todo está en orden.\n\nUn desgaste excesivo en el centro, que deja la llanta trasera con un perfil plano, indica mucho uso en línea recta, aceleraciones fuertes o presión demasiado alta. Una llanta aplanada cambia el comportamiento de la moto: cuesta más inclinarla y, al pasar de la zona plana a la redondeada, la moto cae de forma repentina en la curva.\n\nUn desgaste en los dos bordes, con el centro en mejor estado, indica presión baja. La llanta desinflada se deforma y apoya más los hombros. Además se calienta en exceso, lo que acelera el desgaste y puede dañar la carcasa.\n\nEl desgaste en escalones o dientes de sierra, en el que cada bloque del labrado tiene un borde más gastado que el otro, es común en la llanta delantera. Se produce por la fuerza de frenado y se agrava con presión baja o con una suspensión delantera en mal estado que no controla el rebote.\n\nUn desgaste mayor en un solo lado puede indicar una rueda desalineada, un basculante doblado o un estilo de manejo con más curvas hacia un lado, como ocurre en algunas rutas de montaña. En la llanta trasera, la desalineación suele deberse a tensores de cadena mal ajustados.\n\nLas manchas planas o zonas de desgaste concentrado aparecen después de frenadas con la rueda bloqueada. Una mancha profunda produce vibración y obliga a cambiar la llanta.\n\nLas grietas pequeñas en los costados o en el fondo de los canales indican envejecimiento del caucho por el sol, el ozono o la falta de uso. Aunque el labrado sea suficiente, una llanta con grietas profundas debe cambiarse.\n\nPara revisar el desgaste, se observa la llanta con buena luz, girando la rueda completa. Se mide la profundidad del labrado con un medidor o con la referencia del testigo. La profundidad mínima recomendada es de 1 milímetro, pero en temporada de lluvias conviene cambiarla antes, cuando llega a 2 milímetros.\n\nCorregir la causa es tan importante como cambiar la llanta. Revisar la presión cada semana con las llantas frías y mantener la suspensión y la alineación en buen estado son las mejores formas de alargar la vida de las llantas.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "llantas",
+        "desgaste",
+        "presion",
+        "suspension",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_michelin_city_pro_275_18",
+      "llanta_irc_nr73_90_90_18"
+    ]
+  },
+  {
+    "clave": "tech_sheet_michelin_pilot_street",
+    "titulo": "Technical sheet: Michelin Pilot Street 2 tires",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2025-01-08",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "The Michelin Pilot Street 2 is a tire designed for small and medium displacement street motorcycles used in the city and on short trips. It aims to combine the grip of a sporty tire with the durability that commuters need. The store stocks two sizes, a 100/80-17 front or rear tire and a 140/70-17 rear tire, both in tubeless construction.\n\nThe first size is 100/80-17 with load index 52 and speed rating S. The load index 52 corresponds to 200 kilograms per tire, and the speed rating S corresponds to 180 kilometers per hour. This size is used as a front tire on bikes such as the Yamaha FZ 150, the Suzuki Gixxer 150, the Bajaj Pulsar NS 160 and the Honda CB 190R, and as a rear tire on some lighter models.\n\nThe second size is 140/70-17 with load index 66 and speed rating S. The load index 66 corresponds to 300 kilograms per tire. It is used as a rear tire on bikes such as the Yamaha FZ 150, the Bajaj Pulsar NS 200, the Honda CB 190R and the Suzuki Gixxer 150.\n\nThe size code is read as follows. In 140/70-17, the first number is the section width in millimeters, the second number is the aspect ratio, meaning the sidewall height as a percentage of the width, and the last number is the rim diameter in inches. A 140/70 tire therefore has a sidewall about 98 millimeters tall.\n\nThe tread pattern uses deep, angled grooves that channel water away from the contact patch. This improves grip on wet roads, which is especially useful during the rainy seasons. The rubber compound has been formulated to warm up quickly, so the tire reaches good grip levels within the first few kilometers of a city ride. The profile is rounded, which makes the bike turn in easily and lean smoothly.\n\nThe tire uses a reinforced structure designed to resist impacts from potholes and curbs, a common hazard on urban roads. Because it is tubeless, a small puncture usually causes slow air loss rather than a sudden deflation, and it can be repaired temporarily with a plug kit. A permanent repair should be done from the inside with a mushroom-type patch. Sidewall punctures cannot be repaired.\n\nRecommended cold pressures depend on the motorcycle, but typical values for a 150 to 200 cc bike with a single rider are 28 to 30 PSI at the front and 32 to 33 PSI at the rear. With a passenger, the rear pressure is usually raised to 36 PSI. Always follow the motorcycle manufacturer's recommendation rather than the maximum pressure molded on the sidewall.\n\nInstallation requires a tubeless-compatible rim, a new valve and correct bead seating. The arrow on the sidewall must point in the direction of rotation. After installation, the tire needs about 100 to 150 kilometers of gentle riding to remove the mold release agent from the surface.\n\nService life depends heavily on riding style, load and tire pressure. In typical urban use, a front tire can last 12,000 to 18,000 kilometers and a rear tire 8,000 to 14,000 kilometers. Replace the tire when the tread reaches the wear indicators, marked by the letters TWI on the sidewall, or when cracks, bulges or deep cuts appear.\n\nTo get the best performance and life from these tires, check pressures weekly with the tires cold, keep the suspension in good condition and make sure the rear wheel is properly aligned after every chain adjustment. Tires fitted in pairs of the same model give the most balanced handling.\n\nStore spare tires away from direct sunlight, heat sources and electric motors, which produce ozone. Even unused tires age, so a tire more than five or six years old should be inspected carefully before use.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [
+        "Michelin",
+        "Yamaha",
+        "Suzuki",
+        "Bajaj",
+        "Honda"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "tires",
+        "michelin",
+        "pilot street",
+        "technical sheet",
+        "tubeless",
+        "radial"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_michelin_pilot_street_100_80_17",
+      "llanta_michelin_pilot_street_140_70_17"
+    ]
+  },
+  {
+    "clave": "guia_sistema_carga_regulador",
+    "titulo": "Diagnóstico del sistema de carga de la moto: estator, regulador y batería",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-02-03",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El sistema de carga mantiene la batería cargada y alimenta las luces, el encendido y los demás equipos eléctricos de la moto mientras el motor funciona. Cuando falla, los síntomas suelen confundirse con una batería dañada: la moto no enciende con el botón, las luces se ven débiles o los bombillos se funden con frecuencia. Esta guía explica cómo funciona el sistema y cómo diagnosticarlo con un multímetro.\n\nEl sistema tiene tres componentes principales. El primero es el estator o alternador, un conjunto de bobinas fijas ubicado detrás de la tapa lateral izquierda del motor. Alrededor del estator gira el volante magnético, unido al cigüeñal. El movimiento de los imanes genera corriente alterna en las bobinas. El segundo componente es el regulador rectificador, una pequeña caja con aletas de aluminio, normalmente ubicada bajo el asiento o en el chasis. Convierte la corriente alterna en corriente continua y limita el voltaje para no sobrecargar la batería. El tercer componente es la batería, que almacena energía para el arranque y estabiliza el voltaje del sistema.\n\nPara hacer el diagnóstico se necesita un multímetro digital, preferiblemente con escala de corriente continua, corriente alterna y resistencia. Se recomienda que la batería esté cargada al comenzar, porque una batería muy descargada altera las mediciones.\n\nLa primera prueba es el voltaje de la batería en reposo. Con la moto apagada desde hace al menos una hora, se miden los bornes con el multímetro en escala de corriente continua. Una batería en buen estado y cargada marca entre 12,6 y 13,0 voltios. Si marca 12,4 voltios está a medio cargar, y si marca menos de 12,0 voltios está muy descargada.\n\nLa segunda prueba es el voltaje de carga. Se enciende el motor y se mide de nuevo en los bornes de la batería. En mínimo, el voltaje debe estar ligeramente por encima del valor en reposo. A unas 3.000 revoluciones por minuto debe estar entre 13,5 y 14,5 voltios. Si se mantiene por debajo de 13 voltios, el sistema no está cargando. Si supera 15 voltios, el regulador no está limitando y la batería se sobrecarga, lo que la daña y puede fundir los bombillos.\n\nLa tercera prueba es la salida del estator. Se desconecta el conector entre el estator y el regulador, que suele tener tres cables del mismo color, generalmente amarillos. Con el multímetro en corriente alterna y el motor encendido a unas 3.000 revoluciones, se mide entre cada par de cables amarillos. Los tres valores deben ser parecidos y, en la mayoría de motos pequeñas, superiores a 30 o 40 voltios alternos. Un valor mucho menor en uno de los pares indica una bobina dañada.\n\nLa cuarta prueba es la resistencia de las bobinas del estator. Con el motor apagado y el conector desconectado, se mide la resistencia entre cada par de cables amarillos. Los valores suelen estar entre 0,2 y 1,0 ohmios y deben ser iguales entre sí. Luego se mide entre cada cable amarillo y la masa del motor; aquí no debe haber continuidad. Si hay continuidad, una bobina está en corto contra el núcleo.\n\nCon estas pruebas se puede llegar a un diagnóstico. Si el estator entrega valores correctos pero el voltaje en la batería no sube, el regulador está dañado. Si el estator entrega valores bajos o desiguales, el estator está dañado. Si el voltaje de carga es correcto pero la batería no sostiene la carga y se descarga en pocos días, la batería está vencida o hay un consumo parásito.\n\nPara buscar un consumo parásito, se desconecta el borne negativo de la batería y se conecta el multímetro en serie, en escala de corriente, entre el borne y el cable. Con la moto apagada, el consumo debe ser casi nulo, menor de 1 miliamperio en motos sin reloj ni alarma. Si el consumo es mayor, se van retirando fusibles uno por uno hasta que el consumo desaparece, lo que indica el circuito responsable.\n\nHay causas frecuentes que vale la pena revisar antes de cambiar piezas. Los conectores entre el estator y el regulador se calientan y se queman, sobre todo en motos con luces adicionales. Un conector quemado se reconoce por el plástico deformado o los terminales oscuros, y debe reemplazarse. Las conexiones de masa del regulador y de la batería al chasis también fallan por corrosión.\n\nLos accesorios mal instalados son otra causa común. Farolas auxiliares, sistemas de sonido o luces LED de alta potencia pueden superar la capacidad del estator. Las motos pequeñas generan entre 100 y 200 vatios, y una buena parte ya se usa en el encendido y las luces originales. Antes de instalar un accesorio, conviene calcular su consumo.\n\nVale la pena mencionar los reguladores de tipo MOSFET, que se usan cada vez más como reemplazo. Generan menos calor que los reguladores tradicionales de diodos y tiristores, y mantienen un voltaje más estable. Si el regulador original falla de forma repetida, instalar uno de este tipo, compatible con la moto, puede ser una buena solución. En cualquier caso, el regulador debe montarse en un lugar con buena ventilación y con su superficie de aluminio limpia, porque depende de esas aletas para disipar el calor.\n\nPara terminar, cuando se cambia un regulador o un estator, siempre se debe revisar la batería. Un regulador que sobrecargó la batería durante semanas probablemente la dañó, y una batería en mal estado puede afectar el regulador nuevo. Una batería AGM nueva, como la Yuasa YTX7L-BS o la YTZ5S según el modelo, se instala cargada y se verifica que el voltaje de carga quede en el rango correcto.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [
+        "Yuasa"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "sistema electrico",
+        "sistema de carga",
+        "regulador",
+        "estator",
+        "bateria",
+        "multimetro"
+      ]
+    },
+    "productos_relacionados": [
+      "bateria_yuasa_ytx7l_bs",
+      "bateria_yuasa_ytz5s",
+      "cargador_bateria_osram_batterycharge"
+    ]
+  },
+  {
+    "clave": "faq_filtro_aceite_cada_cuanto",
+    "titulo": "¿Cada cuánto se cambia el filtro de aceite de la moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-05-16",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "En las motos con filtro de aceite de papel, ya sea de cartucho o de rosca, el filtro se cambia en cada cambio de aceite o, como mínimo, cada dos cambios. El manual de cada moto indica el intervalo exacto.\n\nEl filtro retiene las partículas metálicas, el carbón y el polvo que circulan con el aceite. Con el tiempo se satura y empieza a dejar pasar suciedad, o se activa su válvula de alivio y el aceite circula sin filtrar. Poner aceite nuevo con un filtro viejo contamina el aceite limpio en poco tiempo.\n\nMuchas motos de 100 a 125 cc no tienen filtro de papel, sino una malla metálica y un filtro centrífugo. La malla se lava con gasolina o limpiador cada dos o tres cambios de aceite, y el filtro centrífugo se limpia en las revisiones mayores.\n\nLas motos de 150 cc en adelante, como las Pulsar de Bajaj o las Suzuki Gixxer, suelen tener filtro de cartucho. Existen filtros originales y alternativos de marcas como K&N. Al cambiarlo, se revisan los o-rings de la tapa y se aprietan sus tornillos a unos 10 N·m.\n\nEl costo del filtro es bajo comparado con el daño que evita, así que no conviene ahorrar en este punto.",
+    "metadatos": {
+      "categoria": "filtros",
+      "marca": [
+        "K&N",
+        "Bajaj"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "filtro de aceite",
+        "mantenimiento",
+        "intervalo"
+      ]
+    },
+    "productos_relacionados": [
+      "filtro_aceite_kn_kn112",
+      "filtro_aceite_bajaj_pulsar"
+    ]
+  },
+  {
+    "clave": "guia_accesorios_seguridad_casco",
+    "titulo": "Guía para elegir el casco y los elementos de protección del motociclista",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-05-30",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El casco es el elemento de protección más importante para un motociclista. En un accidente, protege la cabeza contra el impacto y la abrasión, y su uso reduce de forma significativa el riesgo de lesiones graves. Sin embargo, no todos los cascos protegen igual, y un casco mal ajustado o viejo pierde buena parte de su capacidad. Esta guía explica cómo elegir y cuidar el casco y los demás elementos de protección.\n\nEl primer criterio es el tipo de casco. El casco integral cubre toda la cabeza y la mandíbula, y es el que ofrece la mayor protección. El casco modular o abatible permite levantar la mentonera, lo que es cómodo para quienes paran con frecuencia, pero su mecanismo debe estar certificado. El casco abierto o tres cuartos deja la cara expuesta y protege menos en un impacto frontal. Para uso diario en ciudad y carretera recomendamos el integral.\n\nEl segundo criterio es la certificación. Un casco debe cumplir una norma técnica reconocida, como las normas que exigen ensayos de impacto, penetración y retención del sistema de cierre. La etiqueta de certificación aparece en la parte trasera o en el interior del casco. Un casco sin certificación puede verse igual a uno certificado, pero no ofrecer protección real.\n\nEl tercer criterio es la talla. El casco debe quedar firme, sin presionar de forma dolorosa. Para probarlo, se cierra la correa y se intenta mover el casco hacia los lados y hacia adelante: la piel de la frente debe moverse con el casco, sin que este gire sobre la cabeza. Un casco grande se puede salir en un accidente.\n\nLa vida útil de un casco es de unos cinco años, porque los materiales de absorción de impacto se degradan con el sudor, el calor y el tiempo. Además, un casco que sufrió un golpe fuerte, incluso una caída al piso desde la moto, debe reemplazarse, aunque no tenga daños visibles.\n\nEl cuidado del casco es sencillo. El visor se limpia con agua tibia y un paño suave, o con un limpiador específico como el Motul M1 Helmet & Visor Clean, nunca con productos a base de amoníaco o alcohol que dañan el antirrayas. El interior se retira y se lava a mano si es removible. El casco se guarda en un lugar seco, sin colgarlo del espejo de la moto, porque el soporte deforma el interior.\n\nLos demás elementos de protección también importan. Los guantes protegen las manos, que son lo primero que apoya el conductor al caer. La chaqueta con protecciones en hombros, codos y espalda reduce las lesiones por impacto y abrasión. Los pantalones resistentes y el calzado que cubra el tobillo completan el equipo. En la noche, los elementos reflectivos hacen al conductor más visible.",
+    "metadatos": {
+      "categoria": "accesorios",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "accesorios",
+        "casco",
+        "seguridad",
+        "guantes",
+        "proteccion",
+        "visor"
+      ]
+    },
+    "productos_relacionados": [
+      "limpiador_casco_motul_m1"
+    ]
+  }
+]

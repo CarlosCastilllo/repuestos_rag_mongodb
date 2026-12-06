@@ -1,6 +1,6 @@
 """Colección: productos
 
-Campos esperados (referencia, aún sin validar):
+Campos esperados (validados con $jsonSchema en init_db):
 - nombre, categoria {_id, nombre}, marca {_id, nombre}, precio, stock
 - especificaciones {}, compatibilidad [{moto_id, marca, modelo, cilindraje}]
 - rating_promedio, total_resenas, imagenes_ids [], documentos_ids []
@@ -42,7 +42,7 @@ REGLAS = {
             "minimum": 0,
             "exclusiveMinimum": True,
         },
-        "stock": {"bsonType": "number", "minimum": 0},
+        "stock": {"bsonType": ["int", "long"], "minimum": 0},
         "especificaciones": {"bsonType": "object"},
         "compatibilidad": {
             "bsonType": "array",

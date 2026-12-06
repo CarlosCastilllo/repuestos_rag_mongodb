@@ -1,6 +1,6 @@
 """Colección: movimientos_inventario
 
-Campos esperados (referencia, aún sin validar):
+Campos esperados (validados con $jsonSchema en init_db):
 - producto_id, tipo (entrada/salida/ajuste), cantidad, proveedor_id, pedido_id, fecha
 """
 
@@ -15,7 +15,7 @@ REGLAS = {
             "bsonType": "string",
             "enum": ["entrada", "salida", "ajuste"],
         },
-        "cantidad": {"bsonType": "number"},
+        "cantidad": {"bsonType": ["int", "long"]},
         "proveedor_id": {"bsonType": "objectId"},
         "pedido_id": {"bsonType": "objectId"},
         "fecha": {"bsonType": "date"},

@@ -1,1 +1,120 @@
-[]
+[
+  {
+    "id": 1,
+    "consulta": "¿Qué documentos hablan sobre el mantenimiento del sistema de frenos?",
+    "tipo": "Búsqueda semántica general",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "Guías y fichas sobre bandas, pastillas y líquido de frenos",
+    "que_pone_a_prueba": "Si la estrategia agrupa bien un tema amplio",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 2,
+    "consulta": "¿Cada cuántos kilómetros se debe cambiar el aceite de una moto de 125 cc?",
+    "tipo": "Dato puntual",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "Una o dos oraciones de la guía de aceites con el intervalo de cambio",
+    "que_pone_a_prueba": "Si un corte parte la frase donde está el dato",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 3,
+    "consulta": "¿Cuál es la diferencia entre aceite mineral, semisintético y sintético?",
+    "tipo": "Concepto y comparación",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "La sección de una guía que explica los tres tipos",
+    "que_pone_a_prueba": "Si la explicación completa queda en un solo fragmento o repartida en varios",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 4,
+    "consulta": "Guías en español sobre aceites publicadas en 2025",
+    "tipo": "Búsqueda híbrida con filtros",
+    "idioma": "es",
+    "filtros": {
+      "idioma": "es",
+      "categoria": "lubricantes",
+      "tipo": "guia",
+      "fecha_desde": "2025-01-01",
+      "fecha_hasta_excluida": "2026-01-01"
+    },
+    "que_esperamos": "Solo guías en español, de la categoría lubricantes y con fecha de 2025",
+    "que_pone_a_prueba": "Que los filtros por metadatos funcionen igual con las tres estrategias",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 5,
+    "consulta": "¿Cómo se cambia una banda de freno paso a paso?",
+    "tipo": "Procedimiento",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "La lista de pasos de una guía de mantenimiento",
+    "que_pone_a_prueba": "Si el procedimiento llega completo o cortado",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 6,
+    "consulta": "¿Qué torque se debe aplicar a los tornillos del motor?",
+    "tipo": "Dato numérico en una tabla",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "La tabla o lista de valores de torque",
+    "que_pone_a_prueba": "Cómo se comportan las estrategias con textos que no tienen oraciones claras",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 7,
+    "consulta": "¿Qué aceite y qué banda de freno necesito para una moto de 125 cc que uso a diario en la ciudad?",
+    "tipo": "Síntesis (RAG complejo)",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "Fragmentos de al menos dos documentos: la guía de aceites y la de frenos",
+    "que_pone_a_prueba": "Cobertura y si la respuesta integra los dos temas",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 8,
+    "consulta": "Mi moto frena mal y suena como chillando, ¿qué puede ser?",
+    "tipo": "Lenguaje coloquial",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "Fragmentos sobre desgaste, vidriado o suciedad de las bandas",
+    "que_pone_a_prueba": "Búsqueda por significado cuando la pregunta no usa términos técnicos",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 9,
+    "consulta": "What is the recommended oil viscosity for a 4-stroke motorcycle in hot weather?",
+    "tipo": "Consulta en inglés",
+    "idioma": "en",
+    "filtros": {
+      "idioma": "en"
+    },
+    "que_esperamos": "Fichas técnicas en inglés",
+    "que_pone_a_prueba": "Funcionamiento con contenido en otro idioma y con el filtro de idioma",
+    "respuesta_esperada": null,
+    "fuentes_relevantes": []
+  },
+  {
+    "id": 10,
+    "consulta": "¿Cuánto cuesta el SOAT de una moto?",
+    "tipo": "Pregunta sin respuesta en la base",
+    "idioma": "es",
+    "filtros": {},
+    "que_esperamos": "Ningún fragmento relevante",
+    "que_pone_a_prueba": "Que el sistema diga que no tiene información suficiente y no invente",
+    "respuesta_esperada": "El sistema debe indicar que no tiene información suficiente para responder.",
+    "fuentes_relevantes": []
+  }
+]

@@ -1,0 +1,519 @@
+[
+  {
+    "clave": "guia_frenos_viaje_carretera",
+    "titulo": "Preparar la moto para un viaje por carretera: frenos, llantas y cadena",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-05-04",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Un viaje por carretera exige a la moto mucho más que el uso diario en la ciudad. Las velocidades son mayores, los recorridos más largos y, en Colombia, casi cualquier ruta interdepartamental incluye descensos de montaña de decenas de kilómetros. Esta guía propone una revisión ordenada antes de salir, empezando por el sistema que más trabaja en las bajadas: los frenos.\n\nEn una bajada larga de montaña, como las que hay entre el altiplano y los valles cálidos, los frenos pueden calentarse hasta temperaturas muy superiores a las del uso urbano. Por eso, antes del viaje se revisa el grosor de las pastillas delanteras y traseras. Si alguna tiene menos de 3 milímetros de material, conviene cambiarla antes de salir, aunque en la ciudad todavía duraría algunas semanas. Unas pastillas delgadas se calientan más rápido y tienen menos margen. En motos con freno trasero de tambor, se revisa el indicador de desgaste de las bandas y el juego libre del pedal.\n\nEl líquido de frenos es el punto crítico en las bajadas. Un líquido con más de dos años tiene agua absorbida y su punto de ebullición es menor. En un descenso largo, el calor de las pastillas pasa a la pinza y al líquido; si el líquido hierve, se forman burbujas de vapor y la manigueta llega al puño sin frenar. Si el último cambio de líquido fue hace más de un año y medio, recomendamos cambiarlo antes del viaje.\n\nTambién se ajusta la técnica de frenado en montaña. En lugar de bajar con el freno apretado de forma continua, se usa el freno de motor, bajando a un cambio en el que la moto no tome velocidad excesiva, y se aplican los frenos en tramos cortos y firmes antes de las curvas. Así el material de fricción y el líquido tienen tiempo de enfriarse. Si la manigueta empieza a sentirse larga, hay que detenerse en un lugar seguro y esperar a que el sistema se enfríe.\n\nAhora el tema cambia a las llantas, el segundo punto de la revisión. A velocidades de carretera, una llanta con presión baja se calienta en exceso y se puede dañar su estructura interna. La presión se ajusta en frío, antes de salir, al valor que indica el manual para viajar con carga o con pasajero, que suele ser 2 o 3 PSI más alto que el valor para un solo ocupante. Se revisa también la profundidad del labrado: para un viaje largo conviene tener al menos 2 milímetros, especialmente en temporada de lluvias. Se buscan cortes, clavos incrustados y grietas en los costados.\n\nEl índice de velocidad de las llantas debe ser adecuado para la velocidad que alcanzará la moto. Una llanta urbana con índice P, por ejemplo, está calificada para 150 kilómetros por hora, suficiente para una moto de 125 cc pero no para motos de mayor cilindrada que viajan a alta velocidad. Si se va a viajar con llantas tubeless, es útil llevar un kit de reparación de tarugos y un inflador pequeño.\n\nEl tercer punto, otro tema distinto, es la transmisión. La cadena trabaja de forma continua durante horas en carretera, y una cadena seca o floja se desgasta y se calienta. Antes de salir se limpia y se lubrica, y se ajusta la tensión al valor del manual. Durante el viaje, la cadena se lubrica cada 400 o 500 kilómetros, idealmente al final de cada jornada, cuando está tibia, para que el lubricante penetre y repose durante la noche. Si el kit está cerca del final de su vida útil, con los tensores casi al tope o con dientes en forma de gancho, conviene cambiarlo antes del viaje.\n\nOtros puntos completan la revisión. El aceite del motor debe estar en su nivel y, si el cambio está próximo, se adelanta antes de salir, porque un viaje largo en clima cálido exige mucho al aceite. Las luces deben funcionar todas, incluyendo la luz alta, el stop con ambos frenos y los direccionales. La batería debe estar en buen estado y con los bornes firmes. Los espejos deben estar ajustados y los tornillos principales apretados.\n\nUn pequeño kit de herramientas para el viaje debe incluir las llaves de los ejes, una llave de bujía, una bujía de repuesto, un juego de destornilladores, cinta aislante, bridas plásticas, fusibles de repuesto, el kit de reparación de llantas y un lubricante de cadena en presentación pequeña.\n\nAntes de un viaje largo también vale la pena revisar el sistema de suspensión. Con pasajero y equipaje, la parte trasera de la moto baja y la dirección se aligera. Si los amortiguadores traseros tienen ajuste de precarga, se sube una o dos posiciones, siempre igual en ambos lados. Se verifica además que las barras delanteras no tengan fugas, porque el aceite que cae sobre el disco delantero en plena bajada es extremadamente peligroso. Por último, se revisa la alineación de las farolas después de cargar la moto, ya que el peso extra levanta el haz de luz y puede encandilar a quienes vienen de frente.\n\nPor último, planee paradas cada dos horas. Las paradas no solo descansan al conductor, también permiten revisar de forma rápida la presión de las llantas, la tensión de la cadena y cualquier fuga. Un viaje bien preparado es un viaje sin sorpresas, y la mayoría de averías en carretera se pueden prevenir con una revisión de media hora antes de salir.",
+    "metadatos": {
+      "categoria": "frenos",
+      "marca": [],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "viaje",
+        "carretera",
+        "frenos",
+        "llantas",
+        "cadena",
+        "revision"
+      ]
+    },
+    "productos_relacionados": [
+      "pastillas_freno_del_pulsar_ns200",
+      "liquido_frenos_bosch_dot4",
+      "llanta_michelin_pilot_street_140_70_17",
+      "lubricante_cadena_motul_c2",
+      "kit_arrastre_did_pulsar_ns200"
+    ]
+  },
+  {
+    "clave": "guide_hot_weather_maintenance",
+    "titulo": "Hot weather motorcycle maintenance: oil, tires and battery",
+    "tipo": "guia",
+    "idioma": "en",
+    "fecha": "2025-06-09",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "Riding in hot weather places extra stress on almost every system of a motorcycle. In the Colombian Caribbean, the eastern plains and the inter-Andean valleys, temperatures above 32 degrees Celsius are common, and an engine stuck in midday traffic can run very hot. This guide covers the three areas that suffer most in hot climates: engine oil, tires and the battery. It starts with oil, the most important.\n\nOn a 4-stroke motorcycle, the engine oil does much more than reduce friction. It carries heat away from the piston, the cylinder walls and the valve train, and in air-cooled engines it is responsible for a large share of the total cooling. When the ambient temperature is high, the oil runs hotter, thins out and oxidizes faster. Three decisions help it cope with the heat: the right viscosity, the right standard and the right change interval.\n\nFor a 4-stroke motorcycle in a hot climate, the recommended viscosity is 20W-50 for air-cooled engines, with 15W-50 as a good alternative. Both keep a thicker film at operating temperature than a 10W-40. Liquid-cooled and modern fuel-injected engines often specify 10W-40, which is acceptable in hot weather if the manual calls for it, preferably as a synthetic oil that holds its viscosity under heat. Products such as Motul 3000 20W-50 or Castrol Power1 4T 20W-50 are typical choices for small commuter bikes, while Motul 5100 10W-40 suits engines that specify a 40 grade.\n\nThe oil must also carry the JASO MA or JASO MA2 rating to protect the wet clutch. Car oils with friction modifiers can make the clutch slip, and hot conditions make slipping worse.\n\nHeat shortens the oil's useful life. For a 125 cc motorcycle in a hot city, change mineral oil every 2,000 kilometers and semi-synthetic oil every 3,000 kilometers; for delivery or taxi use in the heat, reduce these intervals by about 20 to 25 percent. Check the oil level every week, because a low level means less oil to absorb heat. Keep the cooling fins of air-cooled engines clean, since mud on the fins acts as insulation.\n\nThe topic now shifts to tires, which are affected by heat in a different way. Hot asphalt raises tire temperature, and so does underinflation. A tire with low pressure flexes more, generates more internal heat and can suffer structural damage at highway speeds. Always set the pressure with cold tires, in the morning or after the bike has rested in the shade, because a hot tire can read 2 to 4 PSI higher. Do not let air out of a hot tire to reach the cold value; the pressure will be too low once it cools.\n\nSun and heat also age the rubber. Ultraviolet light and ozone dry out the compound and cause small cracks on the sidewalls and in the tread grooves. Parking in the shade whenever possible, and covering the bike when it is parked for long periods, extends tire life. Inspect the tires monthly for cracks, and replace any tire older than five or six years even if the tread is still acceptable.\n\nThe third topic is the battery, which suffers from heat more than from cold. High temperatures accelerate the chemical reactions inside a lead-acid battery, which increases self-discharge and speeds up the corrosion of the internal plates. A battery that lasts four years in a cool city may last only two in a hot region. Sealed AGM batteries, such as the Yuasa YTX7L-BS, tolerate heat better than older flooded designs, but they are not immune.\n\nA few habits protect the battery. Check the charging voltage once or twice a year; it should be between 13.5 and 14.5 volts at about 3,000 rpm. A faulty regulator that overcharges the battery will cook it quickly in hot weather. Keep the terminals clean and tight, and look for any swelling of the battery case, which indicates internal damage. If the bike is parked for several weeks, use a smart maintenance charger rather than letting the battery drain.\n\nFinally, remember the rider. Heat exhaustion reduces concentration and reaction time. Ventilated riding gear, frequent water breaks and avoiding the hottest hours on long trips make riding in hot weather safer for both the rider and the machine. A well-maintained motorcycle with the right oil, correctly inflated tires and a healthy battery will handle hot climates without trouble.",
+    "metadatos": {
+      "categoria": "lubricantes",
+      "marca": [
+        "Motul",
+        "Castrol",
+        "Yuasa"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "hot climate",
+        "oil",
+        "viscosity",
+        "tires",
+        "battery",
+        "maintenance"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_3000_20w50",
+      "aceite_castrol_power1_20w50",
+      "aceite_motul_5100_10w40",
+      "bateria_yuasa_ytx7l_bs",
+      "llanta_michelin_city_pro_275_18"
+    ]
+  },
+  {
+    "clave": "tech_sheet_did_chains",
+    "titulo": "Technical sheet: DID motorcycle drive chains",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2026-01-05",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "DID is one of the largest manufacturers of motorcycle drive chains and supplies original equipment to many motorcycle brands. This technical sheet describes how to read DID chain designations and summarizes the chains and kits stocked by the store: the 428H standard reinforced chain, the 520VX3 X-ring chain, and the DID kits for the Bajaj Pulsar NS 200 and the Yamaha FZ 150.\n\nA roller chain consists of inner links and outer links joined by pins. Each inner link has two plates, two bushings and two rollers. The rollers turn on the bushings and mesh with the sprocket teeth. The chain wears mainly at the contact between pins and bushings; as these surfaces wear, the pitch of the chain increases, which is what riders call chain stretch. A stretched chain no longer fits the sprocket teeth properly and wears them quickly.\n\nDID chain names follow a simple pattern. The first three digits give the chain size, which defines the pitch and the roller width. A 428 chain has a pitch of 12.7 millimeters and is used on most motorcycles from 100 to 150 cc. A 520 chain has a pitch of 15.875 millimeters and a narrower roller width than a 530, and it is common on bikes from 200 to 650 cc. The letters that follow describe the type: H means heavy duty, with thicker plates; V or VX indicates a sealed chain with X-rings; and a number such as 3 indicates the generation of the design.\n\nThe 428H is a non-sealed reinforced chain. Its plates are thicker than a standard 428 chain, which increases tensile strength and fatigue resistance. It is a good choice for 100 to 150 cc commuter and work bikes. It uses a clip-type connecting link, which can be installed with basic tools. The store sells it in 120-link lengths that can be cut to fit. With good maintenance it typically lasts 15,000 to 20,000 kilometers.\n\nThe 520VX3 is an X-ring sealed chain. Between the inner and outer plates of each link there are small rubber seals with an X-shaped cross section. These seals keep the factory grease inside the pin and bushing area and keep dirt and water out. Compared with traditional O-rings, X-rings have two contact points instead of one, which reduces friction and power loss while sealing better. The 520VX3 is suitable for bikes such as the KTM Duke 200, the KTM Duke 390 and the Kawasaki Z400. Its connecting link is a rivet type, which requires a special tool to install correctly. With proper care, a sealed chain can last 25,000 to 40,000 kilometers.\n\nThe DID kits combine a chain with a matching front sprocket and rear sprocket. The kit for the Bajaj Pulsar NS 200 uses a 520 O-ring chain with 112 links, a 14-tooth front sprocket and a 43-tooth rear sprocket. The kit for the Yamaha FZ 150 uses a 428 reinforced chain with 132 links, a 14-tooth front sprocket and a 45-tooth rear sprocket. Both keep the factory gearing.\n\nCorrect installation and adjustment are essential. Follow these points.\n1. Always replace the chain and both sprockets together.\n2. Install clip-type connecting links with the closed end of the clip facing the direction of chain travel.\n3. Rivet-type links must be peened to the diameter specified by DID, measured with a caliper.\n4. Set the slack at the midpoint of the lower run, usually 20 to 30 millimeters on street bikes and more on dual-purpose bikes.\n5. Adjust both chain adjusters by the same amount to keep the rear wheel aligned.\n\nMaintenance differs slightly between the two families. Non-sealed chains depend completely on external lubrication to protect the pins and bushings, so they should be lubricated every 300 to 500 kilometers. Sealed chains have internal grease, but the external lubricant still protects the rollers, the sprocket contact and the seals themselves, so they should be lubricated every 500 to 800 kilometers. Sealed chains must only be cleaned with kerosene or chain cleaners that are safe for rubber seals; gasoline, aggressive solvents, wire brushes and pressure washers can damage the seals and shorten chain life dramatically.\n\nInspection is straightforward. Check for stiff links, rusted pins, damaged or missing seals, and cracked plates. Measure wear by pulling the chain away from the rear sprocket at the 3 o'clock position; if more than half a tooth is exposed, the chain is worn. For a more precise check, measure the length of a group of links under tension and compare it with DID's wear limit for that chain size.\n\nStorage and handling also matter. New chains are coated with a protective grease and should not be degreased before installation, because that grease protects the rollers during the first kilometers. Chains should be stored in their box, away from humidity. When cutting a chain to length, always count the links twice and remember that the final count must include the connecting link. A chain that is one link too long can leave the adjusters near the end of their travel from the start, while a chain that is too short simply cannot be installed. Finally, after the first 500 kilometers, recheck the slack, because new chains settle slightly as the components wear in together.\n\nFinally, a word on chain selection. Fitting a heavier chain than the original does not cause problems as long as the size is the same, and a reinforced or sealed chain is often a sensible upgrade for riders who carry heavy loads or ride long distances. Fitting a chain of a different size, however, requires changing both sprockets and is not recommended without professional advice.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [
+        "DID",
+        "KTM",
+        "Kawasaki"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "chain",
+        "did",
+        "technical sheet",
+        "428",
+        "520",
+        "x-ring",
+        "o-ring"
+      ]
+    },
+    "productos_relacionados": [
+      "cadena_did_428h_120",
+      "cadena_did_520vx3_120",
+      "kit_arrastre_did_pulsar_ns200",
+      "kit_arrastre_did_fz150"
+    ]
+  },
+  {
+    "clave": "guia_embrague_patina",
+    "titulo": "Embrague que patina: causas, diagnóstico y reparación",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-06-10",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Un embrague que patina es una falla que empieza de forma discreta y empeora con rapidez. El conductor nota que, al acelerar en un cambio alto o al subir una pendiente, el motor sube de revoluciones pero la moto no gana velocidad en la misma proporción. Al principio solo pasa con mucha carga; después ocurre incluso en terreno plano. Esta guía explica las causas posibles, cómo diagnosticarlas en orden de la más sencilla a la más compleja, y cómo se hace la reparación en un embrague multidisco en baño de aceite, que es el que usan casi todas las motos de cambios.\n\nPrimero vale la pena entender cómo funciona el embrague. Está formado por un paquete de discos de fricción y discos de acero intercalados dentro de una campana. Los discos de fricción giran con la campana, que está conectada al cigüeñal, y los discos de acero giran con el cubo, que está conectado a la caja de cambios. Unos resortes aprietan el paquete y hacen que todo gire unido. Cuando el conductor aprieta la manigueta, la guaya acciona un mecanismo que vence la fuerza de los resortes y separa los discos. El embrague patina cuando la fuerza de apriete no es suficiente para transmitir el torque del motor, o cuando la fricción entre los discos disminuye.\n\nLa primera causa, y la más sencilla de corregir, es la falta de juego libre en la guaya. Si la guaya está muy tensa, el mecanismo de desembrague queda parcialmente accionado aunque el conductor no apriete la manigueta. El paquete de discos no recibe toda la fuerza de los resortes y patina. Esto ocurre a menudo después de ajustar la guaya en exceso o cuando la funda de la guaya se desplaza. La solución es ajustar el juego libre a un valor entre 10 y 20 milímetros en la punta de la manigueta, y verificar que la guaya se deslice sin trabarse.\n\nLa segunda causa es el aceite. El embrague de una moto trabaja sumergido en el mismo aceite del motor, y el aceite influye directamente en la fricción entre los discos. Un aceite de carro con modificadores de fricción, un aceite para scooter con norma JASO MB o algunos aditivos que se venden para reducir la fricción del motor disminuyen el agarre del embrague y lo hacen patinar. Un aceite muy degradado también puede afectar el comportamiento. La solución es cambiar el aceite por uno para moto de 4 tiempos con norma JASO MA o MA2. En algunos casos, el patinamiento desaparece después de uno o dos cambios de aceite correctos.\n\nLa tercera causa es el desgaste de los discos de fricción. Con el uso, el material de fricción se gasta y el paquete pierde espesor, de modo que los resortes, al extenderse, aprietan con menos fuerza. Los discos también pueden vidriarse o quemarse si el embrague se ha dejado patinar mucho tiempo, por ejemplo al arrancar en pendiente con carga o al jugar con la manigueta en el tráfico. Para confirmar el desgaste hay que abrir la tapa del embrague y medir el espesor de cada disco con un calibrador. En una moto como la Honda CB 125F, el espesor nuevo es de 2,9 milímetros y el límite de servicio es de 2,6 milímetros.\n\nLa cuarta causa son los resortes del embrague vencidos. Con el calor y los ciclos de trabajo, los resortes pierden longitud y fuerza. Se mide su longitud libre con un calibrador y se compara con el límite del manual. Si están por debajo, se reemplazan todos juntos.\n\nLa quinta causa son los discos de acero deformados. Un disco de acero alabeado no hace contacto completo con los discos de fricción. Se revisa apoyándolo sobre una superficie plana y midiendo la separación con galgas; el alabeo máximo típico es de 0,2 milímetros.\n\nEl diagnóstico debe seguir este orden: primero el juego de la guaya, después el aceite, y solo si el problema persiste, la apertura del embrague. Así se evita desarmar el motor por un problema que se resolvía con un ajuste.\n\nLa reparación del embrague se hace en estos pasos generales.\n1. Drene el aceite del motor o incline la moto para que no salga al abrir la tapa.\n2. Retire el pedal de freno o el estribo si estorban, y desmonte la tapa del embrague.\n3. Afloje en secuencia cruzada los tornillos de los resortes y retire el plato de presión y los resortes.\n4. Saque el paquete de discos manteniendo el orden.\n5. Mida el espesor de los discos de fricción, el alabeo de los discos de acero y la longitud de los resortes.\n6. Revise las ranuras de la campana y del cubo; si tienen muescas profundas, los discos se traban y el embrague no funciona de forma suave.\n7. Sumerja los discos nuevos en aceite de motor limpio durante al menos diez minutos.\n8. Instale el paquete en el orden correcto, intercalando discos de fricción y de acero.\n9. Coloque el plato de presión, los resortes y sus tornillos, y apriételos en secuencia cruzada al torque del manual, normalmente entre 10 y 12 N·m.\n10. Instale la tapa con un empaque nuevo, llene con aceite JASO MA2 y ajuste el juego de la guaya.\n\nDespués de la reparación, se hace una prueba de marcha. El embrague debe agarrar en la mitad del recorrido de la manigueta, la moto debe acelerar de forma proporcional en todos los cambios y no debe haber olor a quemado.\n\nEl ajuste de la guaya y el cambio de discos siguen el mismo principio en motos de otras marcas, como la AKT NKD 125, cuya guaya original se ajusta en la manigueta y en el extremo inferior junto al motor.\n\nPara prevenir el problema, se recomienda no mantener la manigueta a medio recorrido durante mucho tiempo, arrancar en primera y no en segunda, evitar las arrancadas bruscas con carga y usar siempre aceite con la norma correcta. Con estos cuidados, un embrague puede durar más de 30.000 kilómetros en una moto urbana.",
+    "metadatos": {
+      "categoria": "transmision",
+      "marca": [
+        "Honda",
+        "AKT"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "embrague",
+        "patina",
+        "discos",
+        "resortes",
+        "aceite",
+        "jaso",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "discos_embrague_honda_cb125f",
+      "guaya_embrague_akt_nkd125",
+      "aceite_motul_5100_10w40"
+    ]
+  },
+  {
+    "clave": "tech_sheet_irc_nr73",
+    "titulo": "Technical sheet: IRC NR73 90/90-18 rear tire",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2024-08-28",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "The IRC NR73 is a street tire designed for small commuter motorcycles. The store stocks it in the 90/90-18 size as a rear tire in tubeless construction. IRC is a Japanese manufacturer that supplies original equipment tires to several motorcycle brands.\n\nThe size code 90/90-18 means a section width of 90 millimeters, a sidewall height equal to 90 percent of the width, about 81 millimeters, and an 18 inch rim. This size is used as a rear tire on many 125 cc motorcycles with alloy wheels, including the Yamaha YBR 125, the Honda CB 125F, the AKT CR4 125 and the Victory MRX 125.\n\nThe NR73 has a bias-ply construction and a tread pattern with angled grooves that drain water from the contact patch. The rubber compound is designed for long life in daily commuting rather than maximum grip, which makes it a cost-effective choice for riders who cover long distances.\n\nRecommended cold pressures on a typical 125 cc motorcycle are 29 to 33 PSI with a single rider and up to 36 PSI with a passenger or cargo. Always follow the motorcycle manufacturer's values. Check pressure weekly with cold tires, because tubeless tires lose air slowly and a puncture may go unnoticed.\n\nInstallation requires a tubeless-compatible rim and a new tubeless valve. The direction arrow on the sidewall must match the wheel's direction of rotation. If the tire is fitted on a spoked wheel, it must be used with an inner tube of the correct size.\n\nTypical service life in urban use is 12,000 to 18,000 kilometers, depending on load, riding style and road conditions. Replace the tire when the tread reaches the wear indicators, or earlier if cracks, bulges or deep cuts appear. Small tread punctures can be repaired with a plug as a temporary fix and with an internal patch as a permanent repair.\n\nRiders who switch from an inner-tube tire to a tubeless tire on compatible alloy wheels gain an important safety advantage: a punctured tubeless tire usually loses air slowly, giving the rider time to stop safely. For spoked wheels, the matching inner tube is the IRC 2.75/3.00-18 tube stocked by the store.\n\nTo maximize life, keep the rear wheel aligned after every chain adjustment, avoid locking the rear brake and maintain correct pressure. A tire that wears quickly in the center usually indicates high pressure or heavy loads, while worn edges indicate low pressure.",
+    "metadatos": {
+      "categoria": "llantas",
+      "marca": [
+        "IRC",
+        "Yamaha",
+        "Honda",
+        "AKT",
+        "Victory"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "tires",
+        "irc",
+        "nr73",
+        "technical sheet",
+        "tubeless",
+        "90/90-18"
+      ]
+    },
+    "productos_relacionados": [
+      "llanta_irc_nr73_90_90_18",
+      "neumatico_irc_275_300_18"
+    ]
+  },
+  {
+    "clave": "guia_rodaje_moto_nueva",
+    "titulo": "Rodaje de una moto nueva: los primeros 1.000 kilómetros",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2026-03-11",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El rodaje es el periodo inicial en el que las piezas móviles de una moto nueva se asientan entre sí. Aunque los motores modernos se fabrican con tolerancias muy precisas, las superficies de los anillos y el cilindro, de los engranajes de la caja y de los rodamientos todavía tienen pequeñas irregularidades que se pulen con el uso. La forma en que se conduzca la moto durante los primeros 1.000 kilómetros influye en su consumo de aceite, en su potencia y en su vida útil. Esta guía explica qué hacer durante ese periodo, empezando por el motor.\n\nLa regla más conocida del rodaje es no llevar el motor a altas revoluciones. Durante los primeros 500 kilómetros, la mayoría de fabricantes recomiendan no superar la mitad o dos tercios de las revoluciones máximas. En una moto de 125 cc, cuyo límite está alrededor de 9.000 revoluciones por minuto, eso significa mantenerse por debajo de 5.000 a 6.000. Entre los 500 y los 1.000 kilómetros se puede subir de forma gradual. Sin embargo, el consejo más importante no es solo limitar las revoluciones, sino variarlas. Mantener el motor a una velocidad constante durante mucho tiempo, como en una autopista, es menos favorable que alternar aceleraciones moderadas y desaceleraciones, porque la variación de presión ayuda a que los anillos se asienten contra el cilindro.\n\nTambién se debe evitar forzar el motor en cambios altos a bajas revoluciones, lo que se conoce como ahogar el motor. Subir una pendiente en quinta a 3.000 revoluciones genera mucha carga sobre el pistón y los rodamientos. Es mejor bajar un cambio y mantener el motor en un rango medio.\n\nEl primer cambio de aceite es el punto más importante del rodaje. Durante el asentamiento se desprenden partículas metálicas muy finas que quedan suspendidas en el aceite. Por eso los fabricantes recomiendan un primer cambio de aceite temprano, normalmente a los 500 o a los 1.000 kilómetros, según la marca. En motos como la Yamaha YBR 125, la Honda CB 125F o la Bajaj Pulsar, este primer cambio forma parte del primer mantenimiento de garantía. Si la moto tiene filtro de cartucho, se cambia también. Se usa el aceite indicado en el manual, normalmente un 10W-40 o 20W-50 con norma JASO MA2; no es necesario un aceite especial para rodaje.\n\nAl hacer el primer cambio conviene observar el aceite viejo. Es normal que tenga un leve brillo metálico por las partículas finas del asentamiento. Lo que no es normal son trozos de metal visibles o virutas, que indican un defecto y deben informarse al concesionario.\n\nPasamos ahora a los frenos, que también necesitan asentamiento. Las pastillas y las bandas nuevas tienen una superficie que todavía no se ha adaptado al disco o al tambor, por lo que frenan menos durante los primeros 200 kilómetros. Se recomienda frenar de manera progresiva, anticipar las detenciones y evitar frenadas de emergencia mientras sea posible.\n\nLas llantas nuevas son otro punto delicado. Salen de fábrica con una capa de desmoldante que las hace resbaladizas. Durante los primeros 100 a 150 kilómetros se debe evitar inclinar mucho la moto en las curvas y acelerar con fuerza al salir de ellas, sobre todo en piso mojado.\n\nLa transmisión secundaria también se asienta. Una cadena nueva se estira un poco durante los primeros cientos de kilómetros, así que se revisa la tensión a los 300 y a los 500 kilómetros. Además, se lubrica cada 500 kilómetros desde el inicio, aunque la cadena se vea limpia.\n\nEl embrague y la caja de cambios mejoran su suavidad durante el rodaje. Es normal que los cambios se sientan algo duros al principio. Se recomienda accionar la palanca con firmeza, sin golpes, y no mantener el embrague a medio recorrido durante mucho tiempo.\n\nDurante el periodo de rodaje también hay que estar atento a señales anormales. Un ruido metálico persistente, una fuga de aceite, un consumo de aceite visible o una luz de advertencia encendida en el tablero deben revisarse en el concesionario. Muchos defectos de fábrica se manifiestan en los primeros kilómetros y están cubiertos por la garantía.\n\nEl primer mantenimiento, que coincide con el final del rodaje, incluye normalmente el cambio de aceite y filtro, la revisión y el ajuste de la holgura de válvulas, el ajuste de la cadena, del embrague y de los frenos, y la verificación del apriete de los tornillos principales, ya que algunas uniones se asientan con las vibraciones. Llevar la moto a tiempo a esta revisión es importante tanto para el motor como para conservar la garantía.\n\nUn tema que genera dudas es si se debe usar la moto para viajes largos durante el rodaje. Se puede, siempre que se varíe la velocidad, se eviten las revoluciones altas sostenidas y se hagan paradas frecuentes. Una buena práctica en carretera es cambiar de marcha cada cierto tiempo, alternar tramos a distintas velocidades dentro del límite recomendado y no llevar la moto cargada al máximo con pasajero y equipaje durante los primeros 500 kilómetros. También conviene revisar el nivel de aceite cada día, porque algunos motores nuevos consumen un poco más mientras los anillos se asientan.\n\nPara no olvidar nada, es útil anotar en el manual o en el celular el kilometraje de entrega de la moto y el kilometraje en que corresponde el primer mantenimiento.\n\nDespués de los 1.000 kilómetros, la moto puede usarse de forma normal en todo su rango de revoluciones. Un rodaje cuidadoso se refleja durante años en un motor que consume poco aceite, que mantiene su compresión y que funciona con suavidad.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [
+        "Yamaha",
+        "Honda",
+        "Bajaj"
+      ],
+      "autor": "Laura Montoya, técnica de servicio",
+      "etiquetas": [
+        "rodaje",
+        "moto nueva",
+        "motor",
+        "aceite",
+        "primer mantenimiento"
+      ]
+    },
+    "productos_relacionados": [
+      "aceite_motul_5100_10w40",
+      "aceite_motul_3000_20w50",
+      "filtro_aceite_bajaj_pulsar",
+      "lubricante_cadena_motul_c2"
+    ]
+  },
+  {
+    "clave": "faq_motor_no_enciende",
+    "titulo": "¿Por qué mi moto no enciende?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-04-02",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Para que un motor encienda necesita tres cosas al mismo tiempo: chispa, combustible y compresión. Cuando la moto no enciende, conviene revisar en ese orden, empezando por lo más sencillo.\n\nPrimero, revise lo básico. Verifique que el interruptor de apagado del manubrio esté en la posición de marcha, que la moto esté en neutro o con el embrague apretado, que el soporte lateral esté recogido en las motos que tienen sensor y que haya gasolina en el tanque. Parece obvio, pero estas son causas muy frecuentes.\n\nSi el motor de arranque no gira o gira despacio, el problema suele estar en la batería. Una batería descargada o vencida no tiene fuerza para mover el motor. También puede haber un borne flojo o sulfatado, un fusible quemado o un relé de arranque dañado. Pruebe con el pedal de arranque si la moto lo tiene.\n\nSi el motor gira con normalidad pero no enciende, revise la chispa. Retire la bujía, conéctela al capuchón, apóyela contra el motor y accione el arranque. Debe verse una chispa azul y fuerte. Si no hay chispa o es débil y anaranjada, cambie la bujía. Si con una bujía nueva tampoco hay chispa, el problema está en el capuchón, la bobina, el sensor o la unidad de encendido.\n\nSi hay chispa, revise el combustible. En motos de carburador, verifique que el grifo esté abierto y que llegue gasolina a la cuba. Si la moto estuvo parada mucho tiempo, la gasolina vieja puede haber tapado los surtidores. En motos de inyección, escuche si la bomba de combustible se activa unos segundos al poner la llave.\n\nSi hay chispa y combustible, puede ser un problema de compresión o un motor ahogado. Si la bujía sale mojada de gasolina, el motor está ahogado: abra el acelerador por completo y dé arranque varias veces sin choque para expulsar el exceso.\n\nPor último, hay causas propias de cada tipo de moto. En motos con inmovilizador o alarma, una llave no reconocida o una alarma activada bloquea el encendido. En motos de inyección, una falla de un sensor puede encender la luz de diagnóstico del tablero e impedir el arranque. Y en motos que estuvieron paradas varios meses, la gasolina vieja y la batería descargada suelen presentarse juntas, así que conviene revisar ambas antes de buscar fallas más complejas.\n\nSi después de estas pruebas la moto sigue sin encender, lo mejor es llevarla al taller.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "arranque",
+        "no enciende",
+        "bateria",
+        "bujia",
+        "combustible",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "bateria_yuasa_ytz5s",
+      "bujia_ngk_d8ea",
+      "bujia_ngk_cr7hsa"
+    ]
+  },
+  {
+    "clave": "ficha_bateria_yuasa_ytz5s",
+    "titulo": "Ficha técnica: batería Yuasa YTZ5S",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2023-11-15",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La Yuasa YTZ5S es una batería compacta de 12 voltios y 3,5 amperios hora con tecnología AGM. Está diseñada para motos pequeñas con arranque eléctrico, en las que el espacio para la batería es reducido.\n\nLos datos técnicos son los siguientes. El voltaje nominal es de 12 voltios. La capacidad es de 3,5 amperios hora a una descarga de diez horas. La corriente de arranque en frío es de 65 amperios. Las dimensiones son 113 milímetros de largo, 70 de ancho y 85 de alto, y el peso es de aproximadamente 1,3 kilogramos. Es una batería sellada, libre de mantenimiento, que no requiere agregar agua.\n\nEs el reemplazo directo en motos como la Honda Wave 110S, la Yamaha Crypton, la AKT Dynamic Pro 125 y la Honda CB 125F. Antes de comprar, conviene verificar la posición de los bornes, porque una batería con los bornes invertidos puede no alcanzar los cables.\n\nLa tecnología AGM mantiene el electrolito absorbido en separadores de fibra de vidrio. Gracias a esto, la batería no derrama líquido aunque se incline, resiste mejor las vibraciones y tiene una autodescarga menor que las baterías convencionales de plomo y ácido con tapones.\n\nUna batería cargada marca entre 12,8 y 13,0 voltios en reposo. Si marca 12,4 voltios está a medio cargar y debe recargarse. Por debajo de 12 voltios, la batería está muy descargada y puede sulfatarse si permanece así varios días.\n\nPara cargarla se usa un cargador inteligente para baterías de moto, con una corriente de unos 0,35 amperios, que es el diez por ciento de su capacidad. No se deben usar cargadores rápidos de carro, porque pueden sobrecalentar y dañar una batería pequeña.\n\nEn la moto, el sistema de carga debe entregar entre 13,5 y 14,5 voltios con el motor a unas 3.000 revoluciones por minuto. Un voltaje mayor indica que el regulador está dañado y sobrecargará la batería.\n\nLa vida útil típica es de dos a tres años. Para alargarla, se recomienda mantener los bornes limpios y apretados, no dejar la moto parada más de un mes sin un cargador de mantenimiento y revisar que no haya accesorios que consuman corriente con la moto apagada.\n\nAl instalarla, se conecta primero el borne positivo y luego el negativo, y al retirarla se hace en orden inverso. Conviene aplicar una capa delgada de vaselina en los bornes para retardar la corrosión y verificar que los tornillos de los bornes queden firmes.",
+    "metadatos": {
+      "categoria": "electrico",
+      "marca": [
+        "Yuasa",
+        "Honda",
+        "Yamaha",
+        "AKT"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "bateria",
+        "yuasa",
+        "ytz5s",
+        "agm",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "bateria_yuasa_ytz5s",
+      "cargador_bateria_osram_batterycharge"
+    ]
+  },
+  {
+    "clave": "tech_sheet_osram_night_breaker",
+    "titulo": "Technical sheet: Osram Night Breaker H4 headlight bulb",
+    "tipo": "ficha_tecnica",
+    "idioma": "en",
+    "fecha": "2025-02-12",
+    "fuente": "Content written for academic purposes",
+    "contenido_texto": "The Osram Night Breaker H4 is a high-performance halogen headlight bulb. It is designed to project more light further down the road than a standard H4 bulb, while keeping the same base, the same power rating and the same beam pattern. It is a direct replacement for the original bulb in headlights designed for H4.\n\nThe main specifications are as follows. The voltage is 12 volts. The power is 60 watts for high beam and 55 watts for low beam. The base is P43t, the standard H4 base. Osram rates the light output as up to 150 percent more brightness on the road compared with the minimum legal standard for H4 bulbs, measured at a specific distance in front of the vehicle. The light is slightly whiter than a standard halogen bulb.\n\nThis bulb fits motorcycles that use an H4 headlight, such as the Bajaj Pulsar 180, the Bajaj Pulsar NS 200 and the TVS Apache RTR 160. Smaller commuter bikes often use the HS1 bulb, which has a different power rating and should not be replaced with an H4.\n\nThe main advantage over an LED conversion is that a halogen bulb keeps the filament position for which the headlight reflector was designed. The beam cut-off stays sharp, the light reaches further and oncoming drivers are not dazzled. This makes the Night Breaker a safe way to improve night visibility without modifying the headlight.\n\nThe trade-off is service life. High-output halogen bulbs run their filaments hotter to produce more light, so they typically last fewer hours than standard bulbs. Riders who use the high beam often should expect to replace the bulb more frequently.\n\nInstallation is simple. Turn off the ignition, disconnect the connector, remove the rubber cover and the retaining spring, and replace the bulb. Never touch the glass with bare fingers, because skin oils create hot spots that can shorten bulb life. If the glass is touched, clean it with alcohol. After installation, check the beam height against a wall and adjust it if necessary.\n\nOn motorcycles where the headlight runs on alternating current directly from the stator, brightness varies with engine speed. In that case, a brighter bulb will still dim at idle, and the improvement will be most noticeable while riding.\n\nIf bulbs fail frequently, check the charging system voltage. A regulator that delivers more than 14.5 volts will shorten the life of any halogen bulb. Excessive vibration from a loose headlight mount can also break filaments.",
+    "metadatos": {
+      "categoria": "iluminacion",
+      "marca": [
+        "Osram",
+        "Bajaj",
+        "TVS"
+      ],
+      "autor": "Tech team",
+      "etiquetas": [
+        "headlight",
+        "bulb",
+        "h4",
+        "osram",
+        "night breaker",
+        "technical sheet"
+      ]
+    },
+    "productos_relacionados": [
+      "bombillo_osram_h4_night_breaker",
+      "bombillo_osram_hs1"
+    ]
+  },
+  {
+    "clave": "faq_direccionales_parpadean",
+    "titulo": "¿Por qué los direccionales de mi moto parpadean muy rápido?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-05-28",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Cuando los direccionales parpadean más rápido de lo normal, casi siempre uno de los bombillos de ese lado está fundido o desconectado, o se instalaron direccionales LED sin cambiar el relé intermitente.\n\nEl relé intermitente original de muchas motos funciona según la corriente que consumen los bombillos. Si uno se funde, la corriente baja y el relé parpadea más rápido. Es una advertencia para el conductor. Revise los dos bombillos del lado afectado, el delantero y el trasero, y cambie el que esté fundido.\n\nSi se instalaron direccionales LED, el consumo es tan bajo que el relé original no funciona bien: parpadea muy rápido o queda fijo. La solución recomendada es instalar un relé electrónico compatible con LED.\n\nSi los bombillos están bien, revise los conectores y la masa del direccional, que con la humedad se sulfatan. Si ningún lado parpadea, el problema suele estar en el relé o en el fusible.",
+    "metadatos": {
+      "categoria": "iluminacion",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "iluminacion",
+        "direccionales",
+        "relé",
+        "led",
+        "fallas"
+      ]
+    },
+    "productos_relacionados": [
+      "bombillo_osram_led_t10"
+    ]
+  },
+  {
+    "clave": "faq_guantes_chaqueta",
+    "titulo": "¿Vale la pena usar guantes y chaqueta de protección en la ciudad?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-10-22",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Sí. La mayoría de caídas en moto ocurren en la ciudad, a velocidades moderadas, y aun así pueden causar lesiones importantes en las manos, los codos, los hombros y la espalda.\n\nAl caer, el reflejo natural es poner las manos. Unos guantes con refuerzo en la palma y protección en los nudillos evitan raspaduras profundas y fracturas leves. Además, mejoran el agarre del manubrio y protegen del sol, del frío y de las piedras que levantan otros vehículos.\n\nUna chaqueta con protecciones en hombros, codos y espalda reduce el impacto y la abrasión contra el asfalto. Hoy existen chaquetas ventiladas, con malla, pensadas para clima cálido, de modo que el calor no es una excusa válida. Muchas incluyen elementos reflectivos que mejoran la visibilidad de noche.\n\nEl calzado también cuenta: unas botas o tenis que cubran el tobillo protegen mejor que unas sandalias.\n\nRecomendamos elegir prendas con protecciones certificadas, que queden ajustadas al cuerpo y que no limiten el movimiento.",
+    "metadatos": {
+      "categoria": "accesorios",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "accesorios",
+        "guantes",
+        "chaqueta",
+        "proteccion",
+        "seguridad"
+      ]
+    },
+    "productos_relacionados": []
+  },
+  {
+    "clave": "ficha_cargador_osram",
+    "titulo": "Ficha técnica: cargador de batería Osram BATTERYcharge",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2026-06-24",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El Osram BATTERYcharge es un cargador inteligente para baterías de 6 y 12 voltios. Está pensado para cargar y mantener baterías de moto, incluyendo las de tecnología AGM como las Yuasa YTX7L-BS y YTZ5S, y las baterías convencionales de plomo y ácido.\n\nLos datos técnicos principales son los siguientes. Funciona con baterías de 6 y 12 voltios. Entrega una corriente de carga de 1 amperio, adecuada para baterías de moto de baja y mediana capacidad. Tiene un modo de mantenimiento que vigila el voltaje y aplica carga solo cuando hace falta. Incluye protección contra polaridad invertida, cortocircuito y sobrecalentamiento. Trae pinzas de conexión y, en algunas versiones, terminales con ojal para dejarlos instalados en la moto.\n\nLa diferencia con un cargador convencional está en su control electrónico. Un cargador sencillo entrega una corriente fija hasta que se desconecta, lo que puede sobrecargar y dañar una batería pequeña si se olvida conectado. El cargador inteligente carga por etapas: primero analiza el estado de la batería, luego carga con corriente constante, después reduce la corriente a medida que el voltaje sube y, al final, pasa a un modo de flotación que mantiene la batería al cien por ciento sin sobrecargarla.\n\nEs especialmente útil en tres situaciones: cuando la moto pasa varias semanas sin usarse, cuando la moto solo hace recorridos muy cortos que no alcanzan a recargar la batería, y cuando la batería se descargó por un olvido, como dejar una luz encendida.\n\nEl procedimiento de uso es el siguiente. Primero se conecta la pinza roja al borne positivo y la negra al borne negativo, o a un punto de masa del chasis. Luego se conecta el cargador a la corriente y se selecciona el modo según el tipo y el voltaje de la batería. El cargador indica con luces el estado de carga. Al terminar, se desconecta primero de la corriente y después se retiran las pinzas.\n\nComo referencia, una batería de moto de 6 amperios hora muy descargada tarda entre seis y ocho horas en cargarse por completo a 1 amperio.\n\nAntes de conectar el cargador conviene revisar la batería. Si su carcasa está hinchada, tiene fugas o huele a azufre, no se debe cargar, porque está dañada y puede ser peligrosa.\n\nCon el uso regular de un cargador de mantenimiento, una batería de moto puede durar uno o dos años más que una batería que se descarga y se recarga de forma repetida.",
+    "metadatos": {
+      "categoria": "accesorios",
+      "marca": [
+        "Osram",
+        "Yuasa"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "accesorios",
+        "cargador",
+        "bateria",
+        "mantenimiento",
+        "osram",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "cargador_bateria_osram_batterycharge",
+      "bateria_yuasa_ytx7l_bs",
+      "bateria_yuasa_ytz5s"
+    ]
+  },
+  {
+    "clave": "guia_lavado_moto",
+    "titulo": "Cómo lavar la moto sin dañarla y qué revisar mientras se lava",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2023-12-27",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Lavar la moto no es solo una cuestión de apariencia. La suciedad acumulada retiene humedad, favorece la corrosión de las piezas metálicas, oculta fugas y desgastes, y en algunos casos afecta el funcionamiento de los frenos y de la transmisión. Sin embargo, un lavado mal hecho también puede causar daños: agua en conectores eléctricos, rodamientos sin grasa, frenos contaminados y una cadena oxidada. Esta guía explica cómo lavar la moto de forma correcta y cómo aprovechar el lavado para revisarla.\n\nEl primer punto es el momento del lavado. La moto se lava con el motor frío. El agua fría sobre un motor, un escape o unos discos de freno calientes puede causar deformaciones y manchas, y es incómoda y peligrosa para quien lava. Lo ideal es esperar al menos media hora después de usarla, y lavarla a la sombra para que el jabón no se seque sobre la pintura.\n\nEl segundo punto son los productos. Se usa agua, un champú neutro para vehículos, esponjas o guantes de microfibra y cepillos suaves para las zonas difíciles. No se recomienda usar detergente de loza ni jabón en polvo, porque resecan los plásticos y el caucho. Tampoco se debe usar ACPM o gasolina para quitar la grasa del motor, porque dañan las mangueras y los empaques. Para la grasa existen desengrasantes específicos que se enjuagan con agua.\n\nEl tercer punto es la presión del agua. Las hidrolavadoras son cómodas, pero su chorro a alta presión introduce agua donde no debe llegar: rodamientos de rueda y de dirección, conectores eléctricos, el interruptor del manubrio, el tablero, la caja de aire y los retenedores de la cadena. Si se usa hidrolavadora, se mantiene a una distancia de al menos 50 centímetros y nunca se dirige a esas zonas. La alternativa más segura es una manguera con presión normal.\n\nEl procedimiento recomendado es el siguiente.\n1. Cubra la salida del escape y la entrada de la caja de aire si está expuesta.\n2. Moje toda la moto con agua para ablandar el barro.\n3. Aplique el desengrasante en el motor, el basculante y las zonas con grasa, y déjelo actuar unos minutos.\n4. Lave de arriba hacia abajo con el champú, empezando por el tanque y los plásticos y terminando en las ruedas y el motor.\n5. Use un cepillo suave para los rines y la zona de la cadena.\n6. Enjuague con abundante agua a baja presión.\n7. Seque con microfibra, y retire el agua de los conectores y los mandos con aire o con un paño.\n8. Retire las protecciones del escape y de la admisión.\n\nAhora pasamos a los frenos, que necesitan un cuidado especial durante el lavado. Los discos no deben recibir cera, abrillantadores ni siliconas para plásticos, porque estos productos contaminan las pastillas y reducen el frenado. Si alguno de estos productos cae en el disco, se limpia de inmediato con limpiador de frenos. Después del lavado, los frenos pueden estar mojados y frenar menos durante los primeros metros, por lo que se recomienda frenar suavemente varias veces antes de necesitar una frenada fuerte. El lavado es buen momento para mirar el grosor de las pastillas y revisar que no haya fugas de líquido en la pinza.\n\nLa cadena es la otra pieza que más sufre con el lavado. El agua y el jabón retiran el lubricante, y una cadena seca se oxida en pocas horas. Por eso, después de cada lavado, la cadena se seca y se lubrica. Es el momento ideal para hacer una limpieza completa con un kit de limpieza de cadena, como el Motul C1 y C2, que incluye limpiador, lubricante y cepillo. Primero se aplica el limpiador y se cepilla, luego se seca y por último se aplica el lubricante en la parte interna, dejándolo reposar antes de rodar.\n\nEl lavado también permite hacer una inspección general. Con la moto limpia es fácil ver fugas de aceite en el motor, en las barras de la suspensión o en los amortiguadores, grietas en los plásticos, cables pelados, tornillos flojos y el desgaste de las llantas. Recomendamos aprovechar cada lavado para recorrer la moto con la vista y anotar lo que necesite atención.\n\nAlgunos accesorios ayudan a mantener la moto en buen estado. Un protector de plásticos con filtro ultravioleta evita que se decoloren con el sol. Una funda transpirable protege la moto del polvo cuando está parada. Y para el casco, un limpiador específico de visor, como el Motul M1, retira los insectos y la grasa sin rayar el antirrayas, algo que el agua y el jabón no siempre logran.\n\nUn error que vemos con frecuencia es aplicar productos abrillantadores en aerosol sobre toda la moto, incluidas las llantas. En la banda de rodadura y en los costados, estos productos reducen el agarre durante los primeros kilómetros y pueden ser peligrosos en curva. En el asiento hacen que el conductor se deslice. Por eso se aplican solo en plásticos y pintura, nunca en llantas, asiento, manubrio, pedales ni discos de freno.\n\nPor último, la frecuencia. En temporada seca basta con un lavado cada dos semanas. En temporada de lluvias o en zonas con barro, conviene lavar la moto con más frecuencia, sobre todo el motor, la cadena y los frenos, porque el barro seco es abrasivo y retiene humedad. Una moto que se lava bien y con regularidad se conserva mejor, se revisa mejor y mantiene su valor de reventa.",
+    "metadatos": {
+      "categoria": "accesorios",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "lavado",
+        "limpieza",
+        "cadena",
+        "frenos",
+        "cuidado",
+        "accesorios"
+      ]
+    },
+    "productos_relacionados": [
+      "kit_limpieza_cadena_motul",
+      "lubricante_cadena_motul_c2",
+      "limpiador_casco_motul_m1"
+    ]
+  },
+  {
+    "clave": "faq_kit_limpieza_cadena",
+    "titulo": "¿Cada cuánto debo limpiar la cadena y qué necesito?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2025-01-30",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "La cadena se limpia cada 1.000 kilómetros en condiciones normales, y siempre después de rodar en lluvia, en barro o en vías destapadas. La lubricación se hace con más frecuencia, cada 500 kilómetros.\n\nPara limpiarla se necesitan un limpiador de cadena compatible con retenes de caucho, un cepillo de cerdas duras con forma especial para cadenas, trapos y un lubricante de cadena. El kit Motul C1 y C2 incluye limpiador, lubricante y cepillo, lo que facilita el trabajo.\n\nEl procedimiento es sencillo: se aplica el limpiador, se cepilla girando la rueda con la mano, se seca con un trapo, se aplica el lubricante en la cara interna y se deja reposar diez minutos.\n\nSi la moto rueda en temporada de lluvias, conviene limpiar y lubricar con más frecuencia, porque el agua lava el lubricante y el barro forma una pasta abrasiva.\n\nNo use gasolina, ACPM ni hidrolavadora, porque dañan los retenes de las cadenas selladas y retiran la grasa interna.",
+    "metadatos": {
+      "categoria": "accesorios",
+      "marca": [
+        "Motul"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "cadena",
+        "limpieza",
+        "kit",
+        "accesorios",
+        "mantenimiento"
+      ]
+    },
+    "productos_relacionados": [
+      "kit_limpieza_cadena_motul",
+      "lubricante_cadena_motul_c2"
+    ]
+  },
+  {
+    "clave": "faq_amortiguador_trasero_cuando",
+    "titulo": "¿Cuándo hay que cambiar los amortiguadores traseros de la moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2024-02-15",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Los amortiguadores traseros se cambian cuando dejan de controlar el movimiento del resorte, cuando pierden aceite o cuando tienen daños físicos. No hay un kilometraje fijo, pero en motos de uso urbano con carga suelen durar entre 25.000 y 40.000 kilómetros.\n\nEl síntoma más claro de un amortiguador vencido es el rebote. Después de pasar un policía acostado o un hueco, la parte trasera de la moto sube y baja varias veces antes de estabilizarse. También se nota que la moto flota en las curvas, que se mueve de lado a lado en carretera, o que toca fondo con facilidad cuando se lleva pasajero.\n\nUna prueba sencilla consiste en empujar con fuerza la parte trasera de la moto hacia abajo y soltarla. Un amortiguador en buen estado regresa en un solo movimiento controlado. Si la moto rebota dos o tres veces, el amortiguador ya no controla el resorte.\n\nLa revisión visual también ayuda. Si hay aceite en el cuerpo del amortiguador o en el vástago, el sello interno está dañado. Si el vástago está oxidado o doblado, o si los bujes de caucho de los ojos están agrietados, también hay que cambiarlo.\n\nUn amortiguador en mal estado afecta otros componentes. La llanta trasera se desgasta de forma irregular, la cadena sufre tirones y la estabilidad de la moto empeora, sobre todo al frenar en curva o en piso irregular.\n\nSiempre se cambian los dos amortiguadores al mismo tiempo en las motos de doble amortiguador, como la AKT NKD 125, y ambos se ajustan a la misma posición de precarga. Montar uno nuevo y uno gastado produce un comportamiento desequilibrado.\n\nPara alargar su vida útil, ajuste la precarga según la carga, evite los golpes fuertes en huecos y limpie el vástago después de rodar en barro.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [
+        "AKT"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "suspension",
+        "amortiguadores",
+        "desgaste",
+        "seguridad"
+      ]
+    },
+    "productos_relacionados": [
+      "amortiguador_trasero_akt_nkd125"
+    ]
+  },
+  {
+    "clave": "ficha_rodamientos_direccion_cb125f",
+    "titulo": "Ficha técnica: kit de rodamientos de dirección Honda para CB 125F",
+    "tipo": "ficha_tecnica",
+    "idioma": "es",
+    "fecha": "2025-05-27",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "El kit de rodamientos de dirección Honda original para la CB 125F contiene las piezas que permiten que la tijera delantera gire sobre el chasis. También es compatible con la Honda XR 150L, que usa la misma configuración de columna.\n\nEl kit incluye dos pares de cazoletas, uno superior y otro inferior, y las bolas de acero que ruedan entre ellas. En total son 40 bolas sueltas, repartidas entre la pista superior y la inferior. Las cazoletas están fabricadas en acero templado, con pistas rectificadas.\n\nLos rodamientos de bolas sueltas son el diseño original de muchas motos de baja cilindrada. Su ventaja es el bajo costo y la facilidad de reemplazo. Su desventaja es que, con los golpes repetidos de los huecos, las bolas marcan las pistas de las cazoletas. Esas marcas hacen que la dirección se sienta con puntos o escalones, sobre todo cerca del centro, y que la moto tienda a quedarse recta o a corregir de forma brusca.\n\nLos síntomas que indican el cambio son una dirección dura o con puntos marcados al girar el manubrio con la rueda levantada, un golpe en la columna al frenar o al pasar un hueco, y un juego que no desaparece al ajustar la tuerca de la dirección.\n\nPara la instalación se desmonta la tijera, se extraen las cazoletas viejas del chasis con un botador y se instalan las nuevas con un instalador o un tubo que empuje de forma pareja, sin golpear las pistas. Las bolas se colocan sobre una capa abundante de grasa de litio, como la Castrol LM Grease 2, que las mantiene en su lugar durante el montaje. Después se monta la tijera y se ajusta la tuerca de la dirección: se aprieta para asentar, se afloja y se vuelve a apretar hasta eliminar el juego sin que el giro se sienta duro.\n\nUna buena prueba final es levantar la rueda delantera y empujar ligeramente el manubrio hacia un lado: debe caer hacia el tope por su propio peso, sin trabarse. Si se queda en el centro, el ajuste está demasiado apretado.\n\nEl trabajo requiere herramienta específica y experiencia. Durante el cambio se recomienda revisar también los guardapolvos de la columna y el estado del tubo de dirección del chasis, que no debe tener grietas ni desgaste en los asientos de las cazoletas. Con un ajuste correcto y engrase cada 20.000 kilómetros, el kit puede durar muchos años.",
+    "metadatos": {
+      "categoria": "suspension",
+      "marca": [
+        "Honda"
+      ],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "suspension",
+        "direccion",
+        "rodamientos",
+        "honda",
+        "cb 125f",
+        "ficha tecnica"
+      ]
+    },
+    "productos_relacionados": [
+      "rodamientos_direccion_honda_cb125f",
+      "grasa_castrol_lm2"
+    ]
+  },
+  {
+    "clave": "faq_filtro_aire_sucio_sintomas",
+    "titulo": "¿Qué síntomas da un filtro de aire sucio en la moto?",
+    "tipo": "pregunta_frecuente",
+    "idioma": "es",
+    "fecha": "2026-02-09",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Un filtro de aire sucio restringe la entrada de aire al motor y altera la mezcla de aire y combustible. Los síntomas más comunes son pérdida de potencia, mayor consumo de gasolina, fallas al acelerar y una bujía con hollín.\n\nLa pérdida de potencia se nota sobre todo en subidas y al acelerar con carga. El motor parece ahogado y no sube de revoluciones con la misma facilidad. Esto ocurre porque recibe menos aire del que necesita.\n\nEl consumo de gasolina aumenta porque la mezcla se vuelve rica: hay más combustible que aire. En motos de carburador el efecto es más marcado que en las de inyección, porque el carburador no compensa la falta de aire. Un filtro muy sucio puede aumentar el consumo hasta en un diez por ciento.\n\nLas fallas al acelerar, el humo negro por el escape y el olor a gasolina también son señales de mezcla rica. La bujía muestra hollín negro y seco cuando se retira.\n\nEn los casos más graves, el motor puede apagarse en mínimo o tener dificultad para encender.\n\nHay otro riesgo menos visible. Si el filtro está roto o mal instalado, el problema no es la restricción sino la entrada de polvo. El polvo actúa como un abrasivo dentro del cilindro y desgasta los anillos y el pistón en pocos miles de kilómetros, lo que termina en consumo de aceite y pérdida de compresión.\n\nPor eso recomendamos revisar el filtro cada 3.000 kilómetros en ciudad y con más frecuencia en zonas polvorientas. Los filtros de espuma se lavan y se aceitan, los de papel se cambian y los de algodón aceitado se limpian con su producto específico. Al instalarlo, verifique que el filtro selle bien en todo su borde.",
+    "metadatos": {
+      "categoria": "filtros",
+      "marca": [],
+      "autor": "Equipo técnico de la tienda",
+      "etiquetas": [
+        "filtro de aire",
+        "sintomas",
+        "consumo",
+        "potencia",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "filtro_aire_akt_nkd125",
+      "filtro_aire_kn_yamaha_fz150"
+    ]
+  },
+  {
+    "clave": "guia_fugas_aceite_motor",
+    "titulo": "Cómo encontrar y reparar fugas de aceite en el motor de la moto",
+    "tipo": "guia",
+    "idioma": "es",
+    "fecha": "2024-07-15",
+    "fuente": "Contenido redactado para fines académicos",
+    "contenido_texto": "Una fuga de aceite en el motor es un problema común en motos con algunos años de uso. Al principio puede parecer solo una mancha en el piso o un motor sucio, pero una fuga reduce el nivel de aceite, ensucia piezas importantes y, si el aceite cae sobre la llanta trasera o el freno, se convierte en un riesgo de seguridad. Esta guía explica cómo localizar la fuga y cuáles son las reparaciones más comunes en motores de 100 a 200 cc, como los de la AKT NKD 125, la Honda CB 125F o la Yamaha YBR 125.\n\nEl primer paso para encontrar una fuga es limpiar el motor. El aceite se desplaza con el viento y con la gravedad, así que en un motor sucio es casi imposible saber dónde empieza. Se lava el motor con desengrasante y agua, se seca y se rueda unos kilómetros. Luego se revisa de arriba hacia abajo, con una linterna. El origen de la fuga es el punto más alto donde aparece aceite fresco. Un truco útil es aplicar talco en polvo sobre las zonas sospechosas: el aceite se marca con claridad sobre el polvo blanco.\n\nLa zona de la culata y la tapa de válvulas es uno de los orígenes más frecuentes. Las tapas de inspección de válvulas tienen o-rings que se endurecen con el calor y dejan de sellar. También es común la fuga por la unión entre la culata y el cilindro, que puede indicar un empaque de culata dañado o tuercas de culata flojas. En los motores refrigerados por aire, las fugas en esta zona suelen dejar las aletas con una capa de aceite quemado.\n\nLa base del cilindro es otro punto clásico. El empaque entre el cilindro y el carter se deteriora con los años y, si se reutilizó en una reparación anterior, puede fugar muy pronto. Reparar esta fuga requiere desmontar el cilindro, por lo que conviene aprovechar para revisar el pistón y los anillos.\n\nLas tapas laterales del motor, la del embrague y la del magneto, tienen empaques de papel o de caucho que fallan con el tiempo. Además, sus tornillos de 6 milímetros se aflojan con las vibraciones o, por el contrario, se aprietan en exceso en una reparación anterior y deforman la tapa. El torque correcto de estos tornillos es de unos 10 N·m, en secuencia cruzada. Una tapa deformada no sella aunque tenga empaque nuevo, y debe aplanarse o cambiarse.\n\nLos retenedores son sellos de caucho que rodean los ejes que salen del motor: el eje de la palanca de cambios, el eje de salida del piñón y el cigüeñal del lado del magneto. Cuando se endurecen o se cortan, el aceite sale alrededor del eje. La fuga por el retenedor del piñón es especialmente peligrosa, porque el aceite cae sobre la cadena y puede llegar a la llanta trasera.\n\nEl tapón de drenaje es la fuga más sencilla y, sin embargo, una de las más frecuentes. Ocurre cuando se reutiliza la arandela o cuando la rosca del carter está dañada por apretar en exceso. La solución es cambiar la arandela en cada cambio de aceite y apretar el tapón entre 20 y 24 N·m. Si la rosca está dañada, hay que instalar un inserto roscado.\n\nOtras fuentes menos evidentes son la manguera del respiradero del carter, que puede estar rota o desconectada, y un nivel de aceite por encima del máximo, que hace que el exceso salga por el respiradero hacia la caja de aire. En motos con enfriador de aceite, las mangueras y sus conexiones también pueden fugar.\n\nUna vez localizada la fuga, la reparación general sigue estos pasos.\n1. Drene el aceite si la reparación implica abrir el motor por debajo del nivel de aceite.\n2. Retire la tapa o el componente que contiene el empaque o retenedor dañado.\n3. Limpie con cuidado las superficies de contacto, sin rayar el aluminio y sin dejar restos del empaque viejo.\n4. Verifique que las superficies estén planas y que los tornillos y roscas estén en buen estado.\n5. Instale el empaque o retenedor nuevo; los retenedores se lubrican con aceite antes de montarlos.\n6. Monte la pieza y apriete los tornillos en secuencia cruzada al torque indicado, sin excederlo.\n7. Llene con aceite nuevo, encienda el motor y verifique que la fuga haya desaparecido.\n\nSobre el uso de sellante, la regla es simple: solo se usa donde el fabricante lo indica, y en la cantidad mínima. El sellante en exceso se desprende hacia el interior del motor y puede tapar la malla de aceite o los conductos de lubricación. Los empaques de papel y metal, como el de culata, se instalan en seco salvo indicación contraria.\n\nHay productos que prometen detener las fugas al agregarlos al aceite. Algunos funcionan hinchando los sellos de caucho, lo que puede reducir una fuga pequeña de forma temporal, pero no reparan la causa y pueden alterar las propiedades del aceite. En una moto con embrague húmedo, cualquier aditivo debe ser compatible con la norma JASO, o puede hacer patinar el embrague.\n\nFinalmente, después de reparar una fuga es importante vigilar el nivel de aceite durante las siguientes semanas. Si el motor consume aceite sin que haya rastros externos, el aceite se está quemando por dentro, lo que indica desgaste de anillos o sellos de válvula. En ese caso, la solución está en el interior del motor y no en sus empaques. Un aceite mineral 20W-50 de buena calidad puede reducir el consumo mientras se planea la reparación, pero no la reemplaza.",
+    "metadatos": {
+      "categoria": "motor",
+      "marca": [
+        "AKT",
+        "Honda",
+        "Yamaha"
+      ],
+      "autor": "Andrés Felipe Gómez, técnico mecánico",
+      "etiquetas": [
+        "motor",
+        "fugas de aceite",
+        "empaques",
+        "retenedores",
+        "torque",
+        "diagnostico"
+      ]
+    },
+    "productos_relacionados": [
+      "empaque_culata_akt_nkd125",
+      "kit_tornillos_carter_bajaj",
+      "aceite_motul_3000_20w50"
+    ]
+  }
+]

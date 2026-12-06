@@ -1,7 +1,7 @@
 """Colección: consultas
 
-Campos esperados (referencia, aún sin validar):
-- pregunta, estrategia_chunking, chunks_recuperados [{chunk_id, score}]
+Campos esperados (validados con $jsonSchema en init_db):
+- pregunta, estrategia_chunking, chunks_recuperados [{chunk_id, puntaje}]
 - respuesta, tiempos, fecha
 """
 
@@ -20,10 +20,10 @@ REGLAS = {
             "bsonType": "array",
             "items": {
                 "bsonType": "object",
-                "required": ["chunk_id", "score"],
+                "required": ["chunk_id", "puntaje"],
                 "properties": {
                     "chunk_id": {"bsonType": "objectId"},
-                    "score": {
+                    "puntaje": {
                         "bsonType": "number",
                         "minimum": 0,
                         "maximum": 1,

@@ -69,15 +69,26 @@ def main() -> int:
         "estrategia_chunking": "fixed-size",
         "chunk_texto": "Fragmento temporal para probar la validación.",
         "embedding": [0.0] * 384,
-        "modelo": "prueba-temporal",
+        "modelo": "all-MiniLM-L6-v2",
+        "idioma": "es",
+        "categoria": f"prueba-{identificador}",
+        "tipo": "guia",
+        "marca": [],
+        "fecha": fecha,
+        "fecha_ingesta": fecha,
+        "num_tokens": 8,
     }
     imagen_valida = {
         "doc_id": referencia,
+        "nombre": f"prueba-temporal-{identificador}.jpg",
         "ruta_archivo": f"prueba-temporal-{identificador}.jpg",
+        "formato": "jpg",
+        "tamano_kb": 1,
+        "fecha": fecha,
         "descripcion": "Imagen temporal para probar la validación.",
         "etiquetas": ["prueba"],
         "embedding": [0.0] * 512,
-        "modelo": "prueba-temporal",
+        "modelo": "clip-vit-base-patch32",
     }
 
     print("Probando rechazos de validación...")
@@ -99,9 +110,56 @@ def main() -> int:
             colecciones["pedidos"], pedido_sin_items, ids_prueba
         )
 
+        pedido_cantidad_cero = {
+            **pedido_sin_items,
+            "items": [
+                {
+                    "producto_id": ObjectId(),
+                    "nombre_snapshot": "Producto temporal",
+                    "precio_pagado": 100,
+                    "cantidad": 0,
+                }
+            ],
+            "total": 100,
+        }
+        _esperar_rechazo_validacion(
+            colecciones["pedidos"], pedido_cantidad_cero, ids_prueba
+        )
+
         chunk_invalido = {**chunk_valido, "embedding": [0.0] * 300}
         _esperar_rechazo_validacion(
             colecciones["chunks"], chunk_invalido, ids_prueba
+        )
+
+        chunk_estrategia_invalida = {
+            **chunk_valido,
+            "estrategia_chunking": "por-parrafos",
+        }
+        _esperar_rechazo_validacion(
+            colecciones["chunks"], chunk_estrategia_invalida, ids_prueba
+        )
+
+        chunk_sin_metadatos = {
+            clave: valor
+            for clave, valor in chunk_valido.items()
+            if clave not in ("idioma", "categoria")
+        }
+        _esperar_rechazo_validacion(
+            colecciones["chunks"], chunk_sin_metadatos, ids_prueba
+        )
+
+        imagen_sin_padre = {
+            clave: valor
+            for clave, valor in imagen_valida.items()
+            if clave != "doc_id"
+        }
+        _esperar_rechazo_validacion(
+            colecciones["imagenes"], imagen_sin_padre, ids_prueba
+        )
+
+        imagen_dos_padres = {**imagen_valida, "producto_id": ObjectId()}
+        _esperar_rechazo_validacion(
+            colecciones["imagenes"], imagen_dos_padres, ids_prueba
         )
 
         print("Probando aceptación de documentos válidos...")

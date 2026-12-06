@@ -1,7 +1,7 @@
 """Colección: clientes
 
-Campos esperados (referencia, aún sin validar):
-- nombre, telefono, email, tipo, direcciones [{alias, calle, ciudad, principal}]
+Campos esperados (validados con $jsonSchema en init_db):
+- nombre, telefono, correo (opcional), tipo, direcciones [{alias, calle, ciudad, principal}]
 """
 
 NOMBRE = "clientes"
@@ -12,7 +12,7 @@ REGLAS = {
     "properties": {
         "nombre": {"bsonType": "string"},
         "telefono": {"bsonType": "string"},
-        "email": {
+        "correo": {
             "bsonType": "string",
             "pattern": r"^[^@\s]+@[^@\s]+\.[^@\s]+$",
         },
@@ -44,9 +44,9 @@ INDICES = [
         "unico": True,
     },
     {
-        "nombre": "uniq_email_parcial",
-        "campos": [("email", 1)],
+        "nombre": "uniq_correo_parcial",
+        "campos": [("correo", 1)],
         "unico": True,
-        "parcial": {"email": {"$type": "string"}},
+        "parcial": {"correo": {"$type": "string"}},
     },
 ]

@@ -1,0 +1,937 @@
+[
+  {
+    "clave": "img_pastillas_freno_01",
+    "producto_clave": "pastillas_freno_del_pulsar_ns200",
+    "nombre": "pastillas_freno_disco_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brake_pads.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Brake_pads.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-02",
+    "descripcion": "Foto ilustrativa de pastillas de freno de disco; no corresponde necesariamente a la referencia exacta del producto.",
+    "etiquetas": [
+      "frenos",
+      "pastillas",
+      "disco"
+    ]
+  },
+  {
+    "clave": "img_pastillas_freno_02",
+    "producto_clave": "pastillas_freno_del_fz150",
+    "nombre": "pastillas_freno_disco_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brake_pad.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Brake_pad.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-02",
+    "descripcion": "Foto ilustrativa de una pastilla de freno con su placa metálica y el material de fricción.",
+    "etiquetas": [
+      "frenos",
+      "pastillas",
+      "disco"
+    ]
+  },
+  {
+    "clave": "img_pastillas_freno_03",
+    "producto_clave": "pastillas_freno_del_apache_rtr160",
+    "nombre": "pastillas_freno_disco_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Disc_brake_pads.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Disc_brake_pads.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-02",
+    "descripcion": "Foto ilustrativa de un juego de pastillas para freno de disco.",
+    "etiquetas": [
+      "frenos",
+      "pastillas",
+      "disco"
+    ]
+  },
+  {
+    "clave": "img_pastillas_freno_04",
+    "producto_clave": "pastillas_freno_brembo_sinterizadas_duke",
+    "nombre": "pastillas_freno_disco_04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Performance_Disk_Brake_Pads.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Performance_Disk_Brake_Pads.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-02",
+    "descripcion": "Foto ilustrativa de pastillas de freno de alto desempeño para freno de disco.",
+    "etiquetas": [
+      "frenos",
+      "pastillas",
+      "alto desempeno"
+    ]
+  },
+  {
+    "clave": "img_bandas_freno_01",
+    "producto_clave": "banda_freno_trasera_125",
+    "nombre": "bandas_freno_tambor_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brake_shoes.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Brake_shoes.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-03",
+    "descripcion": "Foto ilustrativa de bandas o zapatas para freno de tambor.",
+    "etiquetas": [
+      "frenos",
+      "bandas",
+      "tambor"
+    ]
+  },
+  {
+    "clave": "img_bandas_freno_02",
+    "producto_clave": "banda_freno_trasera_boxer_ct100",
+    "nombre": "bandas_freno_tambor_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brake_shoe.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Brake_shoe.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-03",
+    "descripcion": "Foto ilustrativa de una banda o zapata de freno de tambor con su material de fricción.",
+    "etiquetas": [
+      "frenos",
+      "bandas",
+      "tambor"
+    ]
+  },
+  {
+    "clave": "img_cambio_pastillas_01",
+    "documento_clave": "guia_revision_pastillas_disco",
+    "nombre": "cambio_pastillas_freno_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Replacing_brake_pads_140205-A-GJ352-044.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Replacing_brake_pads_140205-A-GJ352-044.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-03",
+    "descripcion": "Foto de un técnico reemplazando pastillas de freno; ilustra el procedimiento general, no una moto en particular.",
+    "etiquetas": [
+      "frenos",
+      "pastillas",
+      "taller",
+      "mantenimiento"
+    ]
+  },
+  {
+    "clave": "img_disco_freno_01",
+    "producto_clave": "disco_freno_del_pulsar_ns200",
+    "nombre": "disco_freno_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brembo_Disc_brake.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Brembo_Disc_brake.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-04",
+    "descripcion": "Foto ilustrativa de un disco de freno con pinza Brembo.",
+    "etiquetas": [
+      "frenos",
+      "disco",
+      "pinza"
+    ]
+  },
+  {
+    "clave": "img_disco_freno_02",
+    "producto_clave": "disco_freno_del_fz150",
+    "nombre": "disco_freno_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Disc_brake.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Disc_brake.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-04",
+    "descripcion": "Foto ilustrativa de un freno de disco con su pinza.",
+    "etiquetas": [
+      "frenos",
+      "disco",
+      "pinza"
+    ]
+  },
+  {
+    "clave": "img_disco_freno_03",
+    "producto_clave": "disco_freno_del_pulsar_ns200",
+    "nombre": "disco_freno_desgastado_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Disc_brake_worn-out_rotor.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Disc_brake_worn-out_rotor.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-04",
+    "descripcion": "Foto ilustrativa de un disco de freno desgastado, útil para comparar con un disco en buen estado.",
+    "etiquetas": [
+      "frenos",
+      "disco",
+      "desgaste"
+    ]
+  },
+  {
+    "clave": "img_disco_freno_04",
+    "producto_clave": "disco_freno_del_fz150",
+    "nombre": "disco_freno_04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Disk_brake_dsc03682.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Disk_brake_dsc03682.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-04",
+    "descripcion": "Foto ilustrativa de un freno de disco visto de cerca.",
+    "etiquetas": [
+      "frenos",
+      "disco"
+    ]
+  },
+  {
+    "clave": "img_disco_freno_05",
+    "producto_clave": "disco_freno_del_pulsar_ns200",
+    "nombre": "disco_freno_05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Discbrake.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Discbrake.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-04",
+    "descripcion": "Foto ilustrativa de un disco de freno y su pinza.",
+    "etiquetas": [
+      "frenos",
+      "disco",
+      "pinza"
+    ]
+  },
+  {
+    "clave": "img_pinza_freno_01",
+    "producto_clave": "pastillas_freno_del_apache_rtr160",
+    "nombre": "pinzas_freno_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brake_calipers.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Brake_calipers.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-04",
+    "descripcion": "Foto ilustrativa de pinzas de freno, la pieza donde se alojan las pastillas.",
+    "etiquetas": [
+      "frenos",
+      "pinza",
+      "pastillas"
+    ]
+  },
+  {
+    "clave": "img_freno_tambor_01",
+    "producto_clave": "banda_freno_trasera_125",
+    "nombre": "freno_tambor_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drum_brake.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Drum_brake.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-05",
+    "descripcion": "Foto ilustrativa de un freno de tambor, donde trabajan las bandas.",
+    "etiquetas": [
+      "frenos",
+      "tambor",
+      "bandas"
+    ]
+  },
+  {
+    "clave": "img_freno_tambor_02",
+    "producto_clave": "banda_freno_delantera_wave_110",
+    "nombre": "freno_tambor_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honda_RCB_front_ventilated_drum_brake.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Honda_RCB_front_ventilated_drum_brake.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-05",
+    "descripcion": "Foto ilustrativa de un freno de tambor delantero de moto, de tipo ventilado.",
+    "etiquetas": [
+      "frenos",
+      "tambor",
+      "delantero"
+    ]
+  },
+  {
+    "clave": "img_freno_tambor_03",
+    "producto_clave": "banda_freno_trasera_boxer_ct100",
+    "nombre": "freno_tambor_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/W800_drum_brake.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:W800_drum_brake.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-05",
+    "descripcion": "Foto ilustrativa de un freno de tambor en la rueda de una moto.",
+    "etiquetas": [
+      "frenos",
+      "tambor",
+      "rueda"
+    ]
+  },
+  {
+    "clave": "img_cadena_01",
+    "producto_clave": "cadena_did_428h_120",
+    "nombre": "cadena_moto_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R1_Chain.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:R1_Chain.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-06",
+    "descripcion": "Foto ilustrativa de una cadena de transmisión de moto.",
+    "etiquetas": [
+      "transmision",
+      "cadena"
+    ]
+  },
+  {
+    "clave": "img_cadena_02",
+    "producto_clave": "cadena_did_520vx3_120",
+    "nombre": "cadena_moto_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roller_chain_of_bike_by_ENUMA_CHAIN_MFG._CO.%EF%BC%8CLTD.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Roller_chain_of_bike_by_ENUMA_CHAIN_MFG._CO.%EF%BC%8CLTD.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-06",
+    "descripcion": "Foto ilustrativa de una cadena de rodillos del fabricante Enuma; no es una cadena DID.",
+    "etiquetas": [
+      "transmision",
+      "cadena",
+      "rodillos"
+    ]
+  },
+  {
+    "clave": "img_kit_arrastre_01",
+    "producto_clave": "kit_arrastre_riffel_nkd125",
+    "nombre": "pinon_kit_arrastre_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spur_sprocket.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Spur_sprocket.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-06",
+    "descripcion": "Foto ilustrativa de un piñón dentado como los que forman parte del kit de arrastre.",
+    "etiquetas": [
+      "transmision",
+      "pinon",
+      "kit de arrastre"
+    ]
+  },
+  {
+    "clave": "img_bujia_01",
+    "producto_clave": "bujia_ngk_cr7hsa",
+    "nombre": "bujia_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NGK-plugs.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:NGK-plugs.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto ilustrativa de bujías NGK.",
+    "etiquetas": [
+      "electrico",
+      "bujia",
+      "ngk"
+    ]
+  },
+  {
+    "clave": "img_bujia_02",
+    "producto_clave": "bujia_ngk_d8ea",
+    "nombre": "bujia_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sparkplug.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Sparkplug.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto ilustrativa de una bujía de encendido.",
+    "etiquetas": [
+      "electrico",
+      "bujia"
+    ]
+  },
+  {
+    "clave": "img_bujia_03",
+    "producto_clave": "bujia_ngk_cpr8ea9",
+    "nombre": "bujia_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spark_plug.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Spark_plug.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto ilustrativa de una bujía con su aislante de porcelana y electrodos.",
+    "etiquetas": [
+      "electrico",
+      "bujia"
+    ]
+  },
+  {
+    "clave": "img_bujia_04",
+    "producto_clave": "bujia_ngk_iridium_cr8eix",
+    "nombre": "bujia_04.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spark-plug01.jpeg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Spark-plug01.jpeg",
+    "formato": "jpeg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto ilustrativa de una bujía de encendido.",
+    "etiquetas": [
+      "electrico",
+      "bujia"
+    ]
+  },
+  {
+    "clave": "img_bujia_05",
+    "producto_clave": "bujia_ngk_d8ea",
+    "nombre": "bujia_05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spark_plugs.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Spark_plugs.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto ilustrativa de varias bujías.",
+    "etiquetas": [
+      "electrico",
+      "bujia"
+    ]
+  },
+  {
+    "clave": "img_bujia_06",
+    "producto_clave": "bujia_ngk_cr7hsa",
+    "nombre": "bujia_06.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spark_plugs_3.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Spark_plugs_3.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto ilustrativa de un grupo de bujías.",
+    "etiquetas": [
+      "electrico",
+      "bujia"
+    ]
+  },
+  {
+    "clave": "img_calibrador_bujia_01",
+    "documento_clave": "tech_sheet_ngk_iridium",
+    "nombre": "calibrador_bujia_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spark_plug_gauge.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Spark_plug_gauge.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-07",
+    "descripcion": "Foto de una galga para medir la calibración de la bujía.",
+    "etiquetas": [
+      "electrico",
+      "bujia",
+      "herramienta",
+      "calibracion"
+    ]
+  },
+  {
+    "clave": "img_llanta_01",
+    "producto_clave": "llanta_michelin_city_pro_275_18",
+    "nombre": "llanta_moto_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcycle_tyre_stack.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motorcycle_tyre_stack.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-08",
+    "descripcion": "Foto ilustrativa de llantas de moto apiladas.",
+    "etiquetas": [
+      "llantas",
+      "moto"
+    ]
+  },
+  {
+    "clave": "img_llanta_02",
+    "producto_clave": "llanta_michelin_pilot_street_100_80_17",
+    "nombre": "llanta_labrado_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tire_tread.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Tire_tread.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-08",
+    "descripcion": "Foto ilustrativa del labrado de una llanta.",
+    "etiquetas": [
+      "llantas",
+      "labrado"
+    ]
+  },
+  {
+    "clave": "img_llanta_03",
+    "producto_clave": "llanta_pirelli_diablo_rosso_110_70_17",
+    "nombre": "llantas_pirelli_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pirelli_Tire_Range_(52849596009).jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Pirelli_Tire_Range_(52849596009).jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-08",
+    "descripcion": "Foto ilustrativa de una línea de llantas Pirelli; no es necesariamente la referencia exacta del producto.",
+    "etiquetas": [
+      "llantas",
+      "pirelli"
+    ]
+  },
+  {
+    "clave": "img_llanta_04",
+    "producto_clave": "llanta_irc_nr73_90_90_18",
+    "nombre": "llanta_labrado_04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tire_Tread_(4045722669).jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Tire_Tread_(4045722669).jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-08",
+    "descripcion": "Foto ilustrativa del labrado de una llanta visto de cerca.",
+    "etiquetas": [
+      "llantas",
+      "labrado"
+    ]
+  },
+  {
+    "clave": "img_llanta_05",
+    "producto_clave": "llanta_michelin_pilot_street_140_70_17",
+    "nombre": "llanta_labrado_05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tire_tread_.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Tire_tread_.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-08",
+    "descripcion": "Foto ilustrativa de la banda de rodadura de una llanta.",
+    "etiquetas": [
+      "llantas",
+      "labrado"
+    ]
+  },
+  {
+    "clave": "img_llanta_pinchazo_01",
+    "producto_clave": "llanta_irc_nr73_90_90_18",
+    "nombre": "llanta_pinchazo_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nail_in_Tire_Treads_(53036739460).jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Nail_in_Tire_Treads_(53036739460).jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-08",
+    "descripcion": "Foto ilustrativa de un clavo incrustado en el labrado de una llanta.",
+    "etiquetas": [
+      "llantas",
+      "pinchazo",
+      "clavo"
+    ]
+  },
+  {
+    "clave": "img_filtro_aceite_01",
+    "producto_clave": "filtro_aceite_kn_kn112",
+    "nombre": "filtro_aceite_moto_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New_motorcycle_oil_filter_Hiflo_Filtro.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:New_motorcycle_oil_filter_Hiflo_Filtro.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-09",
+    "descripcion": "Foto ilustrativa de un filtro de aceite de moto nuevo, marca Hiflo; no es un filtro K&N.",
+    "etiquetas": [
+      "filtros",
+      "filtro de aceite",
+      "moto"
+    ]
+  },
+  {
+    "clave": "img_filtro_aceite_02",
+    "producto_clave": "filtro_aceite_bajaj_pulsar",
+    "nombre": "filtro_aceite_moto_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_motorcycle_engine_oil_filter_Hiflo_Filtro.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Old_motorcycle_engine_oil_filter_Hiflo_Filtro.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-09",
+    "descripcion": "Foto ilustrativa de un filtro de aceite de moto usado, marca Hiflo.",
+    "etiquetas": [
+      "filtros",
+      "filtro de aceite",
+      "usado"
+    ]
+  },
+  {
+    "clave": "img_filtro_aceite_03",
+    "producto_clave": "filtro_aceite_kn_kn112",
+    "nombre": "filtro_aceite_corte_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Engine_oil_filter_cutaway.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Engine_oil_filter_cutaway.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-09",
+    "descripcion": "Foto ilustrativa de un filtro de aceite cortado que deja ver el elemento filtrante.",
+    "etiquetas": [
+      "filtros",
+      "filtro de aceite",
+      "corte"
+    ]
+  },
+  {
+    "clave": "img_filtro_aire_01",
+    "producto_clave": "filtro_aire_akt_nkd125",
+    "nombre": "filtro_aire_sucio_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirty-air-filter.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Dirty-air-filter.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-09",
+    "descripcion": "Foto ilustrativa de un filtro de aire sucio.",
+    "etiquetas": [
+      "filtros",
+      "filtro de aire",
+      "sucio"
+    ]
+  },
+  {
+    "clave": "img_bateria_01",
+    "producto_clave": "bateria_yuasa_ytx7l_bs",
+    "nombre": "bateria_moto_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lead-acid_battery_for_motorcycle.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Lead-acid_battery_for_motorcycle.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-10",
+    "descripcion": "Foto ilustrativa de una batería de plomo ácido para moto.",
+    "etiquetas": [
+      "electrico",
+      "bateria",
+      "moto"
+    ]
+  },
+  {
+    "clave": "img_bateria_02",
+    "producto_clave": "bateria_yuasa_ytz5s",
+    "nombre": "bateria_12v_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12V_7.5_Ah_Lead_Acid_Battery.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-10",
+    "descripcion": "Foto ilustrativa de una batería de plomo ácido de 12 V y 7,5 Ah.",
+    "etiquetas": [
+      "electrico",
+      "bateria",
+      "12v"
+    ]
+  },
+  {
+    "clave": "img_bateria_03",
+    "producto_clave": "bateria_yuasa_ytz5s",
+    "nombre": "bateria_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Akumulator.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Akumulator.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-10",
+    "descripcion": "Foto ilustrativa de una batería o acumulador.",
+    "etiquetas": [
+      "electrico",
+      "bateria"
+    ]
+  },
+  {
+    "clave": "img_bateria_04",
+    "documento_clave": "guia_sistema_carga_regulador",
+    "nombre": "bateria_04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lead_Acid_Battery.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Lead_Acid_Battery.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-10",
+    "descripcion": "Foto ilustrativa de una batería de plomo ácido.",
+    "etiquetas": [
+      "electrico",
+      "bateria",
+      "sistema de carga"
+    ]
+  },
+  {
+    "clave": "img_bateria_05",
+    "producto_clave": "bateria_yuasa_ytx7l_bs",
+    "nombre": "bateria_05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20131001_105550_Lead_Acid.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:20131001_105550_Lead_Acid.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-10",
+    "descripcion": "Foto ilustrativa de una batería de plomo ácido.",
+    "etiquetas": [
+      "electrico",
+      "bateria"
+    ]
+  },
+  {
+    "clave": "img_moto_ybr125_01",
+    "documento_clave": "guia_cambio_aceite_125cc",
+    "nombre": "moto_yamaha_ybr125_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamaha_YBR_125_01.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Yamaha_YBR_125_01.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-11",
+    "descripcion": "Foto de una moto Yamaha YBR 125 completa.",
+    "etiquetas": [
+      "moto",
+      "yamaha",
+      "ybr 125",
+      "125cc"
+    ]
+  },
+  {
+    "clave": "img_moto_pulsar_ns200_01",
+    "documento_clave": "ficha_pastillas_ferodo_ns200",
+    "nombre": "moto_pulsar_ns200_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bj_Pulsar_NS_200.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Bj_Pulsar_NS_200.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-11",
+    "descripcion": "Foto de una moto Bajaj Pulsar NS 200 completa.",
+    "etiquetas": [
+      "moto",
+      "bajaj",
+      "pulsar ns 200"
+    ]
+  },
+  {
+    "clave": "img_moto_pulsar_ns200_02",
+    "documento_clave": "ficha_kit_arrastre_did_ns200",
+    "nombre": "moto_pulsar_ns200_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bajaj_Pulsar_200_ns_grey_and_red.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_200_ns_grey_and_red.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-11",
+    "descripcion": "Foto de una Bajaj Pulsar 200 NS de color gris y rojo.",
+    "etiquetas": [
+      "moto",
+      "bajaj",
+      "pulsar ns 200"
+    ]
+  },
+  {
+    "clave": "img_moto_duke390_01",
+    "documento_clave": "tech_sheet_motul_7100",
+    "nombre": "moto_ktm_duke390_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ktm_duke_390.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Ktm_duke_390.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-11",
+    "descripcion": "Foto de una moto KTM Duke 390.",
+    "etiquetas": [
+      "moto",
+      "ktm",
+      "duke 390"
+    ]
+  },
+  {
+    "clave": "img_moto_boxer_01",
+    "documento_clave": "guia_mantenimiento_moto_trabajo",
+    "nombre": "moto_bajaj_boxer_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bajaj_Boxer_S.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Bajaj_Boxer_S.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-11",
+    "descripcion": "Foto de una moto Bajaj Boxer, modelo de trabajo de baja cilindrada.",
+    "etiquetas": [
+      "moto",
+      "bajaj",
+      "boxer",
+      "trabajo"
+    ]
+  },
+  {
+    "clave": "img_moto_apache_01",
+    "documento_clave": "faq_pastillas_cuanto_duran",
+    "nombre": "moto_tvs_apache_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apache_RTR_160.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Apache_RTR_160.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-11",
+    "descripcion": "Foto de una moto TVS Apache RTR 160.",
+    "etiquetas": [
+      "moto",
+      "tvs",
+      "apache rtr 160"
+    ]
+  },
+  {
+    "clave": "img_motor_01",
+    "producto_clave": "kit_piston_honda_cb125f",
+    "nombre": "motor_monocilindrico_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detail_view_of_a_large_single-cylinder_air-cooled_motorcycle_engine.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Detail_view_of_a_large_single-cylinder_air-cooled_motorcycle_engine.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-12",
+    "descripcion": "Foto ilustrativa de un motor monocilíndrico refrigerado por aire; no es el motor de la CB 125F.",
+    "etiquetas": [
+      "motor",
+      "monocilindrico",
+      "refrigerado por aire"
+    ]
+  },
+  {
+    "clave": "img_motor_02",
+    "producto_clave": "empaque_culata_akt_nkd125",
+    "nombre": "motor_125_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ducati_125S_engine_DM.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Ducati_125S_engine_DM.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-12",
+    "descripcion": "Foto ilustrativa del motor de una moto de 125 cc, marca Ducati; no es el motor de la NKD 125.",
+    "etiquetas": [
+      "motor",
+      "125cc",
+      "culata"
+    ]
+  },
+  {
+    "clave": "img_motor_03",
+    "producto_clave": "kit_tornillos_carter_bajaj",
+    "nombre": "motor_moto_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcycle_engine_9_2012.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motorcycle_engine_9_2012.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-12",
+    "descripcion": "Foto ilustrativa del motor de una moto con sus tapas y tornillería.",
+    "etiquetas": [
+      "motor",
+      "tornillos",
+      "carter"
+    ]
+  },
+  {
+    "clave": "img_motor_04",
+    "documento_clave": "guia_fugas_aceite_motor",
+    "nombre": "motor_moto_04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcycles-Honda-MVX250F-Engine_01.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motorcycles-Honda-MVX250F-Engine_01.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-12",
+    "descripcion": "Foto ilustrativa del motor de una moto Honda MVX250F.",
+    "etiquetas": [
+      "motor",
+      "honda",
+      "fugas"
+    ]
+  },
+  {
+    "clave": "img_motor_05",
+    "documento_clave": "guia_calibracion_valvulas_125",
+    "nombre": "motor_corte_05.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cutaway_of_motorcycle_inline-four_engine1.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Cutaway_of_motorcycle_inline-four_engine1.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-12",
+    "descripcion": "Foto ilustrativa de un motor de moto cortado que deja ver sus partes internas.",
+    "etiquetas": [
+      "motor",
+      "corte",
+      "valvulas"
+    ]
+  },
+  {
+    "clave": "img_bombillo_h4_01",
+    "producto_clave": "bombillo_osram_h4_night_breaker",
+    "nombre": "bombillo_h4_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H4neu.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:H4neu.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-13",
+    "descripcion": "Foto ilustrativa de un bombillo halógeno H4 nuevo; no es necesariamente de marca Osram.",
+    "etiquetas": [
+      "iluminacion",
+      "bombillo",
+      "h4"
+    ]
+  },
+  {
+    "clave": "img_bombillo_h4_02",
+    "producto_clave": "bombillo_osram_h4_night_breaker",
+    "nombre": "bombillo_h4_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lampe_h4.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Lampe_h4.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-13",
+    "descripcion": "Foto ilustrativa de un bombillo H4.",
+    "etiquetas": [
+      "iluminacion",
+      "bombillo",
+      "h4"
+    ]
+  },
+  {
+    "clave": "img_bombillo_bilux_01",
+    "producto_clave": "bombillo_osram_hs1",
+    "nombre": "bombillo_doble_filamento_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilux.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Bilux.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-13",
+    "descripcion": "Foto ilustrativa de un bombillo de doble filamento para luz alta y baja.",
+    "etiquetas": [
+      "iluminacion",
+      "bombillo",
+      "doble filamento"
+    ]
+  },
+  {
+    "clave": "img_farola_01",
+    "documento_clave": "guia_cambio_bombillo_farola",
+    "nombre": "farola_moto_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honda_Zoomer_Headlight.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Honda_Zoomer_Headlight.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-13",
+    "descripcion": "Foto de la farola de una moto Honda Zoomer.",
+    "etiquetas": [
+      "iluminacion",
+      "farola",
+      "moto"
+    ]
+  },
+  {
+    "clave": "img_farola_led_01",
+    "documento_clave": "guia_luces_led_conversion",
+    "nombre": "farola_led_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawasaki_Z800_Projector_LED_headlamp.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z800_Projector_LED_headlamp.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-13",
+    "descripcion": "Foto de la farola LED con proyector de una moto Kawasaki Z800.",
+    "etiquetas": [
+      "iluminacion",
+      "farola",
+      "led"
+    ]
+  },
+  {
+    "clave": "img_luz_moto_01",
+    "documento_clave": "faq_luz_no_prende",
+    "nombre": "luz_moto_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcycle_light_(Unsplash).jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motorcycle_light_(Unsplash).jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-13",
+    "descripcion": "Foto ilustrativa de la luz delantera de una moto.",
+    "etiquetas": [
+      "iluminacion",
+      "farola",
+      "moto"
+    ]
+  },
+  {
+    "clave": "img_embrague_01",
+    "producto_clave": "discos_embrague_honda_cb125f",
+    "nombre": "discos_embrague_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clutch_discs.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Clutch_discs.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-14",
+    "descripcion": "Foto ilustrativa de discos de embrague.",
+    "etiquetas": [
+      "transmision",
+      "embrague",
+      "discos"
+    ]
+  },
+  {
+    "clave": "img_embrague_02",
+    "producto_clave": "discos_embrague_honda_cb125f",
+    "nombre": "embrague_moto_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcycle_clutch.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motorcycle_clutch.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-14",
+    "descripcion": "Foto ilustrativa del embrague de una moto.",
+    "etiquetas": [
+      "transmision",
+      "embrague",
+      "moto"
+    ]
+  },
+  {
+    "clave": "img_aceite_01",
+    "producto_clave": "aceite_motul_3000_20w50",
+    "nombre": "aceite_botellas_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motor_oil_bottles_variousbrands.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motor_oil_bottles_variousbrands.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-15",
+    "descripcion": "Foto ilustrativa de botellas de aceite de motor de varias marcas; no muestra el producto Motul.",
+    "etiquetas": [
+      "lubricantes",
+      "aceite",
+      "botellas"
+    ]
+  },
+  {
+    "clave": "img_aceite_02",
+    "producto_clave": "aceite_mobil_super_moto_20w50",
+    "nombre": "aceite_llenado_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motor_oil_refill_with_funnel.JPG?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Motor_oil_refill_with_funnel.JPG",
+    "formato": "jpg",
+    "fecha": "2026-11-15",
+    "descripcion": "Foto ilustrativa del llenado de aceite de motor con un embudo.",
+    "etiquetas": [
+      "lubricantes",
+      "aceite",
+      "cambio de aceite"
+    ]
+  },
+  {
+    "clave": "img_amortiguador_01",
+    "producto_clave": "amortiguador_trasero_akt_nkd125",
+    "nombre": "amortiguador_trasero_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Triumph_Bobber_2017_gray_rear_shock_right.jpg?width=800",
+    "pagina_fuente": "https://commons.wikimedia.org/wiki/File:Triumph_Bobber_2017_gray_rear_shock_right.jpg",
+    "formato": "jpg",
+    "fecha": "2026-11-16",
+    "descripcion": "Foto ilustrativa del amortiguador trasero de una moto Triumph; no es el amortiguador AKT.",
+    "etiquetas": [
+      "suspension",
+      "amortiguador",
+      "trasero"
+    ]
+  }
+]
