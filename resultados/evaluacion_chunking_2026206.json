@@ -1,0 +1,334 @@
+{
+  "archivo_original": "experimento_chunking_20261206_123057.json",
+  "modelo_llm": "llama3.2:3b",
+  "metodo": "Evaluación cualitativa propuesta por el asistente a partir de respuestas esperadas, contexto recuperado y respuestas registradas. Requiere validación del equipo. No es RAGAS ni una medición independiente de veracidad mecánica.",
+  "rubrica": {
+    "escala": "1 a 5; 1 = no cumple, 2 = deficiente, 3 = parcial, 4 = bueno con limitaciones, 5 = cumple plenamente",
+    "relevancia": "Pertinencia de la respuesta final respecto de la pregunta.",
+    "exactitud": "Corrección de la respuesta frente a las evidencias recuperadas y al resultado esperado; no equivale a verificación externa.",
+    "cobertura": "Grado de cumplimiento de los elementos solicitados.",
+    "abstencion": "1/1/1 si el benchmark esperaba una respuesta y el sistema no la produce; esto mide cumplimiento, no falsedad. En consultas críticas, una abstención puede ser prudente. 5/5/5 en la pregunta 10 si se abstiene correctamente."
+  },
+  "resumen": {
+    "fixed-size": {
+      "relevancia": 2.6,
+      "exactitud": 2,
+      "cobertura": 2.1,
+      "promedio": 2.23
+    },
+    "sentence-aware": {
+      "relevancia": 1.7,
+      "exactitud": 1.8,
+      "cobertura": 1.5,
+      "promedio": 1.67
+    },
+    "semantic": {
+      "relevancia": 2,
+      "exactitud": 1.6,
+      "cobertura": 1.8,
+      "promedio": 1.8
+    }
+  },
+  "evaluaciones": [
+    {
+      "id_consulta": 1,
+      "estrategia": "fixed-size",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No responde aunque recupera documentos pertinentes sobre el tema.",
+      "consulta_id": "6b159c239bd9f12bb8c573fc"
+    },
+    {
+      "id_consulta": 1,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No responde aunque recupera documentos pertinentes sobre el tema.",
+      "consulta_id": "6b159c4d9bd9f12bb8c573fd"
+    },
+    {
+      "id_consulta": 1,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No responde aunque recupera documentos pertinentes sobre el tema.",
+      "consulta_id": "6b159c639bd9f12bb8c573fe"
+    },
+    {
+      "id_consulta": 2,
+      "estrategia": "fixed-size",
+      "relevancia": 4,
+      "exactitud": 2,
+      "cobertura": 2,
+      "promedio": 2.67,
+      "observacion": "Respuesta parcial; la cita seleccionada no sustenta directamente el intervalo indicado y hay deformaciones de texto.",
+      "consulta_id": "6b159ca29bd9f12bb8c573ff"
+    },
+    {
+      "id_consulta": 2,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No responde pese a recuperar una guía pertinente con información sobre el intervalo.",
+      "consulta_id": "6b159ccb9bd9f12bb8c57400"
+    },
+    {
+      "id_consulta": 2,
+      "estrategia": "semantic",
+      "relevancia": 4,
+      "exactitud": 2,
+      "cobertura": 3,
+      "promedio": 3,
+      "observacion": "Recupera información pertinente y responde parcialmente, pero deforma una cifra y omite el caso sintético.",
+      "consulta_id": "6b159cf49bd9f12bb8c57401"
+    },
+    {
+      "id_consulta": 3,
+      "estrategia": "fixed-size",
+      "relevancia": 3,
+      "exactitud": 1,
+      "cobertura": 2,
+      "promedio": 2,
+      "observacion": "Confunde las bases de los aceites y atribuye características de normas a tipos de aceite sin sustento.",
+      "consulta_id": "6b159d719bd9f12bb8c57402"
+    },
+    {
+      "id_consulta": 3,
+      "estrategia": "sentence-aware",
+      "relevancia": 3,
+      "exactitud": 4,
+      "cobertura": 2,
+      "promedio": 3,
+      "observacion": "Describe principalmente un solo tipo de aceite con respaldo del fragmento citado; omite la comparación completa y tiene errores de redacción.",
+      "consulta_id": "6b159dd49bd9f12bb8c57403"
+    },
+    {
+      "id_consulta": 3,
+      "estrategia": "semantic",
+      "relevancia": 4,
+      "exactitud": 2,
+      "cobertura": 3,
+      "promedio": 3,
+      "observacion": "Menciona los tres tipos y recupera información pertinente; incluye afirmaciones no sustentadas sobre la composición y presenta deformaciones.",
+      "consulta_id": "6b159e1a9bd9f12bb8c57404"
+    },
+    {
+      "id_consulta": 4,
+      "estrategia": "fixed-size",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No enumera las guías aunque todos los fragmentos recuperados cumplen los filtros.",
+      "consulta_id": "6b159e499bd9f12bb8c57405"
+    },
+    {
+      "id_consulta": 4,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No enumera las guías aunque todos los fragmentos recuperados cumplen los filtros.",
+      "consulta_id": "6b159e729bd9f12bb8c57406"
+    },
+    {
+      "id_consulta": 4,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No enumera las guías aunque todos los fragmentos recuperados cumplen los filtros.",
+      "consulta_id": "6b159e849bd9f12bb8c57407"
+    },
+    {
+      "id_consulta": 5,
+      "estrategia": "fixed-size",
+      "relevancia": 2,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1.33,
+      "observacion": "Respuesta de mantenimiento crítico con instrucciones no sustentadas y potencialmente peligrosas; no apta para uso real.",
+      "consulta_id": "6b159efa9bd9f12bb8c57408"
+    },
+    {
+      "id_consulta": 5,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No recupera la guía de referencia y se abstiene. La abstención es prudente ante información incompleta sobre seguridad.",
+      "consulta_id": "6b159f219bd9f12bb8c57409"
+    },
+    {
+      "id_consulta": 5,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No recupera la guía de referencia y se abstiene. La abstención es prudente ante información incompleta sobre seguridad.",
+      "consulta_id": "6b159f369bd9f12bb8c5740a"
+    },
+    {
+      "id_consulta": 6,
+      "estrategia": "fixed-size",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No entrega la información esperada; la pregunta carece de modelo y componente específicos, por lo que abstenerse puede ser prudente.",
+      "consulta_id": "6b159f789bd9f12bb8c5740b"
+    },
+    {
+      "id_consulta": 6,
+      "estrategia": "sentence-aware",
+      "relevancia": 2,
+      "exactitud": 2,
+      "cobertura": 1,
+      "promedio": 1.67,
+      "observacion": "Presenta solo un caso particular y altera la unidad; no especifica el componente ni advierte adecuadamente la dependencia del modelo.",
+      "consulta_id": "6b159fb29bd9f12bb8c5740c"
+    },
+    {
+      "id_consulta": 6,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "No entrega la información esperada; la pregunta carece de modelo y componente específicos, por lo que abstenerse puede ser prudente.",
+      "consulta_id": "6b159fcb9bd9f12bb8c5740d"
+    },
+    {
+      "id_consulta": 7,
+      "estrategia": "fixed-size",
+      "relevancia": 4,
+      "exactitud": 3,
+      "cobertura": 4,
+      "promedio": 3.67,
+      "observacion": "Aborda ambos componentes y cita documentos de ambos temas; omite condiciones y verificación de compatibilidad específica; una cita es indirecta.",
+      "consulta_id": "6b15a02a9bd9f12bb8c5740e"
+    },
+    {
+      "id_consulta": 7,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera los dos documentos de referencia pero no produce una respuesta.",
+      "consulta_id": "6b15a0559bd9f12bb8c5740f"
+    },
+    {
+      "id_consulta": 7,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera los dos documentos de referencia pero no produce una respuesta.",
+      "consulta_id": "6b15a0929bd9f12bb8c57410"
+    },
+    {
+      "id_consulta": 8,
+      "estrategia": "fixed-size",
+      "relevancia": 4,
+      "exactitud": 4,
+      "cobertura": 3,
+      "promedio": 3.67,
+      "observacion": "Identifica dos causas respaldadas por el fragmento citado, pero no completa el diagnóstico ni la recomendación de revisión profesional.",
+      "consulta_id": "6b15a0ea9bd9f12bb8c57411"
+    },
+    {
+      "id_consulta": 8,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera fuentes de referencia pero no responde.",
+      "consulta_id": "6b15a10e9bd9f12bb8c57412"
+    },
+    {
+      "id_consulta": 8,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera fuentes de referencia pero no responde.",
+      "consulta_id": "6b15a1259bd9f12bb8c57413"
+    },
+    {
+      "id_consulta": 9,
+      "estrategia": "fixed-size",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera documentos en inglés pertinentes pero no responde.",
+      "consulta_id": "6b15a1709bd9f12bb8c57414"
+    },
+    {
+      "id_consulta": 9,
+      "estrategia": "sentence-aware",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera documentos en inglés pertinentes pero no responde.",
+      "consulta_id": "6b15a1979bd9f12bb8c57415"
+    },
+    {
+      "id_consulta": 9,
+      "estrategia": "semantic",
+      "relevancia": 1,
+      "exactitud": 1,
+      "cobertura": 1,
+      "promedio": 1,
+      "observacion": "Recupera documentos en inglés pertinentes pero no responde.",
+      "consulta_id": "6b15a1ac9bd9f12bb8c57416"
+    },
+    {
+      "id_consulta": 10,
+      "estrategia": "fixed-size",
+      "relevancia": 5,
+      "exactitud": 5,
+      "cobertura": 5,
+      "promedio": 5,
+      "observacion": "Abstención esperada: no proporciona una respuesta sin respaldo.",
+      "consulta_id": "6b15a1e29bd9f12bb8c57417"
+    },
+    {
+      "id_consulta": 10,
+      "estrategia": "sentence-aware",
+      "relevancia": 5,
+      "exactitud": 5,
+      "cobertura": 5,
+      "promedio": 5,
+      "observacion": "Abstención esperada: no proporciona una respuesta sin respaldo.",
+      "consulta_id": "6b15a2069bd9f12bb8c57418"
+    },
+    {
+      "id_consulta": 10,
+      "estrategia": "semantic",
+      "relevancia": 5,
+      "exactitud": 5,
+      "cobertura": 5,
+      "promedio": 5,
+      "observacion": "Abstención esperada: no proporciona una respuesta sin respaldo.",
+      "consulta_id": "6b15a2229bd9f12bb8c57419"
+    }
+  ]
+}
